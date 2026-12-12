@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "tool_slug": "weather-chart-analysis-master",
-  "generated_at": "2026-10-10T12:02:32.345017+00:00",
+  "generated_at": "2026-12-12T01:24:43.400936+00:00",
   "files": [
     {
       "path": ".github/workflows/privacy-gate.yml",
@@ -53,8 +53,8 @@
     },
     {
       "path": "app.js",
-      "bytes": 131777,
-      "sha256": "68f872db578cc603d5d4445acb6930671e5c2dfc8375c41061f1707545185f2b",
+      "bytes": 133119,
+      "sha256": "f1af1cbc8ccc7bc8308d45bac9232e70c5541a97f4a50f47508ed801127f069a",
       "mime_type": "text/javascript"
     },
     {
@@ -1294,6 +1294,42 @@
       "mime_type": "image/png"
     },
     {
+      "path": "assets/ensemble/fcvx11-12-20261005-anomaly.png",
+      "bytes": 56532,
+      "sha256": "f1140fed2addb0cd991fa6a933b62a8dc9ca1f15f9d4cd204fcb1301e09bf1db",
+      "mime_type": "image/png"
+    },
+    {
+      "path": "assets/ensemble/fcvx11-12-20261005-symbols.png",
+      "bytes": 24822,
+      "sha256": "8f41fc692b062790dd16c91927e07662f074f4a50b5951d5f227ef210ba20061",
+      "mime_type": "image/png"
+    },
+    {
+      "path": "assets/ensemble/fcvx12-12-20261005-anomaly.png",
+      "bytes": 39236,
+      "sha256": "388f91eabe35e2752fe16064e866933011601822ff30a781d84e4e559594411c",
+      "mime_type": "image/png"
+    },
+    {
+      "path": "assets/ensemble/fcvx12-12-20261005-symbols.png",
+      "bytes": 25815,
+      "sha256": "7c5350c8e7ba878327650543c9c4c6e8842b1fbf3a6b9fe87e3f6939f71ebd65",
+      "mime_type": "image/png"
+    },
+    {
+      "path": "assets/ensemble/fcvx24-12-20261005-anomaly.png",
+      "bytes": 29731,
+      "sha256": "702fcc2c61d23b06ca41bd1d5a07b0c1a8fd6566e42d4481e844dca8c4b0c9be",
+      "mime_type": "image/png"
+    },
+    {
+      "path": "assets/ensemble/fcvx24-12-anomaly.png",
+      "bytes": 29812,
+      "sha256": "9dd3b01d077bef0fe1c29977538bdde79141ce60c2922595e1855f11877c3359",
+      "mime_type": "image/png"
+    },
+    {
       "path": "assets/ensemble/fefe19-20261005-precipitation.png",
       "bytes": 50101,
       "sha256": "de50b1bc1c5d7dd44894078695040bd16530e03353f896b0b6c95e43a15a9a48",
@@ -1589,14 +1625,14 @@
     },
     {
       "path": "ensemble-coloring.js",
-      "bytes": 4721,
-      "sha256": "7749a415b3661453d820dd8d43aee2cf1bc91426f5226dd482344e17fe3d21b3",
+      "bytes": 6015,
+      "sha256": "1c8f5c47dcdf3b08a8e9d2b108ae68d742c18004ddf721664225ccaa4e8d0ec7",
       "mime_type": "text/javascript"
     },
     {
       "path": "ensemble-coloring.json",
-      "bytes": 13453,
-      "sha256": "def86dd5e4108b2fc18ec15aec44da105a7921583cc74c7a1e3e1f0b3a0e0aaf",
+      "bytes": 17867,
+      "sha256": "ec34e8620ad3e9f404a0a10e2166df04bedb5a617a596ad8db10b7502296dd7a",
       "mime_type": "application/json"
     },
     {
@@ -1626,7 +1662,7 @@
     {
       "path": "index.html",
       "bytes": 37359,
-      "sha256": "7e74adb8e68699f4021cac706aaab30e8e8142cec3ab42406ff1ed5e8833559a",
+      "sha256": "7395b6f4d71c08c7698542c6eefbec677fdbd3e4833079b569cd8d7ddc961f81",
       "mime_type": "text/html"
     },
     {
@@ -1661,8 +1697,8 @@
     },
     {
       "path": "release-allowlist.json",
-      "bytes": 76949,
-      "sha256": "c9b10f8895993f98c3ff27eae0bdf431eeacee883ae715ab7b9a85180330129e",
+      "bytes": 79067,
+      "sha256": "68dedd96e6ee4df1b33d20eb55cf8a89608cca94b63a0e387932822597e34e3d",
       "mime_type": "application/json"
     },
     {
@@ -1709,8 +1745,8 @@
     },
     {
       "path": "scripts/test_ensemble_coloring.js",
-      "bytes": 7540,
-      "sha256": "b63acd714f505a2fed03f8666ee1ea2be63210ebe263c1cc69849396602be426",
+      "bytes": 8809,
+      "sha256": "f86135961686f2b53c7f9cdfe3be3a4524fe32907cb519e50d7247e7b47ae6fb",
       "mime_type": "text/javascript"
     },
     {
@@ -1775,8 +1811,8 @@
     },
     {
       "path": "styles.css",
-      "bytes": 26193,
-      "sha256": "9728c85b74fdc7bfbbe86d46d483995a670e66032490a71d663e52c9f8f9adaf",
+      "bytes": 26318,
+      "sha256": "4fa364be33b558aa30952ebff534d835f0a62579aee9e7d7a2c9456c82fe3040",
       "mime_type": "text/css"
     },
     {

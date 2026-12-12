@@ -299,7 +299,13 @@
     "assets/ensemble/fxxn519-height5880.png",
     "assets/ensemble/fxxn519-cold850.png",
     "assets/ensemble/fxxn519-warm850.png",
-    "assets/ensemble/fxxn519-symbols.png"
+    "assets/ensemble/fxxn519-symbols.png",
+    "assets/ensemble/fcvx11-12-20261005-anomaly.png",
+    "assets/ensemble/fcvx11-12-20261005-symbols.png",
+    "assets/ensemble/fcvx12-12-20261005-anomaly.png",
+    "assets/ensemble/fcvx12-12-20261005-symbols.png",
+    "assets/ensemble/fcvx24-12-20261005-anomaly.png",
+    "assets/ensemble/fcvx24-12-anomaly.png"
   ],
   "allowed_external_hosts": [
     "assets.science.nasa.gov",
@@ -1944,6 +1950,66 @@
       "mime_type": "image/png",
       "width": 2048,
       "height": 2803,
+      "bit_depth": 8,
+      "color_type": 6
+    },
+    {
+      "path": "assets/ensemble/fcvx11-12-20261005-anomaly.png",
+      "sha256": "f1140fed2addb0cd991fa6a933b62a8dc9ca1f15f9d4cd204fcb1301e09bf1db",
+      "width": 2803,
+      "height": 2048,
+      "bytes": 56532,
+      "mime_type": "image/png",
+      "bit_depth": 8,
+      "color_type": 6
+    },
+    {
+      "path": "assets/ensemble/fcvx11-12-20261005-symbols.png",
+      "sha256": "8f41fc692b062790dd16c91927e07662f074f4a50b5951d5f227ef210ba20061",
+      "width": 2803,
+      "height": 2048,
+      "bytes": 24822,
+      "mime_type": "image/png",
+      "bit_depth": 8,
+      "color_type": 6
+    },
+    {
+      "path": "assets/ensemble/fcvx12-12-20261005-anomaly.png",
+      "sha256": "388f91eabe35e2752fe16064e866933011601822ff30a781d84e4e559594411c",
+      "width": 2803,
+      "height": 2048,
+      "bytes": 39236,
+      "mime_type": "image/png",
+      "bit_depth": 8,
+      "color_type": 6
+    },
+    {
+      "path": "assets/ensemble/fcvx12-12-20261005-symbols.png",
+      "sha256": "7c5350c8e7ba878327650543c9c4c6e8842b1fbf3a6b9fe87e3f6939f71ebd65",
+      "width": 2803,
+      "height": 2048,
+      "bytes": 25815,
+      "mime_type": "image/png",
+      "bit_depth": 8,
+      "color_type": 6
+    },
+    {
+      "path": "assets/ensemble/fcvx24-12-20261005-anomaly.png",
+      "sha256": "702fcc2c61d23b06ca41bd1d5a07b0c1a8fd6566e42d4481e844dca8c4b0c9be",
+      "width": 2048,
+      "height": 2803,
+      "bytes": 29731,
+      "mime_type": "image/png",
+      "bit_depth": 8,
+      "color_type": 6
+    },
+    {
+      "path": "assets/ensemble/fcvx24-12-anomaly.png",
+      "sha256": "9dd3b01d077bef0fe1c29977538bdde79141ce60c2922595e1855f11877c3359",
+      "width": 2048,
+      "height": 2803,
+      "bytes": 29812,
+      "mime_type": "image/png",
       "bit_depth": 8,
       "color_type": 6
     }

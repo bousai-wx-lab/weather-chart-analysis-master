@@ -51,6 +51,7 @@ const temperatureLayer = byId("temperature-layer");
 const temperatureContext = temperatureLayer.getContext("2d");
 let isotherms = null;
 let lowLevel = null, dynamics = null, trial = null, localCollection = null, ensemble = null;
+const signedColoring = () => EnsembleColoring.signedProducts.includes(ensemble?.product);
 const ensembleLayer = id => ensemble?.product === "fxxn519" ? ({vorticity:"heightAnomaly",ascent:"height5880"}[id] || id) : id === "ascent" ? "anomaly" : id;
 const ensembleAvailable = id => Boolean(ensemble?.images[ensembleLayer(id)]);
 let showVorticity = true, showAscent = true;
@@ -289,9 +290,9 @@ function updateAnalysisPanel() {
     const open = selectedDetail === tool.id && !row.hidden;
     detailButton.setAttribute("aria-expanded", String(open));
     byId(`detail-${tool.id}`).hidden = !open;
-    const plane=ensemble && tool.id==="ascent" ? ensemble.product==="fxxn519"?"500hPa":"850hPa" : trial && !["symbols","geography"].includes(tool.id) ? trialPlane(tool.id) : ["symbols","geography"].includes(tool.id)?"図の各地図面":isFeas() && ["trough700","ridge700"].includes(tool.id)?"地上気圧":dynamics && tool.id==="temperature500"?"850hPa":lowLevel && !tool.lowLevel?tool.plane.replace("300","700").replace("500","850"):tool.plane;
+    const plane=ensemble && tool.id==="ascent" ? signedColoring()?"各パネル":ensemble.product==="fxxn519"?"500hPa":"850hPa" : trial && !["symbols","geography"].includes(tool.id) ? trialPlane(tool.id) : ["symbols","geography"].includes(tool.id)?"図の各地図面":isFeas() && ["trough700","ridge700"].includes(tool.id)?"地上気圧":dynamics && tool.id==="temperature500"?"850hPa":lowLevel && !tool.lowLevel?tool.plane.replace("300","700").replace("500","850"):tool.plane;
     const guidePlane = trial && ["wind","jet"].includes(tool.id) ? `${trial.panels.find(panel => tool.id === "wind" ? panel.wind_bands?.length : panel.jet_guides?.length || panel.native_jet_strokes?.length)?.pressure_hpa || plane.match(/\d+/)?.[0]}hPa` : plane;
-    const guide = ChartReadingGuide.layer(tool.id, guidePlane, currentSelection?.product.id);
+    const guide = signedColoring() && tool.id === "ascent" ? null : ChartReadingGuide.layer(tool.id, guidePlane, currentSelection?.product.id);
     const detail = byId(`detail-${tool.id}`), guideKey = `${currentSelection?.key}/${guidePlane}`;
     if (guide && detail.dataset.guideKey !== guideKey) {
       detail.querySelector(".reading-guide")?.remove();
@@ -427,7 +428,7 @@ function controls() {
   }
   if(ensemble){
     for(const [id,on] of [["precipitation",showPrecipitation],["vorticity",showVorticity],["ascent",showAscent],["cold850",showCold850],["warm850",showWarm850]]){const available=ensembleAvailable(id);byId(id).disabled=!ready||!available;byId(id).setAttribute("aria-pressed",String(available&&on));paper.dataset[id]=String(available&&on);}
-    windLayer.setAttribute("aria-label",ensemble.product==="fxxn519"?"500hPa偏差の正負、5880m以上、850hPa寒暖気の参考着色":ensemble.product==="fefe19"?"アンサンブル平均降水域を青で着色":"正渦度のピンク、降水予想頻度の寒色、気温偏差の正を赤・負を青で透過着色");
+    windLayer.setAttribute("aria-label",signedColoring()?EnsembleColoring.legends(ensemble.product).note:ensemble.product==="fxxn519"?"500hPa偏差の正負、5880m以上、850hPa寒暖気の参考着色":ensemble.product==="fefe19"?"アンサンブル平均降水域を青で着色":"正渦度のピンク、降水予想頻度の寒色、気温偏差の正を赤・負を青で透過着色");
   } else if(!trial) paper.dataset.precipitation="false";
   const layerCount = updateAnalysisPanel();
   const overlayCount = updateOverlayPanel();
@@ -523,6 +524,7 @@ byId("symbol-color").addEventListener("click", () => {
 });
 const ensembleRowParents = new Map(["precipitation","ascent","vorticity","cold850","warm850"].map(id=>[id,document.querySelector(`[data-layer="${id}"]`).parentElement]));
 function temperatureLegends() {
+  byId("detail-ascent").classList.toggle("signed-anomaly", signedColoring());
   byId("detail-symbols").querySelector(".symbol-c").hidden=false;byId("detail-symbols").querySelector(".symbol-w").hidden=false;
   byId("detail-vorticity").querySelector(".legend").textContent="500hPa · ピンク · 濃さ30%";
   for(const [id,parent] of ensembleRowParents)parent.append(document.querySelector(`[data-layer="${id}"]`));
@@ -1013,7 +1015,7 @@ byId("save").addEventListener("click", () => {
   const temperatureFooterHeight = exportTemperatures.length ? exportTemperatures.length*40+56 : 0;
   const overlayFooterHeight = exportOverlays.length ? (exportOverlays.length+1)*44 : 0;
   const exportWarm=showWarm850 && Boolean((trial || lowLevel || dynamics)?.panels.some(p=>p.pressure_hpa===850));
-  const footerHeight = (ensemble ? 530 : ((trial?.product==="AUPA20" || lowLevel || dynamics || trial?.color_only || trial?.surface_forecast || trial?.feas_forecast || trial?.equivalent_temperature) ? 440 : exportTerrain ? 340 : 260) + (exportWarm ? 56 : 0) + ((trial?.surface_forecast || trial?.feas_forecast) && exportTerrain ? 170 : 0));
+  const footerHeight = (ensemble && !signedColoring() ? 530 : ((trial?.product==="AUPA20" || lowLevel || dynamics || trial?.color_only || trial?.surface_forecast || trial?.feas_forecast || trial?.equivalent_temperature) ? 440 : exportTerrain ? 340 : 260) + (exportWarm ? 56 : 0) + ((trial?.surface_forecast || trial?.feas_forecast) && exportTerrain ? 170 : 0));
   output.width = ink.width; output.height = ink.height + footerHeight + temperatureFooterHeight + overlayFooterHeight;
   const ctx = output.getContext("2d");
   ctx.fillStyle = "white"; ctx.fillRect(0, 0, output.width, output.height);
@@ -1122,7 +1124,14 @@ byId("save").addEventListener("click", () => {
     ctx.fillText("重ね合わせ（解析元の気圧面・時刻）",26,y);
     for (const [index,tool] of exportOverlays.entries()) ctx.fillText(`${overlayDescription(tool)} / ${tool.source_product} · ${overlayTime(tool)} / 濃さ${Math.round(tool.opacity*100)}%`,26,y+(index+1)*44,output.width-52);
   }
-  if(ensemble){
+  if(signedColoring()){
+    const info = EnsembleColoring.legends(ensemble.product);
+    ctx.fillStyle = "white"; ctx.fillRect(0, ink.height + 49, output.width, 143);
+    ctx.fillStyle = "#243247"; ctx.font = "22px sans-serif";
+    ctx.fillText(`${info.anomaly}（${showAscent ? "表示中" : "OFF"}） / 手描き：利用者`, 26, ink.height + 76, output.width - 52);
+    ctx.fillText(info.note, 26, ink.height + 116, output.width - 52);
+    if (symbols) ctx.fillText(`Hは青・Lは赤（${showSymbols ? "表示中" : "OFF"}）`, 26, ink.height + 155);
+  } else if(ensemble){
     ctx.fillStyle="white";ctx.fillRect(0,ink.height+49,output.width,143);
     ctx.fillStyle="#243247";ctx.font="22px sans-serif";
     ctx.fillText(`参考着色：Lは赤・Hは青（${showSymbols?"表示中":"OFF"}） / 手描き：利用者`,26,ink.height+76);
@@ -1336,7 +1345,7 @@ async function loadSelection(retry = false, shared = null) {
     else if (reviewed) await loadFeatures(selected, revision, signal);
     if(selected.variant.features!=="reviewed-aupq35")await loadGeographyAtlas(selected,revision,signal);
     if (revision === loadRevision) {
-      featuresLoading = false; byId("manual-only").hidden = reviewed || Boolean(geography); controls();
+      featuresLoading = false; byId("manual-only").hidden = reviewed || Boolean(geography || ensemble); controls();
       if (shared) {
         if (validOverlays().length !== shared.drawing.overlays.length) {
           history.length = future.length = 0; overlayState = []; render(); drawOverlays(); controls();
@@ -1358,6 +1367,14 @@ async function loadSelection(retry = false, shared = null) {
 function ensembleLegends() {
   const fefe=ensemble.product==="fefe19", info=EnsembleColoring.legends(ensemble.product);
   const common=document.querySelector('[data-layer="symbols"]').parentElement;
+  if(signedColoring()){
+    common.querySelector("h3 span").textContent = "各パネル";
+    common.append(document.querySelector('[data-layer="ascent"]'));
+    byId("ascent").textContent = info.anomaly;
+    byId("detail-ascent").querySelector(".legend").textContent = info.note;
+    for (const letter of ["c", "w"]) byId("detail-symbols").querySelector(`.symbol-${letter}`).hidden = true;
+    return;
+  }
   common.querySelector("h3 span").textContent="各予想図";
   if(ensemble.product==="fxxn519"){
     common.append(document.querySelector('[data-layer="vorticity"]'),document.querySelector('[data-layer="ascent"]'));
@@ -1408,7 +1425,7 @@ async function loadEnsemble(selected,revision,signal) {
       images[id]=await checkedImage(EnsembleColoring.assetURL(a),a.sha256,a.width,a.height,signal);
     }));
     if(revision!==loadRevision)return;
-    ensemble={...data,images};symbols=ensemble;
+    ensemble={...data,images};symbols=images.symbols ? ensemble : null;
     temperatureLegends();drawSymbols();drawWind();controls();
   }catch(error){if(revision===loadRevision&&error.name!=="AbortError")analysisError="この原図の着色資料を確認できません。原図の閲覧・手描きは使えます。";}
 }

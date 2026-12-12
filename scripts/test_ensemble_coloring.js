@@ -16,7 +16,8 @@ for(const record of data.selections){
     r[field]=typeof r[field]==="number"?r[field]+1:"0".repeat(64);
     assert.throws(()=>Coloring.validate(bad,selected));
   }
-  const wrong=structuredClone(data);wrong.selections.find(x=>x.variant===record.variant).layers.symbols.path="assets/ensemble/another-date-symbols.png";
+  const wrong=structuredClone(data),wrongLayers=wrong.selections.find(x=>x.variant===record.variant).layers;
+  Object.values(wrongLayers)[0].path="assets/ensemble/another-date-mask.png";
   assert.throws(()=>Coloring.validate(wrong,selected));
   const draws=[],ctx={save:()=>{},restore:()=>{},drawImage:(...args)=>draws.push(args)},coloring={images:{precipitation:"mask"}};
   Coloring.draw(ctx,coloring,"precipitation",false);assert.equal(draws.length,0);
@@ -25,7 +26,12 @@ for(const record of data.selections){
 assert.throws(()=>Coloring.validate(data,Catalog.selection(catalog,"aupq35","aupq35-reviewed",1)));
 assert.match(Coloring.legends("fefe19").note,/雨量・降水確率の違いを表しません/);
 assert.deepEqual(Coloring.legends("fzcx50").bands,["10〜50％","50〜90％","90％以上"]);
-assert.equal(data.selections.length,6);
+assert.equal(data.selections.length,12);
+for (const product of catalog.products.filter(p=>Coloring.signedProducts.includes(p.id))) {
+  for (const variant of product.variants) {
+    Coloring.validate(data,Catalog.selection(catalog,product.id,variant.id,1));
+  }
+}
 for(const r of data.selections.filter(r=>r.product==="fxxn519")){
  assert.equal(r.unavailable_layers,undefined,"Verified numeric contours must be selectable");
  const bad=structuredClone(data),record=bad.selections.find(x=>x.variant===r.variant);
@@ -106,4 +112,19 @@ assert.deepEqual([...cold.at(850,1230)],[44,100,183,89]);assert.deepEqual([...wa
 assert.equal(cold.at(850,1370)[3],0);assert.equal(warm.at(850,1370)[3],0,"4-degree transition incorrectly colored warm/cold");
 assert.equal(height.at(1090,2375)[3],0,"5400-and-below section hatch incorrectly colored pink");
 assert.equal(height.at(500,2610)[3],0,"Unhatched pocket filled pink");assert.equal(height.at(350,2650)[3],95);
-console.log("ENSEMBLE_SOURCE_BINDING_OK selections=6");
+const fcvx = (product, layer) => pixels(data.selections.find(r=>r.variant===`${product}-12-20261005`).layers[layer].path);
+const [positive,negative] = [[235,65,65,80],[43,100,225,80]];
+const series = fcvx("fcvx24","anomaly");
+assert.deepEqual([...series.at(445,350)],positive);
+assert.deepEqual([...series.at(606,399)],negative);
+assert.equal(series.at(445,380)[3],0,"FCVX24 zero line was covered");
+assert.equal(series.at(1670,2190)[3],0,"Unsigned spread must stay uncolored");
+const monthly = fcvx("fcvx12","anomaly");
+assert.deepEqual([...monthly.at(494,555)],negative,"500hPa hatching was missed");
+assert.deepEqual([...monthly.at(300,400)],positive);
+assert.equal(monthly.at(300,326)[3],0,"Paint spilled outside the map");
+assert.equal(fcvx("fcvx11","anomaly").at(1750,1740)[3],0,"SST paint on land");
+const monthlyGlyphs = fcvx("fcvx12","symbols");
+assert.deepEqual([...monthlyGlyphs.at(210,394)],[37,99,235,255]);
+assert.deepEqual([...monthlyGlyphs.at(2409,685)],[220,38,38,255]);
+console.log(`ENSEMBLE_SOURCE_BINDING_OK selections=${data.selections.length}`);
