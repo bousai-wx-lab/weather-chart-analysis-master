@@ -366,7 +366,7 @@ function controls() {
   byId("symbol-color").textContent = ensemble ? "L・Hの文字" : "L・H・C・Wの文字";
   byId("temperature").disabled = !ready || !isotherms || Boolean(dynamics);
   byId("temperature").setAttribute("aria-pressed", String(Boolean(showTemperature && isotherms)));
-  byId("temperature").textContent = "気温線";
+  byId("temperature").textContent = trial?.product==="AUPA20" && trial.printed_only ? "気温の数字" : "気温線";
   byId("temperature500").disabled = !ready || !isotherms;
   byId("temperature500").setAttribute("aria-pressed", String(Boolean(showTemperature500 && isotherms)));
   for (const [id,on] of [["wet",showWet],["cold700",showCold700],["cold850",showCold850],["warm850",showWarm850],["trough700",showTrough700],["ridge700",showRidge700]]) {
@@ -524,7 +524,6 @@ byId("symbol-color").addEventListener("click", () => {
 });
 const ensembleRowParents = new Map(["precipitation","ascent","vorticity","cold850","warm850"].map(id=>[id,document.querySelector(`[data-layer="${id}"]`).parentElement]));
 function temperatureLegends() {
-  byId("temperature").textContent="気温線";
   byId("detail-ascent").classList.toggle("signed-anomaly", signedColoring());
   byId("detail-symbols").querySelector(".symbol-c").hidden=false;byId("detail-symbols").querySelector(".symbol-w").hidden=false;
   byId("detail-vorticity").querySelector(".legend").textContent="500hPa · ピンク · 濃さ30%";
@@ -1487,7 +1486,6 @@ function trialAvailable(id) {
 }
 function trialLegends() {
   const printedTemperatures=trial.product==="AUPA20" && trial.printed_only;
-  if(printedTemperatures)byId("temperature").textContent="気温の数字";
   const nativeJet=trial.product==="AUPA20",upper=["AUPA20","AUPA25","FUPA252"].includes(trial.product),spotTemperatures=upper||["AUPN30","FUPA302","FUPA402","FUPA502"].includes(trial.product),jetPressure=trial.product.startsWith("FUPA")||upper?trial.panels[0].pressure_hpa:300;
   byId("jet").textContent=upper?"ジェット軸":"強風軸";
   byId("detail-jet").querySelector(".legend").textContent=`白縁付きの赤い矢印 · ${jetPressure}hPa`;
