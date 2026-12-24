@@ -12,7 +12,7 @@ const expectedCodes = "AUPA20 AUPA25 AUPN30 AUPQ35 AUPQ78 AUXN50 AXFE578 FEAS/FE
 assert.deepEqual(data.products.map(p => p.code).sort(), expectedCodes.sort());
 assert.equal(data.products.filter(p => p.group === "observation").length, 9);
 assert.equal(data.products.filter(p => p.group === "forecast").length, 34);
-let pages = 0, reviewed = 0;
+let pages = 0, originalPages = 0, reviewed = 0;
 for (const product of data.products) for (const variant of product.variants) for (const page of variant.pages) {
   const selection = catalog.selection(data, product.id, variant.id, page.number);
   assert.equal(selection.variant.source_url, variant.source_url);
@@ -22,9 +22,11 @@ for (const product of data.products) for (const variant of product.variants) for
   const allowed = inventory.allowed_binary_assets.find(a => a.path === page.image_path);
   assert.ok(allowed && inventory.allowed_files.includes(page.image_path));
   assert.equal(allowed.sha256, page.image_sha256);
-  pages++; if (variant.features === "reviewed-aupq35") reviewed++;
+  pages++;
+  if (!/-[a-f0-9]{12}$/.test(variant.id)) originalPages++;
+  if (variant.features === "reviewed-aupq35") reviewed++;
 }
-assert.equal(pages, 122); assert.equal(reviewed, 1);
+assert.equal(originalPages, 122); assert.equal(reviewed, 1);
 const original = JSON.parse(fs.readFileSync(path.join(root, "chart.json")));
 const selected = catalog.selection(data, "aupq35", "aupq35-reviewed", 1);
 assert.equal(selected.page.image_sha256, original.image_sha256);

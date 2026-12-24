@@ -447,6 +447,69 @@
           "height": 2048
         }
       }
+    },
+    {
+      "product": "fcvx24",
+      "variant": "fcvx24-12-62a96b27f6be",
+      "page": 1,
+      "source_sha256": "62a96b27f6be621336cc3ee2992f1fbfd83f0bde956fb5db08cb5c83751c0617",
+      "image_sha256": "db406383facdd5add708ffb775d1f721bda0f52ba5ace157afc9a723a9ee1387",
+      "width": 2048,
+      "height": 2803,
+      "layers": {
+        "anomaly": {
+          "path": "assets/ensemble/fcvx24-12-62a96b27f6be-anomaly.png",
+          "sha256": "a2f373704f1b664a4ea2cb48b266033f5c39f85f26ca2bdfc31beb5c82a1999a",
+          "width": 2048,
+          "height": 2803
+        }
+      }
+    },
+    {
+      "product": "fcvx11",
+      "variant": "fcvx11-12-1f1f46891d98",
+      "page": 1,
+      "source_sha256": "1f1f46891d984d8d47e53e3cb0ed4c09fb129347274fb9ceacd729417953be83",
+      "image_sha256": "7636435b16e30c97532afd39cb154affa96226f22e1ef95b45879edabf05513e",
+      "width": 2803,
+      "height": 2048,
+      "layers": {
+        "anomaly": {
+          "path": "assets/ensemble/fcvx11-12-1f1f46891d98-anomaly.png",
+          "sha256": "34258984d769b211512fa8a2bbf97bbb1e01ef2c4d0c0c8f36a13db79c331de1",
+          "width": 2803,
+          "height": 2048
+        },
+        "symbols": {
+          "path": "assets/ensemble/fcvx11-12-1f1f46891d98-symbols.png",
+          "sha256": "96735b0da24027479cddb02e65842124e77dd903a0a5f7456e7ab24e24bee193",
+          "width": 2803,
+          "height": 2048
+        }
+      }
+    },
+    {
+      "product": "fcvx12",
+      "variant": "fcvx12-12-9b5276dac34c",
+      "page": 1,
+      "source_sha256": "9b5276dac34c6e025ab65e2b6ac5f8d505ca28134ea803df2d51f18a661a4203",
+      "image_sha256": "164a962cbb3869dc2dc753c56e6a949591d894d345eca2f18d8a3de1eb868e2e",
+      "width": 2803,
+      "height": 2048,
+      "layers": {
+        "anomaly": {
+          "path": "assets/ensemble/fcvx12-12-9b5276dac34c-anomaly.png",
+          "sha256": "d0be4302614db3bc7ab4bec24d9dd74dbfb489457a06fbc1a03aa519fe94a00c",
+          "width": 2803,
+          "height": 2048
+        },
+        "symbols": {
+          "path": "assets/ensemble/fcvx12-12-9b5276dac34c-symbols.png",
+          "sha256": "771b88ef3333cbedb8cabd3c249665023174422a471266436c5c4c0d1f3bfa36",
+          "width": 2803,
+          "height": 2048
+        }
+      }
     }
   ]
 }

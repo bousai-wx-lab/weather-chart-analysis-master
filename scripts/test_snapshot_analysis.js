@@ -361,7 +361,23 @@ for(const product of catalog.products.filter(p=>feasHours[p.code.split("/").at(-
   feasForecasts++;
 }
 assert.equal(feasForecasts,22);
-const a=catalog.products.find(p=>p.id==="aupq35");assert.match(a.variants[0].label,/2026-10-04 12:00 UTC/);assert.match(a.variants[1].label,/2026-10-04 00:00 UTC/);assert.equal(a.variants[2].id,"aupq35-reviewed");
+const a=catalog.products.find(p=>p.id==="aupq35");
+const originalVariants=a.variants.filter(v=>!/-[a-f0-9]{12}$/.test(v.id));
+assert.match(originalVariants[0].label,/2026-10-04 12:00 UTC/);
+assert.match(originalVariants[1].label,/2026-10-04 00:00 UTC/);
+assert.equal(originalVariants[2].id,"aupq35-reviewed");
+for(const product of catalog.products)for(const variant of product.variants){
+  if(!variant.analysis_path || !/-[a-f0-9]{12}$/.test(variant.id))continue;
+  const selected=ChartCatalog.selection(catalog,product.id,variant.id,1);
+  const bytes=fs.readFileSync(path.join(root,variant.analysis_path));
+  assert.equal(crypto.createHash("sha256").update(bytes).digest("hex"),variant.analysis_sha256);
+  const data=snapshot.validate(JSON.parse(bytes),selected,"bousai-wx-lab.github.io");
+  if(data.printed_only){
+    const altered=structuredClone(data);
+    altered.panels[0].troughs=[{points:[[20,20],[25,25]]}];
+    assert.throws(()=>snapshot.validate(altered,selected,"bousai-wx-lab.github.io"));
+  }
+}
 const bad=structuredClone(catalog);bad.products.find(p=>p.id==="aupq35").variants[0].analysis_path="../private/trial.json";assert.throws(()=>ChartCatalog.validate(bad));
 console.log(`SNAPSHOT_TESTS_OK latest_pages=${recent} trial_sources=${analyses} forecast_color_sources=${forecasts} feas_forecast_sources=${feasForecasts} maps=${maps} public_source_binding_checked local_trial_not_public approved_status_not_fabricated`);
 

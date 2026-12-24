@@ -26,7 +26,7 @@ for(const record of data.selections){
 assert.throws(()=>Coloring.validate(data,Catalog.selection(catalog,"aupq35","aupq35-reviewed",1)));
 assert.match(Coloring.legends("fefe19").note,/雨量・降水確率の違いを表しません/);
 assert.deepEqual(Coloring.legends("fzcx50").bands,["10〜50％","50〜90％","90％以上"]);
-assert.equal(data.selections.length,12);
+assert.equal(data.selections.filter(record => !/-[a-f0-9]{12}$/.test(record.variant)).length,12);
 for (const product of catalog.products.filter(p=>Coloring.signedProducts.includes(p.id))) {
   for (const variant of product.variants) {
     Coloring.validate(data,Catalog.selection(catalog,product.id,variant.id,1));

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "compiled_at": "2026-10-04T22:30:07.873768+00:00",
+  "compiled_at": "2026-12-24T07:07:27.491027+00:00",
   "refresh": "none",
   "catalog_urls": [
     "https://www.jma.go.jp/bosai/numericmap/#type=upper",
@@ -280,6 +280,44 @@
       "interval": "12時間毎",
       "variants": [
         {
+          "id": "aupq35-00-e48690bdf07b",
+          "label": "2026-12-24 00:00 UTC",
+          "source_url": "https://www.jma.go.jp/bosai/numericmap/data/nwpmap/aupq35_00.pdf",
+          "source_sha256": "e48690bdf07bc3e88cd884bcd76bd148f11612d250d18dbc813120f8e97e2fed",
+          "retrieved_at": "2026-12-24T07:07:27.491027+00:00",
+          "features": "experimental-snapshot",
+          "pages": [
+            {
+              "number": 1,
+              "width": 2048,
+              "height": 2993,
+              "image_sha256": "849524c55a71178b0e3d90a90e50af4fd6fc9987e329d307c14416cc6639940f",
+              "image_path": "assets/charts/aupq35-00-e48690bdf07b-p1.png"
+            }
+          ],
+          "analysis_path": "assets/analysis/aupq35-00-e48690bdf07b.json",
+          "analysis_sha256": "64b0b6d46669e479ea258485d4953dd26de244ad0f6da83bdefcd888c5cb2764"
+        },
+        {
+          "id": "aupq35-12-a726dce3912d",
+          "label": "2026-12-23 12:00 UTC",
+          "source_url": "https://www.jma.go.jp/bosai/numericmap/data/nwpmap/aupq35_12.pdf",
+          "source_sha256": "a726dce3912dfaa6b782a20bb413a3eaa2b270c234d9ca3c12e202df09a062a3",
+          "retrieved_at": "2026-12-24T07:07:27.491027+00:00",
+          "features": "experimental-snapshot",
+          "pages": [
+            {
+              "number": 1,
+              "width": 2048,
+              "height": 2993,
+              "image_sha256": "91fc50688a1f55347466d731c092aa74fd6a42a6e083de883392058aec7a26e0",
+              "image_path": "assets/charts/aupq35-12-a726dce3912d-p1.png"
+            }
+          ],
+          "analysis_path": "assets/analysis/aupq35-12-a726dce3912d.json",
+          "analysis_sha256": "3dcf7630f9bc53627b8ad381ff00257fbd7d138cace4b44535f96663a5367947"
+        },
+        {
           "id": "aupq35-12-20261005",
           "label": "2026-10-04 12:00 UTC",
           "source_url": "https://www.jma.go.jp/bosai/numericmap/data/nwpmap/aupq35_12.pdf",
@@ -364,6 +402,44 @@
       "period": "",
       "interval": "12時間毎",
       "variants": [
+        {
+          "id": "aupq78-00-f200b127e88d",
+          "label": "2026-12-24 00:00 UTC",
+          "source_url": "https://www.jma.go.jp/bosai/numericmap/data/nwpmap/aupq78_00.pdf",
+          "source_sha256": "f200b127e88d0e4516e08321f7ad2e7224e558a95289c9b2e6b8788e13732717",
+          "retrieved_at": "2026-12-24T07:07:27.491027+00:00",
+          "features": "experimental-snapshot",
+          "pages": [
+            {
+              "number": 1,
+              "width": 2048,
+              "height": 2993,
+              "image_sha256": "e85fe1fb68abe0c5e90c23faa59062d4c2565e23709bc1f3a9307dcaea7c0bad",
+              "image_path": "assets/charts/aupq78-00-f200b127e88d-p1.png"
+            }
+          ],
+          "analysis_path": "assets/analysis/aupq78-00-f200b127e88d.json",
+          "analysis_sha256": "db1810f7c2bc66d562c7146bd6ef5b3b531c028f5478dc1357842f80529f0b96"
+        },
+        {
+          "id": "aupq78-12-beed66e9e59e",
+          "label": "2026-12-23 12:00 UTC",
+          "source_url": "https://www.jma.go.jp/bosai/numericmap/data/nwpmap/aupq78_12.pdf",
+          "source_sha256": "beed66e9e59ed2e4e7d8f85d4024ba8d246e3153dece1ce07b3af0738f71c5ac",
+          "retrieved_at": "2026-12-24T07:07:27.491027+00:00",
+          "features": "experimental-snapshot",
+          "pages": [
+            {
+              "number": 1,
+              "width": 2048,
+              "height": 2993,
+              "image_sha256": "81186ea014411d09b04d429d29c915f083741b8f21df21d8084c7cd41675f07b",
+              "image_path": "assets/charts/aupq78-12-beed66e9e59e-p1.png"
+            }
+          ],
+          "analysis_path": "assets/analysis/aupq78-12-beed66e9e59e.json",
+          "analysis_sha256": "749477a84460454a19edceefbaf4727cc5ef0b9c25c16e429e8b8bdefa42ad5e"
+        },
         {
           "id": "aupq78-12-20261005",
           "label": "2026-10-04 12:00 UTC",
@@ -495,6 +571,44 @@
       "interval": "12時間毎",
       "variants": [
         {
+          "id": "axfe578-00-aebf61186997",
+          "label": "2026-12-24 00:00 UTC",
+          "source_url": "https://www.jma.go.jp/bosai/numericmap/data/nwpmap/axfe578_00.pdf",
+          "source_sha256": "aebf61186997c36bb031416cae4b45d7dbe00719ea83a7c4621edb0d5fc8fa7c",
+          "retrieved_at": "2026-12-24T07:07:27.491027+00:00",
+          "features": "experimental-snapshot",
+          "pages": [
+            {
+              "number": 1,
+              "width": 2048,
+              "height": 3101,
+              "image_sha256": "86c53276b86f1352a576210ccf9b79aedccfd6967d70a46e3e8699f40722f4d5",
+              "image_path": "assets/charts/axfe578-00-aebf61186997-p1.png"
+            }
+          ],
+          "analysis_path": "assets/analysis/axfe578-00-aebf61186997.json",
+          "analysis_sha256": "d9e289adf30d646e898b97a68f2251f90e248c05ea9eccfc162f30dbab84710b"
+        },
+        {
+          "id": "axfe578-12-29600d743c80",
+          "label": "2026-12-23 12:00 UTC",
+          "source_url": "https://www.jma.go.jp/bosai/numericmap/data/nwpmap/axfe578_12.pdf",
+          "source_sha256": "29600d743c80b62f9cf7cb77078dc4583581340596456113bbedfe52f12eb3f4",
+          "retrieved_at": "2026-12-24T07:07:27.491027+00:00",
+          "features": "experimental-snapshot",
+          "pages": [
+            {
+              "number": 1,
+              "width": 2048,
+              "height": 3101,
+              "image_sha256": "d9cf787f6fbd22f3e7b73629bf7dda5f999df5085c58b2d581dc96c39c35eac7",
+              "image_path": "assets/charts/axfe578-12-29600d743c80-p1.png"
+            }
+          ],
+          "analysis_path": "assets/analysis/axfe578-12-29600d743c80.json",
+          "analysis_sha256": "52cc7c489d2f22203a6a68af831a46657f4654c1025e8a7edfe6ec6687c555e1"
+        },
+        {
           "id": "axfe578-12-20261005",
           "label": "2026-10-04 12:00 UTC",
           "source_url": "https://www.jma.go.jp/bosai/numericmap/data/nwpmap/axfe578_12.pdf",
@@ -578,6 +692,25 @@
       "period": "",
       "interval": "24時間毎",
       "variants": [
+        {
+          "id": "feas50-12-61702c7c6ca5",
+          "label": "2026-12-23 12:00 UTC",
+          "source_url": "https://www.jma.go.jp/bosai/numericmap/data/nwpmap/feas50_12.pdf",
+          "source_sha256": "61702c7c6ca55aca3fb04589a0f224a21fb7b90cd8104be443c2bb2d2e77dd9e",
+          "retrieved_at": "2026-12-24T07:07:27.491027+00:00",
+          "features": "experimental-snapshot",
+          "pages": [
+            {
+              "number": 1,
+              "width": 2048,
+              "height": 2605,
+              "image_sha256": "1e8c24d78e96caece4687127c13d55f43f34a9b870b1ff8be4ea9f565862aadf",
+              "image_path": "assets/charts/feas50-12-61702c7c6ca5-p1.png"
+            }
+          ],
+          "analysis_path": "assets/analysis/feas50-12-61702c7c6ca5.json",
+          "analysis_sha256": "4dfe035178e5c6473234f0aff07e61c823909b2354e1adc9f8ee6c0106afbb93"
+        },
         {
           "id": "feas50-12-20261005",
           "label": "2026-10-04 12:00 UTC",
@@ -2477,6 +2610,23 @@
       "interval": "24時間毎",
       "variants": [
         {
+          "id": "fcvx24-12-62a96b27f6be",
+          "label": "2026-12-23 12:00 UTC",
+          "source_url": "https://www.data.jma.go.jp/cpd/data/longfcst/fax/fcvx24_12.png",
+          "source_sha256": "62a96b27f6be621336cc3ee2992f1fbfd83f0bde956fb5db08cb5c83751c0617",
+          "retrieved_at": "2026-12-24T07:07:27.491027+00:00",
+          "features": "manual",
+          "pages": [
+            {
+              "number": 1,
+              "width": 2048,
+              "height": 2803,
+              "image_sha256": "db406383facdd5add708ffb775d1f721bda0f52ba5ace157afc9a723a9ee1387",
+              "image_path": "assets/charts/fcvx24-12-62a96b27f6be-p1.png"
+            }
+          ]
+        },
+        {
           "id": "fcvx24-12-20261005",
           "label": "2026-10-04 12:00 UTC",
           "source_url": "https://www.data.jma.go.jp/cpd/data/longfcst/fax/fcvx24_12.png",
@@ -2522,6 +2672,23 @@
       "interval": "1週間毎",
       "variants": [
         {
+          "id": "fcvx11-12-1f1f46891d98",
+          "label": "2026-12-23 00:00 UTC",
+          "source_url": "https://www.data.jma.go.jp/cpd/data/longfcst/fax/fcvx11_12.png",
+          "source_sha256": "1f1f46891d984d8d47e53e3cb0ed4c09fb129347274fb9ceacd729417953be83",
+          "retrieved_at": "2026-12-24T07:07:27.491027+00:00",
+          "features": "manual",
+          "pages": [
+            {
+              "number": 1,
+              "width": 2803,
+              "height": 2048,
+              "image_sha256": "7636435b16e30c97532afd39cb154affa96226f22e1ef95b45879edabf05513e",
+              "image_path": "assets/charts/fcvx11-12-1f1f46891d98-p1.png"
+            }
+          ]
+        },
+        {
           "id": "fcvx11-12-20261005",
           "label": "2026-09-30 00:00 UTC",
           "source_url": "https://www.data.jma.go.jp/cpd/data/longfcst/fax/fcvx11_12.png",
@@ -2566,6 +2733,23 @@
       "period": "1か月",
       "interval": "1週間毎",
       "variants": [
+        {
+          "id": "fcvx12-12-9b5276dac34c",
+          "label": "2026-12-23 00:00 UTC",
+          "source_url": "https://www.data.jma.go.jp/cpd/data/longfcst/fax/fcvx12_12.png",
+          "source_sha256": "9b5276dac34c6e025ab65e2b6ac5f8d505ca28134ea803df2d51f18a661a4203",
+          "retrieved_at": "2026-12-24T07:07:27.491027+00:00",
+          "features": "manual",
+          "pages": [
+            {
+              "number": 1,
+              "width": 2803,
+              "height": 2048,
+              "image_sha256": "164a962cbb3869dc2dc753c56e6a949591d894d345eca2f18d8a3de1eb868e2e",
+              "image_path": "assets/charts/fcvx12-12-9b5276dac34c-p1.png"
+            }
+          ]
+        },
         {
           "id": "fcvx12-12-20261005",
           "label": "2026-09-30 00:00 UTC",

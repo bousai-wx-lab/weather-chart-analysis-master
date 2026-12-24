@@ -160,7 +160,8 @@ const SnapshotAnalysis = (() => {
         if(!p.native_jet_strokes?.length||p.native_jet_strokes.some(st=>!line(st.points)||!st.points.every(within)||st.points.length>3||!Number.isInteger(st.source_path)||st.source_path<0||!Number.isFinite(st.width_px)||st.width_px<=0||st.width_px>8||ids.has(st.source_path)||!ids.add(st.source_path)))throw Error("Invalid native 200hPa jet");
         if(!p.excluded_boxes?.length||p.excluded_boxes.some(b=>b.length!==4||!b.every(Number.isFinite)||b[0]>=b[2]||b[1]>=b[3]))throw Error("Missing map legend masks");
       } else if(p.tropopause_bands||p.tropopause_levels||p.native_jet_strokes)throw Error("Unsupported tropopause product");
-      if(data.product==="AUPQ35" && i===0 || ["AUPA25","AUPN30","FUPA252","FUPA302","FUPA402"].includes(data.product)) {
+      if(data.printed_only && (p.troughs.length || p.ridges.length || p.wind_bands?.length || p.jet_guides?.length))throw Error("Unexpected derived axes in printed-only analysis");
+      if(data.product==="AUPQ35" && i===0 && !data.printed_only || ["AUPA25","AUPN30","FUPA252","FUPA302","FUPA402"].includes(data.product)) {
         if(p.troughs.length || p.ridges.length)throw Error("300hPa uses wind and jet axes");
         const wind={...data,pressure_hpa:p.pressure_hpa,unit:"kt",bounds:p.bounds,levels:p.wind_trace?.levels,bands:(p.wind_bands||[]).map(b=>({min_kt:b.threshold,rings:b.rings}))};
         // The parent source/image binding also binds the wind and branch guides.
