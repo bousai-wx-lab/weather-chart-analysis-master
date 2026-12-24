@@ -106,6 +106,10 @@ const SnapshotAnalysis = (() => {
         if(data.panels.slice(0,i).some(q=>Math.min(p.bounds[2],q.bounds[2])>Math.max(p.bounds[0],q.bounds[0])&&Math.min(p.bounds[3],q.bounds[3])>Math.max(p.bounds[1],q.bounds[1])))throw Error("Overlapping forecast panels");
       }
       for(const l of p.levels)if(!Number.isFinite(l.temperature_c)||!Array.isArray(l.labels)||!Array.isArray(l.lines)||l.lines.some(l=>!line(l.points)))throw Error("Invalid trial isotherm");
+      if(data.product==="AUPA20" && data.printed_only && (!p.levels.length || p.levels.some(l=>
+        l.lines.length || !l.label_strokes?.length || l.label_strokes.some(s=>
+          !line(s.points) || !Number.isFinite(s.width_px) || s.width_px<=0
+        ))))throw Error("Invalid printed temperature stamps");
       if((data.product==="FEAS50" || feasHour) && i===1 && p.temperature_trace){
         const trace=p.temperature_trace,seen=new Set();
         if(trace.method!=="native_regular_dash_connectivity" || p.temperature_interval_c!==3 || trace.unassigned_groups!==0 ||
@@ -263,6 +267,16 @@ const SnapshotAnalysis = (() => {
       if(!enabled[i])continue;
       const scale=scales(data)[i];ctx.save();ctx.globalAlpha=scale.opacity;ctx.lineWidth=3.5;ctx.lineCap=ctx.lineJoin="round";
       clipPanel(ctx,p);
+      if(data.product==="AUPA20" && data.printed_only){
+        for(const [j,level] of p.levels.entries())for(const stroke of level.label_strokes){
+          ctx.strokeStyle=scale.colors[j];ctx.lineWidth=stroke.width_px+1;
+          ctx.beginPath();ctx.moveTo(...stroke.points[0]);
+          for(const point of stroke.points.slice(1))ctx.lineTo(...point);
+          ctx.stroke();
+        }
+        ctx.restore();
+        continue;
+      }
       ctx.beginPath();const [l,t,r,b]=p.bounds;ctx.rect(l,t,r-l,b-t);
       for(const level of p.levels)for(const [x,y,xx,yy] of level.labels)ctx.rect(x-2,y-2,xx-x+4,yy-y+4);ctx.clip("evenodd");
       for(const [j,level] of p.levels.entries())for(const ln of level.lines){ctx.strokeStyle=scale.colors[j];ctx.beginPath();ctx.moveTo(...ln.points[0]);if(["AUPA20","AUPA25","AUPN30","FUPA252","FUPA302","FUPA402","FUPA502"].includes(data.product))for(const segment of chart.isothermSegments(ln.points,ln.closed))ctx.bezierCurveTo(...segment.c1,...segment.c2,...segment.end);else {for(const q of ln.points.slice(1))ctx.lineTo(...q);if(ln.closed)ctx.closePath();}ctx.stroke();}

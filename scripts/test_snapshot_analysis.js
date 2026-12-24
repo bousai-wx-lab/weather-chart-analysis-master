@@ -377,6 +377,12 @@ for(const product of catalog.products)for(const variant of product.variants){
     const altered=structuredClone(data);
     altered.panels[0].troughs=[{points:[[20,20],[25,25]]}];
     assert.throws(()=>snapshot.validate(altered,selected,"bousai-wx-lab.github.io"));
+    if(data.product==="AUPA20"){
+      const strokes=[];
+      const context={save(){},restore(){},beginPath(){},rect(){},clip(){},moveTo(){},lineTo(){},stroke(){strokes.push(this.strokeStyle);}};
+      snapshot.drawTemperature(context,data,[true]);
+      assert.equal(strokes.length,data.panels[0].levels.reduce((sum,level)=>sum+level.label_strokes.length,0));
+    }
   }
 }
 const bad=structuredClone(catalog);bad.products.find(p=>p.id==="aupq35").variants[0].analysis_path="../private/trial.json";assert.throws(()=>ChartCatalog.validate(bad));

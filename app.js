@@ -524,6 +524,7 @@ byId("symbol-color").addEventListener("click", () => {
 });
 const ensembleRowParents = new Map(["precipitation","ascent","vorticity","cold850","warm850"].map(id=>[id,document.querySelector(`[data-layer="${id}"]`).parentElement]));
 function temperatureLegends() {
+  byId("temperature").textContent="気温線";
   byId("detail-ascent").classList.toggle("signed-anomaly", signedColoring());
   byId("detail-symbols").querySelector(".symbol-c").hidden=false;byId("detail-symbols").querySelector(".symbol-w").hidden=false;
   byId("detail-vorticity").querySelector(".legend").textContent="500hPa · ピンク · 濃さ30%";
@@ -1475,7 +1476,7 @@ function trialEnabled(id) {
 }
 function trialAvailable(id) {
   const some=key=>trial.panels.some(p=>p[key]?.length);
-  return {tropopause:trial.product==="AUPA20",equivalent:Boolean(trial.equivalent_temperature),precipitation:some("precipitation_bands"),vorticity:some("positive_vorticity_rectangles"),ascent:some("ascent_rectangles"),wet:some("wet_rectangles"),
+  return {tropopause:some("tropopause_bands"),equivalent:Boolean(trial.equivalent_temperature),precipitation:some("precipitation_bands"),vorticity:some("positive_vorticity_rectangles"),ascent:some("ascent_rectangles"),wet:some("wet_rectangles"),
     cold700:trial.panels.some(p=>p.pressure_hpa===700&&p.cold_thresholds),
     cold850:trial.panels.some(p=>p.pressure_hpa===850&&p.cold_thresholds),
     warm850:trial.panels.some(p=>p.pressure_hpa===850&&p.levels.some(l=>LowLevelAnalysis.warmThresholds.includes(l.temperature_c))),
@@ -1485,6 +1486,8 @@ function trialAvailable(id) {
     symbols:trial.symbols.length>0,geography:Boolean(geography)}[id];
 }
 function trialLegends() {
+  const printedTemperatures=trial.product==="AUPA20" && trial.printed_only;
+  if(printedTemperatures)byId("temperature").textContent="気温の数字";
   const nativeJet=trial.product==="AUPA20",upper=["AUPA20","AUPA25","FUPA252"].includes(trial.product),spotTemperatures=upper||["AUPN30","FUPA302","FUPA402","FUPA502"].includes(trial.product),jetPressure=trial.product.startsWith("FUPA")||upper?trial.panels[0].pressure_hpa:300;
   byId("jet").textContent=upper?"ジェット軸":"強風軸";
   byId("detail-jet").querySelector(".legend").textContent=`白縁付きの赤い矢印 · ${jetPressure}hPa`;
@@ -1514,9 +1517,10 @@ function trialLegends() {
     }
     const heading=byId(i?"lower-plane":"upper-plane"),pos=document.createElement("span");pos.textContent=trial.panels.length===1?"":i?"下段":"上段";
     heading.replaceChildren(trial.surface_forecast?(i?"地上 ":"500 hPa "):trial.color_only?(i?"850 / 700 hPa ":"500 / 700 hPa "):(trial.product==="FEAS50"||trial.feas_forecast)&&i?"地上 / 850 hPa ":trial.product==="AXFE578"&&i?"850 / 700 hPa ":`${scale.pressure_hpa} hPa `,pos);
-    legend.setAttribute("aria-label",`${scale.pressure_hpa}hPaの気温線`);
-    byId(`detail-${id}`).querySelector("p").textContent=spotTemperatures?"原図の同じ気温の数字をつなぐ補助線です。数字の間隔が大きい場所はつなぎません。":"原図の等温線を半透明の色線で表示します。";
-    document.querySelector(`[data-layer-detail="${id}"]`).setAttribute("aria-label",`${scale.pressure_hpa}hPaの気温線の詳細`);
+    const description=`${scale.pressure_hpa}hPaの${printedTemperatures?"気温の数字":"気温線"}`;
+    legend.setAttribute("aria-label",description);
+    byId(`detail-${id}`).querySelector("p").textContent=printedTemperatures?"原図に印字された気温の数字を着色します。":spotTemperatures?"原図の同じ気温の数字をつなぐ補助線です。数字の間隔が大きい場所はつなぎません。":"原図の等温線を半透明の色線で表示します。";
+    document.querySelector(`[data-layer-detail="${id}"]`).setAttribute("aria-label",`${description}の詳細`);
   }
   if(trial.color_only)byId("upper-plane").parentElement.append(document.querySelector('[data-layer="wet"]'));
   else byId("lower-plane").parentElement.append(document.querySelector('[data-layer="wet"]'));

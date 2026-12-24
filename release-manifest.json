@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "tool_slug": "weather-chart-analysis-master",
-  "generated_at": "2026-12-24T07:31:34.855075+00:00",
+  "generated_at": "2026-12-24T07:35:35.671516+00:00",
   "files": [
     {
       "path": ".github/workflows/privacy-gate.yml",
@@ -53,8 +53,8 @@
     },
     {
       "path": "app.js",
-      "bytes": 133119,
-      "sha256": "f1af1cbc8ccc7bc8308d45bac9232e70c5541a97f4a50f47508ed801127f069a",
+      "bytes": 133457,
+      "sha256": "f02250f38ab22864cd2c8691386865130bd7e303af52d7901c837349a5e09cba",
       "mime_type": "text/javascript"
     },
     {
@@ -2256,7 +2256,7 @@
     {
       "path": "index.html",
       "bytes": 37359,
-      "sha256": "38adcb7d9983a3982b9a9833d2df56ea8464d01cfc8019bb37a79f7dbd53ab0b",
+      "sha256": "57f2f66b4f5d8c353848a4d0e4d72ac9c8f27ea8abc1631ad9abf7061af2f104",
       "mime_type": "text/html"
     },
     {
@@ -2381,8 +2381,8 @@
     },
     {
       "path": "scripts/test_snapshot_analysis.js",
-      "bytes": 34870,
-      "sha256": "6b9aed84c53d4cdd25d167247c62ad69f3af09fffb723c34c5e65d8419fbbc53",
+      "bytes": 35238,
+      "sha256": "4d5e17abd1453c8e97e9ee973c140e091d50fb220a4f8cf68b93180c3d54b5ad",
       "mime_type": "text/javascript"
     },
     {
@@ -2399,8 +2399,8 @@
     },
     {
       "path": "snapshot-analysis.js",
-      "bytes": 33225,
-      "sha256": "4f5160ed5c032e54ae25ed16d3732b13cdf9663230ca3dcf6d849dcb440c5b89",
+      "bytes": 33977,
+      "sha256": "d0671f02f68fefe1dad4a99e4b0597e4fb93eb9f4a09b68fd37a13060b870e2f",
       "mime_type": "text/javascript"
     },
     {
