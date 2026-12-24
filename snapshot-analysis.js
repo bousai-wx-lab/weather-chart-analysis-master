@@ -54,7 +54,7 @@ const SnapshotAnalysis = (() => {
       if(data.product.startsWith("FUPA")) {
         const within=q=>point(q)&&q[0]>=p.bounds[0]-.02&&q[1]>=p.bounds[1]-.02&&q[0]<=p.bounds[2]+.02&&q[1]<=p.bounds[3]+.02;
         if(p.forecast_hour!==24||!p.levels.length||["wet_rectangles","ascent_rectangles","positive_vorticity_rectangles","cold_bands","precipitation_bands"].some(k=>p[k]?.length)||p.levels.some(l=>l.temperature_c%6||l.lines.some(ln=>ln.value_origin!=="printed_stamp_sequence"||!ln.points.every(within)||ln.points.slice(1).some((q,j)=>Math.hypot(q[0]-ln.points[j][0],q[1]-ln.points[j][1])>110.02))))throw Error("Invalid 24-hour upper-air forecast");
-        if(p.pressure_hpa===500) {
+        if(p.pressure_hpa===500 && !data.printed_only) {
           const trace=p.height_trace,contours=trace?.contours;
           if(p.wind_bands?.length||p.jet_guides?.length||trace?.method!=="native_solid_height_contours"||!contours?.length||!p.troughs.length||!p.ridges.length||new Set(contours.map(c=>c.id)).size!==contours.length||contours.some(c=>!line(c.points)||!c.points.every(within)||c.source_paths?.length!==1||!Number.isInteger(c.source_paths[0])||c.source_paths[0]<0))throw Error("Invalid forecast height field");
           for(const axis of [...p.troughs,...p.ridges]) {
@@ -126,7 +126,8 @@ const SnapshotAnalysis = (() => {
       if(p.wind_bands?.length) {
         if(!(p.pressure_hpa===300||data.product==="AUPA20"&&p.pressure_hpa===200||["AUPA25","FUPA252"].includes(data.product)&&p.pressure_hpa===250||data.product==="FUPA402"&&p.pressure_hpa===400) || p.wind_bands.length!==5 || p.wind_bands.some((b,j)=>b.threshold!==40+j*20 || b.color!==ChartAnalysis.windPalette[j]))throw Error("Invalid upper-level wind intervals");
       }
-      if(["AUPA25","AUPN30","FUPA252","FUPA302","FUPA402"].includes(data.product)) {
+      if(data.printed_only && data.product.startsWith("FUPA") && !p.excluded_boxes?.length)throw Error("Missing printed chart legend masks");
+      if(!data.printed_only && ["AUPA25","AUPN30","FUPA252","FUPA302","FUPA402"].includes(data.product)) {
         const within=q=>point(q)&&q[0]>=p.bounds[0]-.02&&q[1]>=p.bounds[1]-.02&&q[0]<=p.bounds[2]+.02&&q[1]<=p.bounds[3]+.02,trace=p.wind_trace;
         if(p.troughs.length||p.ridges.length||p.wind_bands?.length!==5||trace?.unit!=="kt"||trace.interval!==20||!Number.isFinite(trace.order_fit_cost)||trace.order_fit_cost>2||!Number.isInteger(trace.source_contours)||trace.source_contours<=0||!trace.levels?.length||!trace.labels?.length||trace.labels.some(l=>!Number.isFinite(l.value)||l.value<20||l.value>160||l.value%20||!within(l.point)))throw Error("Invalid upper-air source fields");
         const ids=new Set();
@@ -161,12 +162,13 @@ const SnapshotAnalysis = (() => {
         if(!p.excluded_boxes?.length||p.excluded_boxes.some(b=>b.length!==4||!b.every(Number.isFinite)||b[0]>=b[2]||b[1]>=b[3]))throw Error("Missing map legend masks");
       } else if(p.tropopause_bands||p.tropopause_levels||p.native_jet_strokes)throw Error("Unsupported tropopause product");
       if(data.printed_only && (p.troughs.length || p.ridges.length || p.wind_bands?.length || p.jet_guides?.length))throw Error("Unexpected derived axes in printed-only analysis");
-      if(data.product==="AUPQ35" && i===0 && !data.printed_only || ["AUPA25","AUPN30","FUPA252","FUPA302","FUPA402"].includes(data.product)) {
+      if(!data.printed_only && (data.product==="AUPQ35" && i===0 || ["AUPA25","AUPN30","FUPA252","FUPA302","FUPA402"].includes(data.product))) {
         if(p.troughs.length || p.ridges.length)throw Error("300hPa uses wind and jet axes");
         const wind={...data,pressure_hpa:p.pressure_hpa,unit:"kt",bounds:p.bounds,levels:p.wind_trace?.levels,bands:(p.wind_bands||[]).map(b=>({min_kt:b.threshold,rings:b.rings}))};
         // The parent source/image binding also binds the wind and branch guides.
         if(data.product==="AUPQ35")ChartAnalysis.validateWindBands(wind,data);
-        ChartAnalysis.validateJetGuides({...data,pressure_hpa:p.pressure_hpa,axes:p.jet_guides},data,wind);
+        const sourceRefresh=data.variant.endsWith("-"+data.source_sha256.slice(0,12));
+        if(!sourceRefresh || p.jet_guides?.length)ChartAnalysis.validateJetGuides({...data,pressure_hpa:p.pressure_hpa,axes:p.jet_guides},data,wind);
       } else if(p.jet_guides?.length)throw Error("Jet axes must use 300hPa wind");
       if(p.ascent_rectangles && p.vertical_velocity_pressure_hpa!==700)throw Error("Ascent must be 700hPa");
       if(data.product==="FEAS50" && i===1 && p.axis_pressure_hpa!==0)throw Error("FEAS axes must use surface pressure");

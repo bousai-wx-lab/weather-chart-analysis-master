@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "compiled_at": "2026-12-24T07:07:27.491027+00:00",
+  "compiled_at": "2026-12-24T07:17:46.700690+00:00",
   "refresh": "none",
   "catalog_urls": [
     "https://www.jma.go.jp/bosai/numericmap/#type=upper",
@@ -15,6 +15,25 @@
       "period": "",
       "interval": "12時間毎",
       "variants": [
+        {
+          "id": "aupa20-12-dde0e150e0eb",
+          "label": "2026-12-23 12:00 UTC",
+          "source_url": "https://www.jma.go.jp/bosai/numericmap/data/nwpmap/aupa20_12.pdf",
+          "source_sha256": "dde0e150e0ebc8ce3f9e122f3af7fbb18cb0bfe7719a1932f99f64651884b309",
+          "retrieved_at": "2026-12-24T07:15:31.631143+00:00",
+          "features": "experimental-snapshot",
+          "pages": [
+            {
+              "number": 1,
+              "width": 2048,
+              "height": 1760,
+              "image_sha256": "b98908731be785cf9aa4487c44574ff813cc769fd89aae921c25a9029ef9302b",
+              "image_path": "assets/charts/aupa20-12-dde0e150e0eb-p1.png"
+            }
+          ],
+          "analysis_path": "assets/analysis/aupa20-12-dde0e150e0eb.json",
+          "analysis_sha256": "4fcc5dd1401befea5961b31925273fb35d7262905adf6bbed6420d71ce5d1bc7"
+        },
         {
           "id": "aupa20-12-20261005",
           "label": "2026-10-04 12:00 UTC",
@@ -104,6 +123,44 @@
       "interval": "12時間毎",
       "variants": [
         {
+          "id": "aupa25-00-fedf65c40296",
+          "label": "2026-12-24 00:00 UTC",
+          "source_url": "https://www.jma.go.jp/bosai/numericmap/data/nwpmap/aupa25_00.pdf",
+          "source_sha256": "fedf65c402963832ba30dc76411e74c5f2f467ae5141667bc71364da09eb9738",
+          "retrieved_at": "2026-12-24T07:16:45.402040+00:00",
+          "features": "experimental-snapshot",
+          "pages": [
+            {
+              "number": 1,
+              "width": 2048,
+              "height": 1760,
+              "image_sha256": "0c1e7dbe827bf6eb21807d3dd0ceb5d61672f6312ee881b58ba8524ab8cf9b8b",
+              "image_path": "assets/charts/aupa25-00-fedf65c40296-p1.png"
+            }
+          ],
+          "analysis_path": "assets/analysis/aupa25-00-fedf65c40296.json",
+          "analysis_sha256": "daff33226de54560c4c406cbe465af5da5f0c6906d7d9c85d8a579aa64f5ff81"
+        },
+        {
+          "id": "aupa25-12-ca8f144ecf3c",
+          "label": "2026-12-23 12:00 UTC",
+          "source_url": "https://www.jma.go.jp/bosai/numericmap/data/nwpmap/aupa25_12.pdf",
+          "source_sha256": "ca8f144ecf3ccf31eef06d9e9c39063a7bbd6ca710399c49aea6ac4a218f8424",
+          "retrieved_at": "2026-12-24T07:16:45.402040+00:00",
+          "features": "experimental-snapshot",
+          "pages": [
+            {
+              "number": 1,
+              "width": 2048,
+              "height": 1760,
+              "image_sha256": "fdb5fd9961398c09dc2ff1404c240443d647611f82b86ccb128fec96bb231bd0",
+              "image_path": "assets/charts/aupa25-12-ca8f144ecf3c-p1.png"
+            }
+          ],
+          "analysis_path": "assets/analysis/aupa25-12-ca8f144ecf3c.json",
+          "analysis_sha256": "da663e131085a4400c1bf70a65e6f139c2077e28108e6d7f8d917b0b69473ae4"
+        },
+        {
           "id": "aupa25-12-20261005",
           "label": "2026-10-04 12:00 UTC",
           "source_url": "https://www.jma.go.jp/bosai/numericmap/data/nwpmap/aupa25_12.pdf",
@@ -191,6 +248,44 @@
       "period": "",
       "interval": "12時間毎",
       "variants": [
+        {
+          "id": "aupn30-00-09366fac783f",
+          "label": "2026-12-24 00:00 UTC",
+          "source_url": "https://www.jma.go.jp/bosai/numericmap/data/nwpmap/aupn30_00.pdf",
+          "source_sha256": "09366fac783f10ae14f2e8936a133c156b028ed71efba1e242c1dea855f7d7e7",
+          "retrieved_at": "2026-12-24T07:16:45.402040+00:00",
+          "features": "experimental-snapshot",
+          "pages": [
+            {
+              "number": 1,
+              "width": 2048,
+              "height": 1760,
+              "image_sha256": "9212ffa1f666b52ab348de5cc82580b692e569745830bec5106f43d5513e1acc",
+              "image_path": "assets/charts/aupn30-00-09366fac783f-p1.png"
+            }
+          ],
+          "analysis_path": "assets/analysis/aupn30-00-09366fac783f.json",
+          "analysis_sha256": "6f76bcb9501df6406e5bb6cd2dd12ead31bbb838cddf860c82f42fe0f5679296"
+        },
+        {
+          "id": "aupn30-12-770d53d30b2d",
+          "label": "2026-12-23 12:00 UTC",
+          "source_url": "https://www.jma.go.jp/bosai/numericmap/data/nwpmap/aupn30_12.pdf",
+          "source_sha256": "770d53d30b2d3624498a2a34449d9f0b61c55666a772968174f45b398af7184f",
+          "retrieved_at": "2026-12-24T07:16:45.402040+00:00",
+          "features": "experimental-snapshot",
+          "pages": [
+            {
+              "number": 1,
+              "width": 2048,
+              "height": 1760,
+              "image_sha256": "53663d65834eba92f72499dce78606e51b2d36db7656e4a568305032f2204ba4",
+              "image_path": "assets/charts/aupn30-12-770d53d30b2d-p1.png"
+            }
+          ],
+          "analysis_path": "assets/analysis/aupn30-12-770d53d30b2d.json",
+          "analysis_sha256": "f32148bd325627b167956e5cb638d59d24e2b504e57ee18dc893025182365e06"
+        },
         {
           "id": "aupn30-12-20261005",
           "label": "2026-10-04 12:00 UTC",
@@ -839,6 +934,44 @@
       "interval": "12時間毎",
       "variants": [
         {
+          "id": "fupa252-00-18454f2db41e",
+          "label": "2026-12-24 00:00 UTC",
+          "source_url": "https://www.jma.go.jp/bosai/numericmap/data/nwpmap/fupa252_00.pdf",
+          "source_sha256": "18454f2db41e2aaf81482add5ddc454e1671ab1d13ea759adf3ad35e2abcc629",
+          "retrieved_at": "2026-12-24T07:17:46.700690+00:00",
+          "features": "experimental-snapshot",
+          "pages": [
+            {
+              "number": 1,
+              "width": 2048,
+              "height": 1760,
+              "image_sha256": "19d504a0d9afd0d5cb620fa7c22081fd4d7f2abd61b23bdb1c271699c899984b",
+              "image_path": "assets/charts/fupa252-00-18454f2db41e-p1.png"
+            }
+          ],
+          "analysis_path": "assets/analysis/fupa252-00-18454f2db41e.json",
+          "analysis_sha256": "d5742482d2855c075b49e75a591f714a7fa4a3a3d873f290ea4aa582a446fa4c"
+        },
+        {
+          "id": "fupa252-12-56fcd4466cf4",
+          "label": "2026-12-23 12:00 UTC",
+          "source_url": "https://www.jma.go.jp/bosai/numericmap/data/nwpmap/fupa252_12.pdf",
+          "source_sha256": "56fcd4466cf4299818b1bc7da271e0f22302408401f2da0add159035a9a2a70e",
+          "retrieved_at": "2026-12-24T07:16:45.402040+00:00",
+          "features": "experimental-snapshot",
+          "pages": [
+            {
+              "number": 1,
+              "width": 2048,
+              "height": 1760,
+              "image_sha256": "df741b19fbbe1262826f7f1b5bf40e0e11d9c38869885c68786332490a19a5d4",
+              "image_path": "assets/charts/fupa252-12-56fcd4466cf4-p1.png"
+            }
+          ],
+          "analysis_path": "assets/analysis/fupa252-12-56fcd4466cf4.json",
+          "analysis_sha256": "63fbd41dbf4f80530e9d41ed4943b7a15c870906ffc27874d652907aa0ee72e6"
+        },
+        {
           "id": "fupa252-12-20261005",
           "label": "2026-10-04 12:00 UTC",
           "source_url": "https://www.jma.go.jp/bosai/numericmap/data/nwpmap/fupa252_12.pdf",
@@ -926,6 +1059,44 @@
       "period": "24時間",
       "interval": "12時間毎",
       "variants": [
+        {
+          "id": "fupa302-00-c1324f8eca84",
+          "label": "2026-12-24 00:00 UTC",
+          "source_url": "https://www.jma.go.jp/bosai/numericmap/data/nwpmap/fupa302_00.pdf",
+          "source_sha256": "c1324f8eca842de3f336ad3865e70c720584fc9eed2a3b48386a6c1a2c1894ad",
+          "retrieved_at": "2026-12-24T07:17:46.700690+00:00",
+          "features": "experimental-snapshot",
+          "pages": [
+            {
+              "number": 1,
+              "width": 2048,
+              "height": 1760,
+              "image_sha256": "68c6d5db00c7f27dbba7cdf33298360509726a229fff2637e7994de483521528",
+              "image_path": "assets/charts/fupa302-00-c1324f8eca84-p1.png"
+            }
+          ],
+          "analysis_path": "assets/analysis/fupa302-00-c1324f8eca84.json",
+          "analysis_sha256": "5556f490c4ddb10000ef8cc112551733b00af19598e53f19ebaeeb965894ccc4"
+        },
+        {
+          "id": "fupa302-12-5876894795fb",
+          "label": "2026-12-23 12:00 UTC",
+          "source_url": "https://www.jma.go.jp/bosai/numericmap/data/nwpmap/fupa302_12.pdf",
+          "source_sha256": "5876894795fb9d72c47cf2f1cb83a7412b34e08abab33cbb67fa4a48320d45d4",
+          "retrieved_at": "2026-12-24T07:17:46.700690+00:00",
+          "features": "experimental-snapshot",
+          "pages": [
+            {
+              "number": 1,
+              "width": 2048,
+              "height": 1760,
+              "image_sha256": "c8fc2d6ec1e3bd9b7572c5090215b6e23584c5916768445a7e2bce0762e93551",
+              "image_path": "assets/charts/fupa302-12-5876894795fb-p1.png"
+            }
+          ],
+          "analysis_path": "assets/analysis/fupa302-12-5876894795fb.json",
+          "analysis_sha256": "f799d2836087684b1966a0b803c4d11143e99af4a580bf3658b01552aef40c2f"
+        },
         {
           "id": "fupa302-12-20261005",
           "label": "2026-10-04 12:00 UTC",
@@ -1015,6 +1186,44 @@
       "interval": "12時間毎",
       "variants": [
         {
+          "id": "fupa402-00-d8ab5785a7be",
+          "label": "2026-12-24 00:00 UTC",
+          "source_url": "https://www.jma.go.jp/bosai/numericmap/data/nwpmap/fupa402_00.pdf",
+          "source_sha256": "d8ab5785a7be306a72a6bbe5dfe8da1eef03538cc17e5f06a15190b20366988b",
+          "retrieved_at": "2026-12-24T07:17:46.700690+00:00",
+          "features": "experimental-snapshot",
+          "pages": [
+            {
+              "number": 1,
+              "width": 2048,
+              "height": 1760,
+              "image_sha256": "44ccff89acfcfff64c9484022b6562887cbc1bc2a4b74ce8dfffe1397eb5a40e",
+              "image_path": "assets/charts/fupa402-00-d8ab5785a7be-p1.png"
+            }
+          ],
+          "analysis_path": "assets/analysis/fupa402-00-d8ab5785a7be.json",
+          "analysis_sha256": "8c3aa241734ec0ac48a901071042cb083385b128a3529fbba23edbacbfe76638"
+        },
+        {
+          "id": "fupa402-12-9e43c755b07b",
+          "label": "2026-12-23 12:00 UTC",
+          "source_url": "https://www.jma.go.jp/bosai/numericmap/data/nwpmap/fupa402_12.pdf",
+          "source_sha256": "9e43c755b07bb72843c2b3812f1170f598f478baca48fca896969b0a5ad2fcee",
+          "retrieved_at": "2026-12-24T07:17:46.700690+00:00",
+          "features": "experimental-snapshot",
+          "pages": [
+            {
+              "number": 1,
+              "width": 2048,
+              "height": 1760,
+              "image_sha256": "7d44f5dfa9ce3a86498bd72369c07160b086cd3fd8608c3421d2a051e61945bd",
+              "image_path": "assets/charts/fupa402-12-9e43c755b07b-p1.png"
+            }
+          ],
+          "analysis_path": "assets/analysis/fupa402-12-9e43c755b07b.json",
+          "analysis_sha256": "50f6faff70bf9ca386fb773a0de3093809ea9b33986b2b94e6dab6e2deeef723"
+        },
+        {
           "id": "fupa402-12-20261005",
           "label": "2026-10-04 12:00 UTC",
           "source_url": "https://www.jma.go.jp/bosai/numericmap/data/nwpmap/fupa402_12.pdf",
@@ -1102,6 +1311,44 @@
       "period": "24時間",
       "interval": "12時間毎",
       "variants": [
+        {
+          "id": "fupa502-00-5ee70fa71df0",
+          "label": "2026-12-24 00:00 UTC",
+          "source_url": "https://www.jma.go.jp/bosai/numericmap/data/nwpmap/fupa502_00.pdf",
+          "source_sha256": "5ee70fa71df0a5deb25e6dc2629f95f1e9ff75c35fddf61ec5bfd571d940fc5c",
+          "retrieved_at": "2026-12-24T07:13:29.649166+00:00",
+          "features": "experimental-snapshot",
+          "pages": [
+            {
+              "number": 1,
+              "width": 2048,
+              "height": 1760,
+              "image_sha256": "4a0bb47ba5bad6285a0dacf0ce5b8cba775d268df56d4714228747bd44615d11",
+              "image_path": "assets/charts/fupa502-00-5ee70fa71df0-p1.png"
+            }
+          ],
+          "analysis_path": "assets/analysis/fupa502-00-5ee70fa71df0.json",
+          "analysis_sha256": "56224172797bbc6fd06c6c04aac5c62f630eda9e2eb01049fe991f8b0e7b998b"
+        },
+        {
+          "id": "fupa502-12-9c28df610e70",
+          "label": "2026-12-23 12:00 UTC",
+          "source_url": "https://www.jma.go.jp/bosai/numericmap/data/nwpmap/fupa502_12.pdf",
+          "source_sha256": "9c28df610e70d5905bd826d66b98088b2f0573141d5febe95d93178209528502",
+          "retrieved_at": "2026-12-24T07:13:29.649166+00:00",
+          "features": "experimental-snapshot",
+          "pages": [
+            {
+              "number": 1,
+              "width": 2048,
+              "height": 1760,
+              "image_sha256": "5dcf32259d4d4d02f06298237ed41a5205f92b12933c42ac48f04bb50bdc4661",
+              "image_path": "assets/charts/fupa502-12-9c28df610e70-p1.png"
+            }
+          ],
+          "analysis_path": "assets/analysis/fupa502-12-9c28df610e70.json",
+          "analysis_sha256": "a704fa3e6b81490a19cb846c32f39b328d457b858e08bb35dee4b8662d7ff634"
+        },
         {
           "id": "fupa502-12-20261005",
           "label": "2026-10-04 12:00 UTC",
@@ -1191,6 +1438,44 @@
       "interval": "12時間毎",
       "variants": [
         {
+          "id": "fxfe5782-00-5211b0949a6c",
+          "label": "2026-12-24 00:00 UTC",
+          "source_url": "https://www.jma.go.jp/bosai/numericmap/data/nwpmap/fxfe5782_00.pdf",
+          "source_sha256": "5211b0949a6c6b6132aa97e1e82a109376d960c39aad2ea043a6391eb79ec116",
+          "retrieved_at": "2026-12-24T07:16:45.402040+00:00",
+          "features": "experimental-snapshot",
+          "pages": [
+            {
+              "number": 1,
+              "width": 2048,
+              "height": 1624,
+              "image_sha256": "a35fd5ae4fa57a02050cdd64564a3f9bc6225bd30223abeaf58d22f9280a7246",
+              "image_path": "assets/charts/fxfe5782-00-5211b0949a6c-p1.png"
+            }
+          ],
+          "analysis_path": "assets/analysis/fxfe5782-00-5211b0949a6c.json",
+          "analysis_sha256": "1bc1b00e7bfe0a52b5c6c7c4cddd7daff14fde5190afd33ae1080618d8c8b28c"
+        },
+        {
+          "id": "fxfe5782-12-d50b0e1f8def",
+          "label": "2026-12-23 12:00 UTC",
+          "source_url": "https://www.jma.go.jp/bosai/numericmap/data/nwpmap/fxfe5782_12.pdf",
+          "source_sha256": "d50b0e1f8defcda3305d5ffdb20116d464bcda54677576b35ec939015e32ede2",
+          "retrieved_at": "2026-12-24T07:11:46.202890+00:00",
+          "features": "experimental-snapshot",
+          "pages": [
+            {
+              "number": 1,
+              "width": 2048,
+              "height": 1624,
+              "image_sha256": "f8b8f260a3a15d59174c6681462abb16a5663732894d371cfe01d872987f6c51",
+              "image_path": "assets/charts/fxfe5782-12-d50b0e1f8def-p1.png"
+            }
+          ],
+          "analysis_path": "assets/analysis/fxfe5782-12-d50b0e1f8def.json",
+          "analysis_sha256": "0eec5ddba286414e2e1431c455395de4ce269309ddfb56c44c51cb1264b10090"
+        },
+        {
           "id": "fxfe5782-12-20261005",
           "label": "2026-10-04 12:00 UTC",
           "source_url": "https://www.jma.go.jp/bosai/numericmap/data/nwpmap/fxfe5782_12.pdf",
@@ -1278,6 +1563,44 @@
       "period": "36・48時間",
       "interval": "12時間毎",
       "variants": [
+        {
+          "id": "fxfe5784-00-e931ae578336",
+          "label": "2026-12-24 00:00 UTC",
+          "source_url": "https://www.jma.go.jp/bosai/numericmap/data/nwpmap/fxfe5784_00.pdf",
+          "source_sha256": "e931ae5783363b41e677ee333b446d7054aaeae073eba46384edc3dcdf0ecf78",
+          "retrieved_at": "2026-12-24T07:11:46.202890+00:00",
+          "features": "experimental-snapshot",
+          "pages": [
+            {
+              "number": 1,
+              "width": 2048,
+              "height": 1624,
+              "image_sha256": "de99ff34e1e92bc4f33f0c9aa9bf297eca2882931293db7027c9edf02e7f6616",
+              "image_path": "assets/charts/fxfe5784-00-e931ae578336-p1.png"
+            }
+          ],
+          "analysis_path": "assets/analysis/fxfe5784-00-e931ae578336.json",
+          "analysis_sha256": "ecc9d0ce28fd07f53585748c0c9e5381fa2534e7b85cf2d25bdd845591bdc094"
+        },
+        {
+          "id": "fxfe5784-12-d11a40597001",
+          "label": "2026-12-23 12:00 UTC",
+          "source_url": "https://www.jma.go.jp/bosai/numericmap/data/nwpmap/fxfe5784_12.pdf",
+          "source_sha256": "d11a40597001584ebf6cf0b65b3f002fee11e69bfe29252b31c1f7967639228b",
+          "retrieved_at": "2026-12-24T07:11:46.202890+00:00",
+          "features": "experimental-snapshot",
+          "pages": [
+            {
+              "number": 1,
+              "width": 2048,
+              "height": 1624,
+              "image_sha256": "7809e202a88a47c846ce9e5dc37ec977cd251fab9827145ebcfac0506284c047",
+              "image_path": "assets/charts/fxfe5784-12-d11a40597001-p1.png"
+            }
+          ],
+          "analysis_path": "assets/analysis/fxfe5784-12-d11a40597001.json",
+          "analysis_sha256": "1c6dea89e3efe216d00f697a4f8a4f4d8cc55478acbec975d2830b8d4fc1da97"
+        },
         {
           "id": "fxfe5784-12-20261005",
           "label": "2026-10-04 12:00 UTC",
@@ -1367,6 +1690,44 @@
       "interval": "12時間毎",
       "variants": [
         {
+          "id": "fxfe577-00-00590368ef9d",
+          "label": "2026-12-24 00:00 UTC",
+          "source_url": "https://www.jma.go.jp/bosai/numericmap/data/nwpmap/fxfe577_00.pdf",
+          "source_sha256": "00590368ef9d5e6c5dcf48b1c03f400e2fd3aee365de20af0b07d102e4f34178",
+          "retrieved_at": "2026-12-24T07:11:46.202890+00:00",
+          "features": "experimental-snapshot",
+          "pages": [
+            {
+              "number": 1,
+              "width": 2048,
+              "height": 3101,
+              "image_sha256": "f83d8e62da5a95a772172795534e5944adef9f3359f3a40db9a7c86ba8f40a22",
+              "image_path": "assets/charts/fxfe577-00-00590368ef9d-p1.png"
+            }
+          ],
+          "analysis_path": "assets/analysis/fxfe577-00-00590368ef9d.json",
+          "analysis_sha256": "8d078ef4ef960ef06d4f84aa3332fa1e9444c80990c0771f670fbd52fd5e5252"
+        },
+        {
+          "id": "fxfe577-12-b265565516ee",
+          "label": "2026-12-23 12:00 UTC",
+          "source_url": "https://www.jma.go.jp/bosai/numericmap/data/nwpmap/fxfe577_12.pdf",
+          "source_sha256": "b265565516ee5a4fa8368bf3e4b3d0e22f8fd7274f0b9847fdf6eabe4a5dc451",
+          "retrieved_at": "2026-12-24T07:11:46.202890+00:00",
+          "features": "experimental-snapshot",
+          "pages": [
+            {
+              "number": 1,
+              "width": 2048,
+              "height": 3101,
+              "image_sha256": "2f12e969dc97c48114b6c53c2632925e9dda8a8daa5743b2f55132f82d23424e",
+              "image_path": "assets/charts/fxfe577-12-b265565516ee-p1.png"
+            }
+          ],
+          "analysis_path": "assets/analysis/fxfe577-12-b265565516ee.json",
+          "analysis_sha256": "2f7274cbcadc2670621ac056a167a2b14777f11c1096d405af625004689cffcb"
+        },
+        {
           "id": "fxfe577-12-20261005",
           "label": "2026-10-04 12:00 UTC",
           "source_url": "https://www.jma.go.jp/bosai/numericmap/data/nwpmap/fxfe577_12.pdf",
@@ -1454,6 +1815,44 @@
       "period": "12・24時間",
       "interval": "12時間毎",
       "variants": [
+        {
+          "id": "fxfe502-00-18fc335a576c",
+          "label": "2026-12-24 00:00 UTC",
+          "source_url": "https://www.jma.go.jp/bosai/numericmap/data/nwpmap/fxfe502_00.pdf",
+          "source_sha256": "18fc335a576c164a480b0205c80d3ad656a469570bc747430b29b21714c14914",
+          "retrieved_at": "2026-12-24T07:11:46.202890+00:00",
+          "features": "experimental-snapshot",
+          "pages": [
+            {
+              "number": 1,
+              "width": 2048,
+              "height": 1624,
+              "image_sha256": "7d93fb13f497b47a409934d669ffe8e96e36d2cb0320111a276334ae81fe5ec1",
+              "image_path": "assets/charts/fxfe502-00-18fc335a576c-p1.png"
+            }
+          ],
+          "analysis_path": "assets/analysis/fxfe502-00-18fc335a576c.json",
+          "analysis_sha256": "b4c530089a8505e43764917fbc461827eef1024cd5fbc07084a5354e4b087bc8"
+        },
+        {
+          "id": "fxfe502-12-22d2db2c683a",
+          "label": "2026-12-23 12:00 UTC",
+          "source_url": "https://www.jma.go.jp/bosai/numericmap/data/nwpmap/fxfe502_12.pdf",
+          "source_sha256": "22d2db2c683a285b64c50d68def7589e3b828489338bdc02331257dca2c1adf4",
+          "retrieved_at": "2026-12-24T07:11:46.202890+00:00",
+          "features": "experimental-snapshot",
+          "pages": [
+            {
+              "number": 1,
+              "width": 2048,
+              "height": 1624,
+              "image_sha256": "888bad7c768e552c997738e910b036c9b087f449ca5cbe00ed164d1d4ea59122",
+              "image_path": "assets/charts/fxfe502-12-22d2db2c683a-p1.png"
+            }
+          ],
+          "analysis_path": "assets/analysis/fxfe502-12-22d2db2c683a.json",
+          "analysis_sha256": "c96077b1a328544babed46ac0bb46d28d6642d2b71f5ba5ae96f26eedcfe19be"
+        },
         {
           "id": "fxfe502-12-20261005",
           "label": "2026-10-04 12:00 UTC",
@@ -1543,6 +1942,44 @@
       "interval": "12時間毎",
       "variants": [
         {
+          "id": "fxfe504-00-0ad420d64b26",
+          "label": "2026-12-24 00:00 UTC",
+          "source_url": "https://www.jma.go.jp/bosai/numericmap/data/nwpmap/fxfe504_00.pdf",
+          "source_sha256": "0ad420d64b26b4684f3994e1011fdd97e0c65fe9c774034256e2958a67bff373",
+          "retrieved_at": "2026-12-24T07:11:46.202890+00:00",
+          "features": "experimental-snapshot",
+          "pages": [
+            {
+              "number": 1,
+              "width": 2048,
+              "height": 1624,
+              "image_sha256": "cdd94b82080f5639cc332bca07046fd2adcd832626b8732946ad46de5f9a542b",
+              "image_path": "assets/charts/fxfe504-00-0ad420d64b26-p1.png"
+            }
+          ],
+          "analysis_path": "assets/analysis/fxfe504-00-0ad420d64b26.json",
+          "analysis_sha256": "996652463c70c6e4b4edd6b3e454b92a8b3e2df7f5ad027804826f10ba7fb8ce"
+        },
+        {
+          "id": "fxfe504-12-761d963974cf",
+          "label": "2026-12-23 12:00 UTC",
+          "source_url": "https://www.jma.go.jp/bosai/numericmap/data/nwpmap/fxfe504_12.pdf",
+          "source_sha256": "761d963974cf9de23c0f15ab7abfd546713d750fc1f6ba3300bb540f352b20e2",
+          "retrieved_at": "2026-12-24T07:11:46.202890+00:00",
+          "features": "experimental-snapshot",
+          "pages": [
+            {
+              "number": 1,
+              "width": 2048,
+              "height": 1624,
+              "image_sha256": "3775fb75a81491a256f03fb24979de425a14eb3ccdfd63bb6d1900ef18aad12e",
+              "image_path": "assets/charts/fxfe504-12-761d963974cf-p1.png"
+            }
+          ],
+          "analysis_path": "assets/analysis/fxfe504-12-761d963974cf.json",
+          "analysis_sha256": "441d33d95d7b51ac61b6f068b75c6dfcae7d7ab45d874275021b0f53f1751763"
+        },
+        {
           "id": "fxfe504-12-20261005",
           "label": "2026-10-04 12:00 UTC",
           "source_url": "https://www.jma.go.jp/bosai/numericmap/data/nwpmap/fxfe504_12.pdf",
@@ -1630,6 +2067,44 @@
       "period": "72時間",
       "interval": "12時間毎",
       "variants": [
+        {
+          "id": "fxfe507-00-9f189b0099ba",
+          "label": "2026-12-24 00:00 UTC",
+          "source_url": "https://www.jma.go.jp/bosai/numericmap/data/nwpmap/fxfe507_00.pdf",
+          "source_sha256": "9f189b0099ba726f7976f9d6b367c63ff123ac1045857dad40e393fe8be69f67",
+          "retrieved_at": "2026-12-24T07:11:46.202890+00:00",
+          "features": "experimental-snapshot",
+          "pages": [
+            {
+              "number": 1,
+              "width": 2048,
+              "height": 3101,
+              "image_sha256": "209a55160a2b831dd45fb8a1a971e4e989ad0fa0c17084f4da9a7fc696280d89",
+              "image_path": "assets/charts/fxfe507-00-9f189b0099ba-p1.png"
+            }
+          ],
+          "analysis_path": "assets/analysis/fxfe507-00-9f189b0099ba.json",
+          "analysis_sha256": "e09b7713aea437d48d6951f28821a28a490a43f2e70a959b9d9a242dbf543994"
+        },
+        {
+          "id": "fxfe507-12-0f0717b7ed35",
+          "label": "2026-12-23 12:00 UTC",
+          "source_url": "https://www.jma.go.jp/bosai/numericmap/data/nwpmap/fxfe507_12.pdf",
+          "source_sha256": "0f0717b7ed35d563ce80fd0e344d14a4fc78ac72d362f94db34a5485383fe916",
+          "retrieved_at": "2026-12-24T07:11:46.202890+00:00",
+          "features": "experimental-snapshot",
+          "pages": [
+            {
+              "number": 1,
+              "width": 2048,
+              "height": 3101,
+              "image_sha256": "1f0f0703018927ee88f52052185e68cfed46542a2c3e1bbdefed601aae6e4295",
+              "image_path": "assets/charts/fxfe507-12-0f0717b7ed35-p1.png"
+            }
+          ],
+          "analysis_path": "assets/analysis/fxfe507-12-0f0717b7ed35.json",
+          "analysis_sha256": "61a1bfee55e02b1fb157760d19254f4329bb698ac6c976b7f07aa365979e7235"
+        },
         {
           "id": "fxfe507-12-20261005",
           "label": "2026-10-04 12:00 UTC",
@@ -1719,6 +2194,25 @@
       "interval": "24時間毎",
       "variants": [
         {
+          "id": "feas502-12-627925e7400f",
+          "label": "2026-12-23 12:00 UTC",
+          "source_url": "https://www.jma.go.jp/bosai/numericmap/data/nwpmap/feas502_12.pdf",
+          "source_sha256": "627925e7400f0809823bd46090aa9bf349b80d9086c48044575995fb6d62daed",
+          "retrieved_at": "2026-12-24T07:11:46.202890+00:00",
+          "features": "experimental-snapshot",
+          "pages": [
+            {
+              "number": 1,
+              "width": 2048,
+              "height": 2605,
+              "image_sha256": "18790cc31d2194dbeceec8a116e4095d7e79ae33849016b0ddbde73e2afa996a",
+              "image_path": "assets/charts/feas502-12-627925e7400f-p1.png"
+            }
+          ],
+          "analysis_path": "assets/analysis/feas502-12-627925e7400f.json",
+          "analysis_sha256": "ca01b165128963650d72d75a290514e73197e59831328b03200fe3afb628b8ec"
+        },
+        {
           "id": "feas502-12-20261005",
           "label": "2026-10-04 12:00 UTC",
           "source_url": "https://www.jma.go.jp/bosai/numericmap/data/nwpmap/feas502_12.pdf",
@@ -1767,6 +2261,25 @@
       "period": "48時間",
       "interval": "24時間毎",
       "variants": [
+        {
+          "id": "feas504-12-f622bc6b9d77",
+          "label": "2026-12-23 12:00 UTC",
+          "source_url": "https://www.jma.go.jp/bosai/numericmap/data/nwpmap/feas504_12.pdf",
+          "source_sha256": "f622bc6b9d77efea0c5fe41eafa85e4452dd7fa8d9e47ee5c66bc88d50d5e11e",
+          "retrieved_at": "2026-12-24T07:11:46.202890+00:00",
+          "features": "experimental-snapshot",
+          "pages": [
+            {
+              "number": 1,
+              "width": 2048,
+              "height": 2605,
+              "image_sha256": "5d13450754b4e3b4df094aaafd0d65f54850bb41e22ddb38a3e371843889b589",
+              "image_path": "assets/charts/feas504-12-f622bc6b9d77-p1.png"
+            }
+          ],
+          "analysis_path": "assets/analysis/feas504-12-f622bc6b9d77.json",
+          "analysis_sha256": "517462918b5f30f340e6bb7986b802c946de8317e65cf44f5857d7143ab753e3"
+        },
         {
           "id": "feas504-12-20261005",
           "label": "2026-10-04 12:00 UTC",
@@ -1817,6 +2330,25 @@
       "interval": "24時間毎",
       "variants": [
         {
+          "id": "feas507-12-f9b91bae5ce8",
+          "label": "2026-12-23 12:00 UTC",
+          "source_url": "https://www.jma.go.jp/bosai/numericmap/data/nwpmap/feas507_12.pdf",
+          "source_sha256": "f9b91bae5ce87f44113e81e3c34481ca1c73f816dc6f9ac4436ae4c47e766f4a",
+          "retrieved_at": "2026-12-24T07:11:46.202890+00:00",
+          "features": "experimental-snapshot",
+          "pages": [
+            {
+              "number": 1,
+              "width": 2048,
+              "height": 2605,
+              "image_sha256": "efd1f56f124fe232467df5970cd6666c233c01f761e0b981936d8526295864f1",
+              "image_path": "assets/charts/feas507-12-f9b91bae5ce8-p1.png"
+            }
+          ],
+          "analysis_path": "assets/analysis/feas507-12-f9b91bae5ce8.json",
+          "analysis_sha256": "a836488dcd6a7bcb0b31af5bdd8b1211a34e9f36df46c6bef5f6a7f7a7d39dbd"
+        },
+        {
           "id": "feas507-12-20261005",
           "label": "2026-10-04 12:00 UTC",
           "source_url": "https://www.jma.go.jp/bosai/numericmap/data/nwpmap/feas507_12.pdf",
@@ -1865,6 +2397,25 @@
       "period": "96時間",
       "interval": "24時間毎",
       "variants": [
+        {
+          "id": "feas509-12-e2279a18bda7",
+          "label": "2026-12-23 12:00 UTC",
+          "source_url": "https://www.jma.go.jp/bosai/numericmap/data/nwpmap/feas509_12.pdf",
+          "source_sha256": "e2279a18bda7ac8891f29870a8da0c2d5f0807965ca0806121255b1b7a694850",
+          "retrieved_at": "2026-12-24T07:11:46.202890+00:00",
+          "features": "experimental-snapshot",
+          "pages": [
+            {
+              "number": 1,
+              "width": 2048,
+              "height": 2605,
+              "image_sha256": "1437a30c4d14730acdbe68ca212ce86e5c2cd4c08d609b5d6a4cfb7f645aad18",
+              "image_path": "assets/charts/feas509-12-e2279a18bda7-p1.png"
+            }
+          ],
+          "analysis_path": "assets/analysis/feas509-12-e2279a18bda7.json",
+          "analysis_sha256": "1eacb2f029142e93cac8ca4ecdc7bcaa2fdeddb8c79f1463ca3d81ed24c27641"
+        },
         {
           "id": "feas509-12-20261005",
           "label": "2026-10-04 12:00 UTC",
@@ -1915,6 +2466,25 @@
       "interval": "24時間毎",
       "variants": [
         {
+          "id": "feas512-12-49db46838b13",
+          "label": "2026-12-23 12:00 UTC",
+          "source_url": "https://www.jma.go.jp/bosai/numericmap/data/nwpmap/feas512_12.pdf",
+          "source_sha256": "49db46838b13e59bcda3694594601d2328ef88dc2cfee6e0bccc292cc8face67",
+          "retrieved_at": "2026-12-24T07:11:46.202890+00:00",
+          "features": "experimental-snapshot",
+          "pages": [
+            {
+              "number": 1,
+              "width": 2048,
+              "height": 2605,
+              "image_sha256": "84c927f95cb12208fe8f8276836eb4154c770186324577107b457d870944e993",
+              "image_path": "assets/charts/feas512-12-49db46838b13-p1.png"
+            }
+          ],
+          "analysis_path": "assets/analysis/feas512-12-49db46838b13.json",
+          "analysis_sha256": "b30b2493c6d185116dc438dc61492567de86397d19ed629e8f10e960837482cc"
+        },
+        {
           "id": "feas512-12-20261005",
           "label": "2026-10-04 12:00 UTC",
           "source_url": "https://www.jma.go.jp/bosai/numericmap/data/nwpmap/feas512_12.pdf",
@@ -1963,6 +2533,25 @@
       "period": "144時間",
       "interval": "24時間毎",
       "variants": [
+        {
+          "id": "feas514-12-631fa39de3be",
+          "label": "2026-12-23 12:00 UTC",
+          "source_url": "https://www.jma.go.jp/bosai/numericmap/data/nwpmap/feas514_12.pdf",
+          "source_sha256": "631fa39de3be4d74fe97aa2e1c7d180f7d7bfe782df18a615275636102d700e1",
+          "retrieved_at": "2026-12-24T07:11:46.202890+00:00",
+          "features": "experimental-snapshot",
+          "pages": [
+            {
+              "number": 1,
+              "width": 2048,
+              "height": 2605,
+              "image_sha256": "17ea96956e47e4d02f31a847af39fd38fd30377dd0f2e42b269eac98bf2c7ee8",
+              "image_path": "assets/charts/feas514-12-631fa39de3be-p1.png"
+            }
+          ],
+          "analysis_path": "assets/analysis/feas514-12-631fa39de3be.json",
+          "analysis_sha256": "e61d4972a3813f58f81820099907c535154074619249d32bc5bd62cd684d9bdd"
+        },
         {
           "id": "feas514-12-20261005",
           "label": "2026-10-04 12:00 UTC",
@@ -2013,6 +2602,25 @@
       "interval": "24時間毎",
       "variants": [
         {
+          "id": "feas516-12-79f99ff0d5bf",
+          "label": "2026-12-23 12:00 UTC",
+          "source_url": "https://www.jma.go.jp/bosai/numericmap/data/nwpmap/feas516_12.pdf",
+          "source_sha256": "79f99ff0d5bfe1ee619e98c4b818fcb6ec6117eabef398917e040476931f322b",
+          "retrieved_at": "2026-12-24T07:11:46.202890+00:00",
+          "features": "experimental-snapshot",
+          "pages": [
+            {
+              "number": 1,
+              "width": 2048,
+              "height": 2605,
+              "image_sha256": "7e35ada1f021e7cbfbc16b4523c2b9f1f5e38518a7c0b99c5f258fd73737cd40",
+              "image_path": "assets/charts/feas516-12-79f99ff0d5bf-p1.png"
+            }
+          ],
+          "analysis_path": "assets/analysis/feas516-12-79f99ff0d5bf.json",
+          "analysis_sha256": "134a949c551ca8cca34ab2272d167e137d2524083782669fe7cabf3c8e435b58"
+        },
+        {
           "id": "feas516-12-20261005",
           "label": "2026-10-04 12:00 UTC",
           "source_url": "https://www.jma.go.jp/bosai/numericmap/data/nwpmap/feas516_12.pdf",
@@ -2061,6 +2669,25 @@
       "period": "192時間",
       "interval": "24時間毎",
       "variants": [
+        {
+          "id": "feas519-12-5d0bc4418e4d",
+          "label": "2026-12-23 12:00 UTC",
+          "source_url": "https://www.jma.go.jp/bosai/numericmap/data/nwpmap/feas519_12.pdf",
+          "source_sha256": "5d0bc4418e4dd902d4337d123b0a5d6bcd135420609218a59deae5d43fbd65c5",
+          "retrieved_at": "2026-12-24T07:11:46.202890+00:00",
+          "features": "experimental-snapshot",
+          "pages": [
+            {
+              "number": 1,
+              "width": 2048,
+              "height": 2605,
+              "image_sha256": "610ac69ac5e2d0db0ee916c18bae5edfc7cad3e5eba457638e9cff1e2e02a08f",
+              "image_path": "assets/charts/feas519-12-5d0bc4418e4d-p1.png"
+            }
+          ],
+          "analysis_path": "assets/analysis/feas519-12-5d0bc4418e4d.json",
+          "analysis_sha256": "82ee30939abad34f2803bd2be5fc05707f798696a3f3255c63972a13e228c5a4"
+        },
         {
           "id": "feas519-12-20261005",
           "label": "2026-10-04 12:00 UTC",
@@ -2111,6 +2738,25 @@
       "interval": "24時間毎",
       "variants": [
         {
+          "id": "feas521-12-40b39a167050",
+          "label": "2026-12-23 12:00 UTC",
+          "source_url": "https://www.jma.go.jp/bosai/numericmap/data/nwpmap/feas521_12.pdf",
+          "source_sha256": "40b39a167050d4a431711aeae9b7bacc7228a3ca82c689134155ac83f12a2450",
+          "retrieved_at": "2026-12-24T07:11:46.202890+00:00",
+          "features": "experimental-snapshot",
+          "pages": [
+            {
+              "number": 1,
+              "width": 2048,
+              "height": 2605,
+              "image_sha256": "54b0c38f8cc35104ac4d81a992372f2e4ebf4851cfbe6002d0937899a3eb28f4",
+              "image_path": "assets/charts/feas521-12-40b39a167050-p1.png"
+            }
+          ],
+          "analysis_path": "assets/analysis/feas521-12-40b39a167050.json",
+          "analysis_sha256": "aaafe228dced0f1870e18847f290d6f713e9faf27775196914e97f964d644b5b"
+        },
+        {
           "id": "feas521-12-20261005",
           "label": "2026-10-04 12:00 UTC",
           "source_url": "https://www.jma.go.jp/bosai/numericmap/data/nwpmap/feas521_12.pdf",
@@ -2160,6 +2806,25 @@
       "interval": "24時間毎",
       "variants": [
         {
+          "id": "feas524-12-c9042dba1b2a",
+          "label": "2026-12-23 12:00 UTC",
+          "source_url": "https://www.jma.go.jp/bosai/numericmap/data/nwpmap/feas524_12.pdf",
+          "source_sha256": "c9042dba1b2a9d115553cf25afb4cb57365883ecd8083933dffb358885770607",
+          "retrieved_at": "2026-12-24T07:11:46.202890+00:00",
+          "features": "experimental-snapshot",
+          "pages": [
+            {
+              "number": 1,
+              "width": 2048,
+              "height": 2605,
+              "image_sha256": "4d1daa26a0b37601314ab321bdff9fd61c43d9ea6e41cf03c7f7951934a049a9",
+              "image_path": "assets/charts/feas524-12-c9042dba1b2a-p1.png"
+            }
+          ],
+          "analysis_path": "assets/analysis/feas524-12-c9042dba1b2a.json",
+          "analysis_sha256": "16336d466ea8ef3974b35512511090bc1ee9b216bd9b5b4a3345ac2bea7786b9"
+        },
+        {
           "id": "feas524-12-20261005",
           "label": "2026-10-04 12:00 UTC",
           "source_url": "https://www.jma.go.jp/bosai/numericmap/data/nwpmap/feas524_12.pdf",
@@ -2208,6 +2873,25 @@
       "period": "264時間",
       "interval": "24時間毎",
       "variants": [
+        {
+          "id": "feas526-12-7acf03573fe4",
+          "label": "2026-12-23 12:00 UTC",
+          "source_url": "https://www.jma.go.jp/bosai/numericmap/data/nwpmap/feas526_12.pdf",
+          "source_sha256": "7acf03573fe413dc494150f85fcad34deeb79920e4babc27a14a028711035def",
+          "retrieved_at": "2026-12-24T07:11:46.202890+00:00",
+          "features": "experimental-snapshot",
+          "pages": [
+            {
+              "number": 1,
+              "width": 2048,
+              "height": 2605,
+              "image_sha256": "1d42b37817599fdd627402382b38cde4485cdb72ad905b187a3b244228e14c7e",
+              "image_path": "assets/charts/feas526-12-7acf03573fe4-p1.png"
+            }
+          ],
+          "analysis_path": "assets/analysis/feas526-12-7acf03573fe4.json",
+          "analysis_sha256": "df53c12ded9b6e1ce74df030a82badf2e4244b3e1f508a917c1cec2559e8c298"
+        },
         {
           "id": "feas526-12-20261005",
           "label": "2026-10-04 12:00 UTC",

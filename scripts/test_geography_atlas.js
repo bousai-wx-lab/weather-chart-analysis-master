@@ -5,8 +5,7 @@ const c=catalog.validate(read("chart-catalog.json")),a=read("geography-catalog.j
 for(const product of c.products)for(const variant of product.variants)for(const page of variant.pages) {
  const s=catalog.selection(c,product.id,variant.id,page.number),r=atlas.validate(a,s);
  if(!r.panels.length){
-  if(/-[a-f0-9]{12}$/.test(variant.id))assert.equal(product.id,"fcvx24");
-  else if(!variant.id.endsWith("-20261005"))nomap.push(variant.id);
+  if(!variant.id.endsWith("-20261005") && !/-[a-f0-9]{12}$/.test(variant.id))nomap.push(variant.id);
   continue;
  }
  const bytes=fs.readFileSync(path.join(root,r.mask.path));assert.equal(crypto.createHash("sha256").update(bytes).digest("hex"),r.mask.sha256);

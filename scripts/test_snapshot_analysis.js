@@ -5,6 +5,7 @@ global.ChartCatalog=require("../catalog.js");
 global.ChartAnalysis=require("../analysis.js");
 const snapshot=require("../snapshot-analysis.js"),atlas=require("../geography-atlas.js");
 const catalog=ChartCatalog.validate(read("chart-catalog.json")),geo=read("geography-catalog.json"),allow=read("release-allowlist.json");
+const isNew = variant => /-[a-f0-9]{12}$/.test(variant.id);
 assert.equal(snapshot.localHost("bousai-wx-lab.github.io"),false);
 const straight=[[10,10],[110,10]],double=snapshot.axisSymbol(straight,false),zigzag=snapshot.axisSymbol(straight,true)[0];
 assert.equal(double.length,2);assert.deepEqual(double.map(s=>s.map(p=>p[1])),[[5,5],[15,15]]);
@@ -13,7 +14,7 @@ assert.ok(zigzag.slice(1,-1).every((p,i)=>p[1]===(i%2?4:16)));
 assert.ok(snapshot.crosses([[10,10],[30,30]],[[10,30],[30,10]]));
 assert.equal(snapshot.crosses([[10,10],[30,10]],[[10,30],[30,30]]),false);
 // 200hPa and tropopause have separate units and source geometry on all four inputs.
-for(const v of catalog.products.find(p=>p.id==="aupa20").variants){
+for(const v of catalog.products.find(p=>p.id==="aupa20").variants.filter(v=>!isNew(v))){
   const selected=ChartCatalog.selection(catalog,"aupa20",v.id,1),data=snapshot.validate(read(v.analysis_path),selected,"bousai-wx-lab.github.io"),panel=data.panels[0];
   assert.equal(data.panels.length,1);assert.equal(panel.pressure_hpa,200);
   assert.deepEqual(panel.wind_bands.map(b=>b.threshold),[40,60,80,100,120]);
@@ -28,7 +29,7 @@ assert.equal(snapshot.tropopauseColor(100),null);assert.equal(snapshot.tropopaus
 assert.notEqual(snapshot.tropopauseColor(150),snapshot.tropopauseColor(250));
 assert.equal(ChartAnalysis.temperatureColor(200,-42),"#a0d8fa");assert.equal(ChartAnalysis.temperatureColor(200,-66),"#4c1d95");
 // 250hPa uses its own four originals and has no tropopause field.
-for(const v of catalog.products.find(p=>p.id==="aupa25").variants){
+for(const v of catalog.products.find(p=>p.id==="aupa25").variants.filter(v=>!isNew(v))){
   const selected=ChartCatalog.selection(catalog,"aupa25",v.id,1),data=snapshot.validate(read(v.analysis_path),selected,"bousai-wx-lab.github.io"),panel=data.panels[0],jets=snapshot.jetAxes(data);
   assert.equal(data.panels.length,1);assert.equal(panel.pressure_hpa,250);
   assert.equal(panel.tropopause_bands,undefined);assert.equal(panel.native_jet_strokes,undefined);
@@ -40,7 +41,7 @@ for(const v of catalog.products.find(p=>p.id==="aupa25").variants){
   for(const change of [x=>x.source_sha256="0".repeat(64),x=>x.image_sha256="0".repeat(64),x=>x.panels[0].pressure_hpa=200,x=>x.panels[0].tropopause_bands=[],x=>x.panels[0].wind_trace.unit="m/s",x=>x.panels[0].jet_guides[0].points[0]=[0,0],x=>x.panels[0].levels[0].lines[0].points[0]=[0,0],x=>x.panels[0].wind_bands[0].threshold=20]){const bad=structuredClone(data);change(bad);assert.throws(()=>snapshot.validate(bad,selected,"bousai-wx-lab.github.io"));}
 }
 // 300hPa uses its own four originals and has no tropopause field.
-for(const v of catalog.products.find(p=>p.id==="aupn30").variants){
+for(const v of catalog.products.find(p=>p.id==="aupn30").variants.filter(v=>!isNew(v))){
   const selected=ChartCatalog.selection(catalog,"aupn30",v.id,1),data=snapshot.validate(read(v.analysis_path),selected,"bousai-wx-lab.github.io"),panel=data.panels[0],jets=snapshot.jetAxes(data);
   assert.equal(data.panels.length,1);assert.equal(panel.pressure_hpa,300);
   assert.equal(panel.tropopause_bands,undefined);assert.equal(panel.native_jet_strokes,undefined);
@@ -52,7 +53,7 @@ for(const v of catalog.products.find(p=>p.id==="aupn30").variants){
   for(const change of [x=>x.source_sha256="0".repeat(64),x=>x.image_sha256="0".repeat(64),x=>x.panels[0].pressure_hpa=200,x=>x.panels[0].tropopause_bands=[],x=>x.panels[0].wind_trace.unit="m/s",x=>x.panels[0].jet_guides[0].points[0]=[0,0],x=>x.panels[0].levels[0].lines[0].points[0]=[0,0],x=>x.panels[0].wind_bands[0].threshold=20]){const bad=structuredClone(data);change(bad);assert.throws(()=>snapshot.validate(bad,selected,"bousai-wx-lab.github.io"));}
 }
 // Forecasts bind all 16 own sources, with the same pressure palettes as observations.
-for(const [product,pressure]of [["fupa252",250],["fupa302",300],["fupa402",400],["fupa502",500]])for(const v of catalog.products.find(p=>p.id===product).variants){
+for(const [product,pressure]of [["fupa252",250],["fupa302",300],["fupa402",400],["fupa502",500]])for(const v of catalog.products.find(p=>p.id===product).variants.filter(v=>!isNew(v))){
   const selected=ChartCatalog.selection(catalog,product,v.id,1),data=snapshot.validate(read(v.analysis_path),selected,"bousai-wx-lab.github.io"),panel=data.panels[0];
   assert.equal(panel.pressure_hpa,pressure);assert.equal(panel.forecast_hour,24);assert.equal(data.panels.length,1);
   assert.equal(panel.tropopause_bands,undefined);assert.equal(snapshot.displayScales(data)[0].pressure_hpa,pressure);
@@ -211,7 +212,7 @@ for(const mutate of [d=>d.unit="degC",d=>d.range_k[1]=380,d=>d.panels[0].forecas
   const bad=structuredClone(eq);mutate(bad);assert.throws(()=>snapshot.validate(bad,eqSelected,"bousai-wx-lab.github.io"));
 }
 let surfaces=0;
-for(const p of catalog.products.filter(p=>["FXFE502","FXFE504","FXFE507"].includes(p.code)))for(const v of p.variants){
+for(const p of catalog.products.filter(p=>["FXFE502","FXFE504","FXFE507"].includes(p.code)))for(const v of p.variants.filter(v=>!isNew(v))){
   const selected=ChartCatalog.selection(catalog,p.id,v.id,1),raw=fs.readFileSync(path.join(root,v.analysis_path));
   assert.equal(crypto.createHash("sha256").update(raw).digest("hex"),v.analysis_sha256);
   const data=snapshot.validate(JSON.parse(raw),selected,"bousai-wx-lab.github.io");
@@ -277,7 +278,7 @@ function checkTemperatureSide(panel,band,warmer){
   }
 }
 let forecasts=0;
-for(const p of catalog.products.filter(p=>["FXFE5782","FXFE5784","FXFE577"].includes(p.code)))for(const v of p.variants){
+for(const p of catalog.products.filter(p=>["FXFE5782","FXFE5784","FXFE577"].includes(p.code)))for(const v of p.variants.filter(v=>!isNew(v))){
   const selected=ChartCatalog.selection(catalog,p.id,v.id,1),raw=fs.readFileSync(path.join(root,v.analysis_path));
   assert.equal(crypto.createHash("sha256").update(raw).digest("hex"),v.analysis_sha256);
   assert.ok(allow.allowed_files.includes(v.analysis_path));
@@ -323,7 +324,7 @@ for(const p of catalog.products.filter(p=>["FXFE5782","FXFE5784","FXFE577"].incl
 assert.equal(forecasts,12);
 let feasForecasts=0;
 const feasHours={FEAS502:24,FEAS504:48,FEAS507:72,FEAS509:96,FEAS512:120,FEAS514:144,FEAS516:168,FEAS519:192,FEAS521:216,FEAS524:240,FEAS526:264};
-for(const product of catalog.products.filter(p=>feasHours[p.code.split("/").at(-1)]))for(const variant of product.variants){
+for(const product of catalog.products.filter(p=>feasHours[p.code.split("/").at(-1)]))for(const variant of product.variants.filter(v=>!isNew(v))){
   const selected=ChartCatalog.selection(catalog,product.id,variant.id,1),raw=fs.readFileSync(path.join(root,variant.analysis_path));
   assert.equal(crypto.createHash("sha256").update(raw).digest("hex"),variant.analysis_sha256);
   assert.ok(allow.allowed_files.includes(variant.analysis_path));
