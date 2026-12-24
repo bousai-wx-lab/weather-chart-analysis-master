@@ -533,6 +533,46 @@
           "height": 2048
         }
       }
+    },
+    {
+      "product": "fefe19",
+      "variant": "fefe19-54abb4ccfcec",
+      "page": 1,
+      "source_sha256": "54abb4ccfcec0208514bd786c664a315f5bf6ac37da618a43c17d72920daf873",
+      "image_sha256": "9eb96eab1025f15403a02e64587168467ff94c44eab9274c768fb50253d1bcb1",
+      "width": 2068,
+      "height": 2048,
+      "layers": {
+        "precipitation": {
+          "path": "assets/ensemble/fefe19-54abb4ccfcec-precipitation.png",
+          "sha256": "fd574913cabe574977978d86dc524c2d80f926222a648d90467fd81aecbd0391",
+          "width": 2068,
+          "height": 2048
+        },
+        "symbols": {
+          "path": "assets/ensemble/fefe19-54abb4ccfcec-symbols.png",
+          "sha256": "e41f2909ef9b24ab93316beb4555cb06da4d67a50e842b8d2c04ba6a8794b25e",
+          "width": 2068,
+          "height": 2048
+        }
+      }
+    },
+    {
+      "product": "fcvx24",
+      "variant": "fcvx24-12-3127010e47ec",
+      "page": 1,
+      "source_sha256": "3127010e47ec2d7cce5dfb7ac400fd5eb25bb5e209fcdeceb562c265e766e7b9",
+      "image_sha256": "d98128f0179f7c633aac2f0a6498cdfb6fd21e44e28a1e4a034897f61ac7592c",
+      "width": 2048,
+      "height": 2803,
+      "layers": {
+        "anomaly": {
+          "path": "assets/ensemble/fcvx24-12-3127010e47ec-anomaly.png",
+          "sha256": "59bd8bcd019afa55fca66d5813de12d61cccc3e2cd83156a3164c718891dc631",
+          "width": 2048,
+          "height": 2803
+        }
+      }
     }
   ]
 }
