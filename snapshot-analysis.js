@@ -147,7 +147,7 @@ const SnapshotAnalysis = (() => {
         if(p.wind_bands.some(b=>(!data.product.startsWith("FUPA")&&!b.rings.length)||b.rings.some(r=>!r.every(within)))||!p.levels.length||p.levels.some(l=>l.temperature_c%6||l.lines.some(ln=>ln.value_origin!=="printed_stamp_sequence"||!ln.points.every(within)||ln.points.slice(1).some((q,j)=>Math.hypot(q[0]-ln.points[j][0],q[1]-ln.points[j][1])>110.02))))throw Error("Upper-air field outside frame or stamp sequence");
         if(!p.excluded_boxes?.length||p.excluded_boxes.some(b=>b.length!==4||!b.every(Number.isFinite)||b[0]>=b[2]||b[1]>=b[3]))throw Error("Missing upper-air legend masks");
       }
-      if(data.product==="AUPA20") {
+      if(data.product==="AUPA20" && !data.printed_only) {
         const trace=p.tropopause_trace,levels=p.tropopause_levels,bands=p.tropopause_bands;
         const within=q=>point(q)&&q[0]>=p.bounds[0]-.02&&q[1]>=p.bounds[1]-.02&&q[0]<=p.bounds[2]+.02&&q[1]<=p.bounds[3]+.02;
         if(p.pressure_hpa!==200||p.troughs.length||p.ridges.length||p.jet_guides?.length||p.wind_bands?.length!==5||p.wind_trace?.unit!=="kt"||p.wind_trace.interval!==20||!Number.isFinite(p.wind_trace.order_fit_cost)||p.wind_trace.order_fit_cost>2||trace?.unit!=="hPa"||trace.interval!==50||trace.label_interval!==100||!Number.isFinite(trace.order_fit_cost)||(!Number.isInteger(trace.source_contours)||trace.source_contours<=0)||trace.order_fit_cost/trace.source_contours>1||!levels?.length||bands?.length!==levels.length||!trace.labels?.length||trace.labels.some(l=>!Number.isFinite(l.value)||l.value<100||l.value>500||l.value%100||!within(l.point)))throw Error("Invalid AUPA20 source fields");

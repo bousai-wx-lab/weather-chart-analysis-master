@@ -510,6 +510,29 @@
           "height": 2048
         }
       }
+    },
+    {
+      "product": "fefe19",
+      "variant": "fefe19-1bafc6188ef6",
+      "page": 1,
+      "source_sha256": "1bafc6188ef679c77a65e39a0a787c68ae0923675510889e44c0d0c43c35e7b6",
+      "image_sha256": "0c609951737d2b6c9f61e831497514ef9e680a44f02991e300529ca107e24d87",
+      "width": 2068,
+      "height": 2048,
+      "layers": {
+        "precipitation": {
+          "path": "assets/ensemble/fefe19-1bafc6188ef6-precipitation.png",
+          "sha256": "c8bb068d9c0a1397478af17974452f76d88786f2145e1a607ce8c305e7268481",
+          "width": 2068,
+          "height": 2048
+        },
+        "symbols": {
+          "path": "assets/ensemble/fefe19-1bafc6188ef6-symbols.png",
+          "sha256": "1c9c898cccc42ef3b743d2b2f9f0c1a30b55dc8707333267c6e6f8b02f0c5ae8",
+          "width": 2068,
+          "height": 2048
+        }
+      }
     }
   ]
 }

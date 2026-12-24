@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "compiled_at": "2026-12-24T07:17:46.700690+00:00",
+  "compiled_at": "2026-12-24T07:31:15.384181+00:00",
   "refresh": "none",
   "catalog_urls": [
     "https://www.jma.go.jp/bosai/numericmap/#type=upper",
@@ -15,6 +15,25 @@
       "period": "",
       "interval": "12時間毎",
       "variants": [
+        {
+          "id": "aupa20-00-1a83b288a5fc",
+          "label": "2026-12-24 00:00 UTC",
+          "source_url": "https://www.jma.go.jp/bosai/numericmap/data/nwpmap/aupa20_00.pdf",
+          "source_sha256": "1a83b288a5fc345197e6c9c1093a757f99a9feeacf467e2ff1ce3cc8bc06d620",
+          "retrieved_at": "2026-12-24T06:59:37.726852+00:00",
+          "features": "experimental-snapshot",
+          "pages": [
+            {
+              "number": 1,
+              "width": 2048,
+              "height": 1760,
+              "image_sha256": "2e92023e4435e4aeb39a8d2d116e65212ca658fdd11d1c56df983bd98afba0a6",
+              "image_path": "assets/charts/aupa20-00-1a83b288a5fc-p1.png"
+            }
+          ],
+          "analysis_path": "assets/analysis/aupa20-00-1a83b288a5fc.json",
+          "analysis_sha256": "72406a0f86e5a5921b2765a1787204b333996a5eda71eeac8c4c9d95f30d85d3"
+        },
         {
           "id": "aupa20-12-dde0e150e0eb",
           "label": "2026-12-23 12:00 UTC",
@@ -3023,6 +3042,23 @@
       "period": "1週間",
       "interval": "24時間毎",
       "variants": [
+        {
+          "id": "fefe19-1bafc6188ef6",
+          "label": "2026-12-23 12:00 UTC",
+          "source_url": "https://www.jma.go.jp/bosai/numericmap/data/nwpmap/fefe19.png",
+          "source_sha256": "1bafc6188ef679c77a65e39a0a787c68ae0923675510889e44c0d0c43c35e7b6",
+          "retrieved_at": "2026-12-24T06:59:38.319764+00:00",
+          "features": "manual",
+          "pages": [
+            {
+              "number": 1,
+              "width": 2068,
+              "height": 2048,
+              "image_sha256": "0c609951737d2b6c9f61e831497514ef9e680a44f02991e300529ca107e24d87",
+              "image_path": "assets/charts/fefe19-1bafc6188ef6-p1.png"
+            }
+          ]
+        },
         {
           "id": "fefe19-20261005",
           "label": "2026-10-03 12:00 UTC",

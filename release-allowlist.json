@@ -11,6 +11,7 @@
     "analysis-guide.js",
     "analysis.js",
     "app.js",
+    "assets/analysis/aupa20-00-1a83b288a5fc.json",
     "assets/analysis/aupa20-00-20261005.json",
     "assets/analysis/aupa20-00.json",
     "assets/analysis/aupa20-12-20261005.json",
@@ -138,6 +139,7 @@
     "assets/analysis/fxjp854-12-20261005-equivalent.json",
     "assets/aupq35.png",
     "assets/blue-marble-chart.png",
+    "assets/charts/aupa20-00-1a83b288a5fc-p1.png",
     "assets/charts/aupa20-00-20261005-aa6d4731e005-p1.png",
     "assets/charts/aupa20-00-b6c7610654ad-p1.png",
     "assets/charts/aupa20-12-20261005-b5c3063b73ae-p1.png",
@@ -235,6 +237,7 @@
     "assets/charts/feas526-12-20261005-2692e3acc144-p1.png",
     "assets/charts/feas526-12-58c0d784bc23-p1.png",
     "assets/charts/feas526-12-7acf03573fe4-p1.png",
+    "assets/charts/fefe19-1bafc6188ef6-p1.png",
     "assets/charts/fefe19-20261005-243c593c4c06-p1.png",
     "assets/charts/fefe19-e50a0014127d-p1.png",
     "assets/charts/fupa252-00-18454f2db41e-p1.png",
@@ -317,6 +320,8 @@
     "assets/ensemble/fcvx24-12-20261005-anomaly.png",
     "assets/ensemble/fcvx24-12-62a96b27f6be-anomaly.png",
     "assets/ensemble/fcvx24-12-anomaly.png",
+    "assets/ensemble/fefe19-1bafc6188ef6-precipitation.png",
+    "assets/ensemble/fefe19-1bafc6188ef6-symbols.png",
     "assets/ensemble/fefe19-20261005-precipitation.png",
     "assets/ensemble/fefe19-20261005-symbols.png",
     "assets/ensemble/fefe19-precipitation.png",
@@ -2616,6 +2621,46 @@
       "height": 1760,
       "bit_depth": 8,
       "color_type": 2
+    },
+    {
+      "path": "assets/ensemble/fefe19-1bafc6188ef6-precipitation.png",
+      "bytes": 44758,
+      "sha256": "c8bb068d9c0a1397478af17974452f76d88786f2145e1a607ce8c305e7268481",
+      "mime_type": "image/png",
+      "width": 2068,
+      "height": 2048,
+      "bit_depth": 8,
+      "color_type": 6
+    },
+    {
+      "path": "assets/ensemble/fefe19-1bafc6188ef6-symbols.png",
+      "bytes": 20614,
+      "sha256": "1c9c898cccc42ef3b743d2b2f9f0c1a30b55dc8707333267c6e6f8b02f0c5ae8",
+      "mime_type": "image/png",
+      "width": 2068,
+      "height": 2048,
+      "bit_depth": 8,
+      "color_type": 6
+    },
+    {
+      "path": "assets/charts/fefe19-1bafc6188ef6-p1.png",
+      "bytes": 171489,
+      "sha256": "0c609951737d2b6c9f61e831497514ef9e680a44f02991e300529ca107e24d87",
+      "mime_type": "image/png",
+      "width": 2068,
+      "height": 2048,
+      "bit_depth": 8,
+      "color_type": 2
+    },
+    {
+      "path": "assets/charts/aupa20-00-1a83b288a5fc-p1.png",
+      "bytes": 1208062,
+      "sha256": "2e92023e4435e4aeb39a8d2d116e65212ca658fdd11d1c56df983bd98afba0a6",
+      "mime_type": "image/png",
+      "width": 2048,
+      "height": 1760,
+      "bit_depth": 8,
+      "color_type": 2
     }
   ],
   "allowed_historical_binary_assets": [
@@ -2900,7 +2945,7 @@
     "assets/analysis/axfe578-12-20261005.json": 262530,
     "assets/analysis/axfe578-00-20261005.json": 283057,
     "assets/analysis/feas50-12-20261005.json": 278261,
-    "geography-catalog.json": 313704,
+    "geography-catalog.json": 317079,
     "assets/analysis/fxfe5784-00-20261005-colors.json": 417610,
     "assets/analysis/fxfe577-00-colors.json": 208367,
     "assets/analysis/fxfe5784-12-20261005-colors.json": 444161,
@@ -3019,6 +3064,7 @@
     "assets/analysis/fupa302-12-5876894795fb.json": 195802,
     "assets/analysis/fupa402-00-d8ab5785a7be.json": 237914,
     "assets/analysis/fupa402-12-9e43c755b07b.json": 247093,
-    "chart-catalog.json": 157977
+    "chart-catalog.json": 159566,
+    "assets/analysis/aupa20-00-1a83b288a5fc.json": 140361
   }
 }
