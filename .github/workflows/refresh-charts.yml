@@ -41,7 +41,8 @@ jobs:
           python3.12 -m venv "$RUNNER_TEMP/chart-deps"
           "$RUNNER_TEMP/chart-deps/bin/python" -m pip install --only-binary=:all: --require-hashes -r scripts/refresh/requirements.txt
       - name: Verify OCR and analysis rejection contracts
-        run: "$RUNNER_TEMP/chart-deps/bin/python" -B scripts/refresh/test_refresh.py
+        run: |
+          "$RUNNER_TEMP/chart-deps/bin/python" -B scripts/refresh/test_refresh.py
       - name: Collect only changed official plates and prepare checked data
         id: prepare
         env:
