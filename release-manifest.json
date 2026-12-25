@@ -1,18 +1,24 @@
 {
   "schema_version": 1,
   "tool_slug": "weather-chart-analysis-master",
-  "generated_at": "2026-12-25T07:30:32.985768+00:00",
+  "generated_at": "2026-12-25T09:12:10.455659+00:00",
   "files": [
     {
       "path": ".github/workflows/privacy-gate.yml",
-      "bytes": 4478,
-      "sha256": "c2ef9194e10fdd9c02c30cb3c121e07dd5357a3218615edd7a1a3b4785f732de",
+      "bytes": 7318,
+      "sha256": "1c4ddb401eb34518aac47f5c087cb31d50c9fafdb5f62959be46e3f59edd87a6",
+      "mime_type": "application/yaml"
+    },
+    {
+      "path": ".github/workflows/refresh-charts.yml",
+      "bytes": 6304,
+      "sha256": "b52a5815036192815efac254d67b815730af969e810635c6f0e117558981bf5a",
       "mime_type": "application/yaml"
     },
     {
       "path": ".gitignore",
-      "bytes": 21430,
-      "sha256": "e4a0a3245eaf18abf5816aa8fc0d4dc8469bec476fc3be1963e1dcf838018815",
+      "bytes": 21967,
+      "sha256": "43d8b9f7f8e2f82a8827eab6f8f03ea5d679bb550dd8132ef78bc7ef7bde483e",
       "mime_type": "application/octet-stream"
     },
     {
@@ -2837,20 +2843,122 @@
     },
     {
       "path": "release-allowlist.json",
-      "bytes": 125321,
-      "sha256": "1e7c409be272413ed2941759f313e1eeeeeb094242475654a5684990f45fdbab",
+      "bytes": 126087,
+      "sha256": "6d191c213b3c2b1f026d528cf351f195769c02fbb256094eadcd694b32a5a425",
       "mime_type": "application/json"
     },
     {
       "path": "scripts/build_pages_artifact.py",
-      "bytes": 4723,
-      "sha256": "4ce9ae21894448d59bf3cd72a0c8df363ad0a03ec44f24d4246a6856dbc1bb2f",
+      "bytes": 4834,
+      "sha256": "7268127fed156c9db427109b5515d93db4dc71dd64819360a05f350b637b9cb5",
       "mime_type": "text/x-python"
     },
     {
       "path": "scripts/privacy_gate.py",
-      "bytes": 28424,
-      "sha256": "c447258820041b75816891a166087109bfe4c4995d9812b5be758405898fa4a1",
+      "bytes": 28931,
+      "sha256": "5ba1a09d74ed6f05e3cd8616ed34fbf463a10730806aae6fe17e73cd5258c7cd",
+      "mime_type": "text/x-python"
+    },
+    {
+      "path": "scripts/refresh/aupa20.py",
+      "bytes": 17911,
+      "sha256": "ca59a4166fc4c462cce8480df4dc78c55dd4c0a3d7f6f82428d29b46fdeca0c7",
+      "mime_type": "text/x-python"
+    },
+    {
+      "path": "scripts/refresh/aupa25.py",
+      "bytes": 5400,
+      "sha256": "1f087861fed4449bab717594e30acc0bfd8ab03d1399c61712f9f0f4b21945ab",
+      "mime_type": "text/x-python"
+    },
+    {
+      "path": "scripts/refresh/check_delta.py",
+      "bytes": 5304,
+      "sha256": "210fb4a37fbfa681089dc5ec7f7d9685af546a93854e66be9734081c455cbf71",
+      "mime_type": "text/x-python"
+    },
+    {
+      "path": "scripts/refresh/fcvx.py",
+      "bytes": 8568,
+      "sha256": "9925c60974519827337abbc2b7834296163f46212c3bc87588b42bf00da2942c",
+      "mime_type": "text/x-python"
+    },
+    {
+      "path": "scripts/refresh/feas.py",
+      "bytes": 2813,
+      "sha256": "f236bb6d560242dcd60bc9888af188972e314f60bcfcbdf7827fca954e6578ed",
+      "mime_type": "text/x-python"
+    },
+    {
+      "path": "scripts/refresh/fills.js",
+      "bytes": 616,
+      "sha256": "2258bcccae39becfae7abb52ead4b791e50af17300555de81011db514d0133c3",
+      "mime_type": "text/javascript"
+    },
+    {
+      "path": "scripts/refresh/fupa.py",
+      "bytes": 9156,
+      "sha256": "c0fc77b6175492860a22bcecb4bac30fc17f5c827b9182949f8c3b1872f12b5d",
+      "mime_type": "text/x-python"
+    },
+    {
+      "path": "scripts/refresh/fxfe_surface.py",
+      "bytes": 9073,
+      "sha256": "7ba657473e12998f0e2c0a711bae0d385267d96808d94b97f809348a64cd1957",
+      "mime_type": "text/x-python"
+    },
+    {
+      "path": "scripts/refresh/fxfe_temperature.py",
+      "bytes": 4707,
+      "sha256": "f43f9699d5e847a78a74d4b4ba603dc7ab69611a09f40711d1b1f0e8f11f456e",
+      "mime_type": "text/x-python"
+    },
+    {
+      "path": "scripts/refresh/fxjp.py",
+      "bytes": 11283,
+      "sha256": "d1d127fc0020f021be5df69a6a9802b0921f8d7df026f52502a754db7d375f1c",
+      "mime_type": "text/x-python"
+    },
+    {
+      "path": "scripts/refresh/native.py",
+      "bytes": 31050,
+      "sha256": "bc615d9076e3f11dc79d27ff86d293c91e04098e58d09c371d453f328aced93c",
+      "mime_type": "text/x-python"
+    },
+    {
+      "path": "scripts/refresh/pdf_vectors.py",
+      "bytes": 3864,
+      "sha256": "bd31b1c91189b6647274e34542be2a64d0ac6bdbdf75be9ab5f5351fe1abfdcd",
+      "mime_type": "text/x-python"
+    },
+    {
+      "path": "scripts/refresh/printed_identity.py",
+      "bytes": 6019,
+      "sha256": "f592063e45b54aaa0eccc9cfc0ccae07f6ab339969e0171ba9150f2611ca2798",
+      "mime_type": "text/x-python"
+    },
+    {
+      "path": "scripts/refresh/requirements.txt",
+      "bytes": 547,
+      "sha256": "55402ba90d3b929975e9ad9a6ba865862e01c24899a8a8ff57d39a4a86d08c6f",
+      "mime_type": "text/plain"
+    },
+    {
+      "path": "scripts/refresh/test_refresh.py",
+      "bytes": 2620,
+      "sha256": "ac2fa26ee7f844c09b9b6de0b6bb079fd70bd09a0a0e50e7d3c91b25bd121040",
+      "mime_type": "text/x-python"
+    },
+    {
+      "path": "scripts/refresh/update.py",
+      "bytes": 23189,
+      "sha256": "0f23f3c1503e05bb8b352ec951a12d33975c43b2edaa02f33dd9956c28726b6b",
+      "mime_type": "text/x-python"
+    },
+    {
+      "path": "scripts/refresh/weekly.py",
+      "bytes": 6745,
+      "sha256": "1c470d4fd4f0b62e7b9e95a9ac1bc53bebe024e6274401dc5f21912b87338572",
       "mime_type": "text/x-python"
     },
     {
@@ -2910,7 +3018,7 @@
     {
       "path": "scripts/test_pages_release.py",
       "bytes": 4958,
-      "sha256": "2ba828d3ff6d9d07035a5e62947974d8bd629a912a794d1ef69505c5c8676127",
+      "sha256": "90ff3235953eb978105471a0a0a932eb582868327a64030eadf61434c4517382",
       "mime_type": "text/x-python"
     },
     {

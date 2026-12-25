@@ -13,8 +13,8 @@ import tarfile
 import privacy_gate as gate
 
 
-# Preserve the existing Pages file set: only the CI definition is excluded.
-EXCLUDED = frozenset({".github/workflows/privacy-gate.yml"})
+# Keep the new generator, tests and CI definitions out of the Pages artifact.
+EXCLUDED = frozenset({".github/workflows/privacy-gate.yml", ".github/workflows/refresh-charts.yml"})
 
 
 def release_files(root: Path, allowlist: dict) -> dict[str, bytes]:
@@ -23,6 +23,8 @@ def release_files(root: Path, allowlist: dict) -> dict[str, bytes]:
         raise ValueError("invalid release inventory")
     files = {}
     for name in sorted(set(names) - EXCLUDED):
+        if name.startswith("scripts/refresh/"):
+            continue
         path = PurePosixPath(name)
         if path.is_absolute() or ".." in path.parts or str(path) != name:
             raise ValueError("unsafe release path")

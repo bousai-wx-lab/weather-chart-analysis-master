@@ -7,12 +7,23 @@ on:
     branches: [main]
   workflow_dispatch:
     inputs:
+      expected_commit:
+        description: 'Commit already staged by the scheduled chart refresh'
+        type: string
+        default: ''
+      promote_base:
+        description: 'Main commit used to build this scheduled candidate'
+        type: string
+        default: ''
       safety_failure_test:
         description: 'Test only: reject a harmless unlisted file before packaging'
         type: boolean
         default: false
 
 permissions: {}
+defaults:
+  run:
+    shell: bash
 concurrency:
   group: pages-${{ github.ref }}
   cancel-in-progress: false
@@ -32,6 +43,11 @@ jobs:
           ref: ${{ github.event.pull_request.head.sha || github.sha }}
           fetch-depth: 0
           persist-credentials: false
+      - name: Bind refresh dispatch to the selected commit
+        if: ${{ github.event_name == 'workflow_dispatch' && inputs.expected_commit != '' }}
+        env:
+          EXPECTED_COMMIT: ${{ inputs.expected_commit }}
+        run: test "$EXPECTED_COMMIT" = "$GITHUB_SHA"
       - name: Add harmless rejection probe only on requested tests
         if: ${{ github.event_name == 'workflow_dispatch' && inputs.safety_failure_test }}
         run: touch publication-block-test.txt
@@ -41,6 +57,11 @@ jobs:
         run: |
           python3 -B scripts/test_privacy_gate.py
           python3 -B scripts/test_pages_release.py
+      - name: Validate updated chart data against the protected base
+        if: ${{ github.event_name == 'workflow_dispatch' && inputs.promote_base != '' }}
+        env:
+          BASE_SHA: ${{ inputs.promote_base }}
+        run: python3 -B scripts/refresh/check_delta.py "$BASE_SHA" "$GITHUB_SHA"
       - name: Verify JavaScript syntax
         run: |
           node --check app.js
@@ -118,3 +139,38 @@ jobs:
         uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346
         with:
           artifact_name: github-pages-${{ github.run_id }}-${{ github.run_attempt }}
+
+  promote-chart-candidate:
+    needs: [verify-public-surface, build-pages-artifact]
+    if: github.event_name == 'workflow_dispatch' && github.actor == 'github-actions[bot]' && github.repository == 'bousai-wx-lab/weather-chart-analysis-master' && github.ref == 'refs/heads/release/analysis-candidates' && inputs.promote_base != '' && inputs.expected_commit == github.sha
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    permissions:
+      contents: write
+      actions: write
+    env:
+      PYTHONDONTWRITEBYTECODE: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: ${{ github.sha }}
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Guard promotion against source or branch changes
+        env:
+          BASE_SHA: ${{ inputs.promote_base }}
+        run: |
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          test "$(git rev-parse HEAD^)" = "$BASE_SHA"
+          test "$(git show -s --format='%an <%ae>%n%cn <%ce>' HEAD | sort -u)" = 'github-actions[bot] <41898282+github-actions[bot]@users.noreply.github.com>'
+          python3 -B scripts/refresh/check_delta.py "$BASE_SHA" "$GITHUB_SHA"
+      - name: Fast-forward protected main and explicitly start Pages deployment
+        env:
+          GH_TOKEN: ${{ github.token }}
+          BASE_SHA: ${{ inputs.promote_base }}
+        run: |
+          test "$(gh api "repos/$GITHUB_REPOSITORY/branches/main" --jq '.commit.sha')" = "$BASE_SHA"
+          test "$(gh api "repos/$GITHUB_REPOSITORY/branches/release%2Fanalysis-candidates" --jq '.commit.sha')" = "$GITHUB_SHA"
+          git -c credential.helper= -c 'credential.helper=!gh auth git-credential' push origin HEAD:refs/heads/main
+          test "$(gh api "repos/$GITHUB_REPOSITORY/branches/main" --jq '.commit.sha')" = "$GITHUB_SHA"
+          gh workflow run privacy-gate.yml --repo "$GITHUB_REPOSITORY" --ref main -f expected_commit="$GITHUB_SHA"

@@ -3,6 +3,7 @@
   "tool_slug": "weather-chart-analysis-master",
   "allowed_files": [
     ".github/workflows/privacy-gate.yml",
+    ".github/workflows/refresh-charts.yml",
     ".gitignore",
     ".nojekyll",
     "404.html",
@@ -478,6 +479,23 @@
     "release-manifest.json",
     "scripts/build_pages_artifact.py",
     "scripts/privacy_gate.py",
+    "scripts/refresh/aupa20.py",
+    "scripts/refresh/aupa25.py",
+    "scripts/refresh/check_delta.py",
+    "scripts/refresh/fcvx.py",
+    "scripts/refresh/feas.py",
+    "scripts/refresh/fills.js",
+    "scripts/refresh/fupa.py",
+    "scripts/refresh/fxfe_surface.py",
+    "scripts/refresh/fxfe_temperature.py",
+    "scripts/refresh/fxjp.py",
+    "scripts/refresh/native.py",
+    "scripts/refresh/pdf_vectors.py",
+    "scripts/refresh/printed_identity.py",
+    "scripts/refresh/requirements.txt",
+    "scripts/refresh/test_refresh.py",
+    "scripts/refresh/update.py",
+    "scripts/refresh/weekly.py",
     "scripts/test_analysis.js",
     "scripts/test_catalog.js",
     "scripts/test_chart_view.js",
@@ -3500,6 +3518,10 @@
     {
       "name": "nature-wx-lab",
       "email": "289840956+nature-wx-lab@users.noreply.github.com"
+    },
+    {
+      "name": "github-actions[bot]",
+      "email": "41898282+github-actions[bot]@users.noreply.github.com"
     }
   ],
   "allowed_remote_urls": [

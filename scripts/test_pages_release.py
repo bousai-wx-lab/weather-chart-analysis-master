@@ -89,7 +89,7 @@ class PagesReleaseTests(unittest.TestCase):
         self.assertNotIn("pull_request_target", workflow)
         self.assertEqual(workflow.count("pages: write"), 1)
         self.assertEqual(workflow.count("id-token: write"), 1)
-        self.assertEqual(workflow.count("persist-credentials: false"), 2)
+        self.assertEqual(workflow.count("persist-credentials: false"), 3)
         self.assertIn("github-pages-${{ github.run_id }}-${{ github.run_attempt }}", workflow)
 
 

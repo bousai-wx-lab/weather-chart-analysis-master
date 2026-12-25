@@ -365,7 +365,14 @@ def validate_manifest(allowlist: dict) -> list[str]:
 
 
 def validate_workflow(allowlist: dict) -> list[str]:
-    workflow_path = ROOT / ".github/workflows/privacy-gate.yml"
+    root = ROOT / ".github/workflows"
+    paths = sorted(root.glob("*.yml"))
+    if root / "privacy-gate.yml" not in paths:
+        return ["required privacy workflow cannot be read"]
+    return [finding for path in paths for finding in validate_workflow_file(allowlist, path)]
+
+
+def validate_workflow_file(allowlist: dict, workflow_path: Path) -> list[str]:
     try:
         workflow = workflow_path.read_text(encoding="utf-8")
     except OSError:
@@ -380,6 +387,9 @@ def validate_workflow(allowlist: dict) -> list[str]:
         findings.append("workflow persists Git credentials")
     if "permissions: {}" not in workflow:
         findings.append("workflow lacks default-deny permissions")
+    if any(not re.fullmatch(r"actions/[a-z-]+@[a-f0-9]{40}", action)
+           for action in re.findall(r"uses:\s*([^\s]+)", workflow)):
+        findings.append("workflow uses an unpinned or unapproved action")
     return findings
 
 
