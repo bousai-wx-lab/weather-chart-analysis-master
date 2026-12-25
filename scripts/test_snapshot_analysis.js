@@ -377,7 +377,7 @@ for(const product of catalog.products)for(const variant of product.variants){
     const altered=structuredClone(data);
     altered.panels[0].troughs=[{points:[[20,20],[25,25]]}];
     assert.throws(()=>snapshot.validate(altered,selected,"bousai-wx-lab.github.io"));
-    if(data.product==="AUPA20"){
+    if(snapshot.hasOnlyPrintedTemperatures(data)){
       const strokes=[];
       const context={save(){},restore(){},beginPath(){},rect(){},clip(){},moveTo(){},lineTo(){},stroke(){strokes.push(this.strokeStyle);}};
       snapshot.drawTemperature(context,data,[true]);

@@ -29,6 +29,9 @@ const SnapshotAnalysis = (() => {
     }
     return data;
   }
+  function hasOnlyPrintedTemperatures(data) {
+    return Boolean(data?.printed_only && ["AUPA20","AUPA25","AUPN30"].includes(data.product));
+  }
   function validate(data, selected, hostname) {
     if(!(selected.variant.features==="experimental-snapshot" && selected.variant.analysis_path?.startsWith("assets/analysis/") || localHost(hostname) && selected.variant.features==="experimental-local" && selected.variant.analysis_path?.startsWith("local-collection/analysis/")) ||
        !analysisPath.test(selected.variant.analysis_path) || !hash.test(selected.variant.analysis_sha256) ||
@@ -106,7 +109,7 @@ const SnapshotAnalysis = (() => {
         if(data.panels.slice(0,i).some(q=>Math.min(p.bounds[2],q.bounds[2])>Math.max(p.bounds[0],q.bounds[0])&&Math.min(p.bounds[3],q.bounds[3])>Math.max(p.bounds[1],q.bounds[1])))throw Error("Overlapping forecast panels");
       }
       for(const l of p.levels)if(!Number.isFinite(l.temperature_c)||!Array.isArray(l.labels)||!Array.isArray(l.lines)||l.lines.some(l=>!line(l.points)))throw Error("Invalid trial isotherm");
-      if(["AUPA20","AUPA25","AUPN30"].includes(data.product) && data.printed_only && (!p.levels.length || p.levels.some(l=>
+      if(hasOnlyPrintedTemperatures(data) && (!p.levels.length || p.levels.some(l=>
         l.lines.length || !l.label_strokes?.length || l.label_strokes.some(s=>
           !line(s.points) || !Number.isFinite(s.width_px) || s.width_px<=0
         ))))throw Error("Invalid printed temperature stamps");
@@ -267,7 +270,7 @@ const SnapshotAnalysis = (() => {
       if(!enabled[i])continue;
       const scale=scales(data)[i];ctx.save();ctx.globalAlpha=scale.opacity;ctx.lineWidth=3.5;ctx.lineCap=ctx.lineJoin="round";
       clipPanel(ctx,p);
-      if(data.product==="AUPA20" && data.printed_only){
+      if(hasOnlyPrintedTemperatures(data)){
         for(const [j,level] of p.levels.entries())for(const stroke of level.label_strokes){
           ctx.strokeStyle=scale.colors[j];ctx.lineWidth=stroke.width_px+1;
           ctx.beginPath();ctx.moveTo(...stroke.points[0]);
@@ -310,6 +313,6 @@ const SnapshotAnalysis = (() => {
       ctx.restore();
     }
   }
-  return {localHost,merge,validate,scales,displayScales,temperatureEnabled,jetAxes,crosses,drawAxes,axisSymbol,drawTemperature,drawSymbols,drawFills,drawNativeJets,drawTropopause,tropopauseColor,tropopauseLegend,precipitationColors,precipitationLabels,equivalentColor,equivalentStops};
+  return {localHost,merge,validate,scales,displayScales,temperatureEnabled,hasOnlyPrintedTemperatures,jetAxes,crosses,drawAxes,axisSymbol,drawTemperature,drawSymbols,drawFills,drawNativeJets,drawTropopause,tropopauseColor,tropopauseLegend,precipitationColors,precipitationLabels,equivalentColor,equivalentStops};
 })();
 if(typeof module!=="undefined")module.exports=SnapshotAnalysis;
