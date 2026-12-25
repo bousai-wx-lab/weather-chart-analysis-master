@@ -65,6 +65,7 @@ jobs:
           python3 -B scripts/update_manifest.py
           git add -A
           python3 -B scripts/refresh/check_delta.py "$BASE_SHA"
+          git write-tree > /dev/null
           python3 -B scripts/privacy_gate.py
           node scripts/test_catalog.js
           node scripts/test_snapshot_analysis.js
@@ -113,8 +114,10 @@ jobs:
           git show "$BASE_SHA:scripts/refresh/check_delta.py" > "$RUNNER_TEMP/check-chart-delta.py"
           git apply --index --binary "$patch"
           python3 -B "$RUNNER_TEMP/check-chart-delta.py" "$BASE_SHA"
+          git write-tree > /dev/null
           python3 -B scripts/privacy_gate.py
           git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Refresh official weather charts'
+          git write-tree > /dev/null
           python3 -B scripts/privacy_gate.py
       - name: Push the candidate and explicitly start its protected check
         env:
