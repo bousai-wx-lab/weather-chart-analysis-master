@@ -3531,6 +3531,8 @@
   "max_file_bytes": 150000,
   "required_checkout_sha": "11d5960a326750d5838078e36cf38b85af677262",
   "large_text_files": {
+    "release-allowlist.json": 524288,
+    "release-manifest.json": 524288,
     "assets/analysis/aupq35-12-20261005.json": 255541,
     "assets/analysis/aupq35-00-20261005.json": 251582,
     "assets/analysis/aupq78-12-20261005.json": 469369,

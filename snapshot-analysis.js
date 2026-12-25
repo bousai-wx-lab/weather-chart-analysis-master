@@ -106,7 +106,7 @@ const SnapshotAnalysis = (() => {
         if(data.panels.slice(0,i).some(q=>Math.min(p.bounds[2],q.bounds[2])>Math.max(p.bounds[0],q.bounds[0])&&Math.min(p.bounds[3],q.bounds[3])>Math.max(p.bounds[1],q.bounds[1])))throw Error("Overlapping forecast panels");
       }
       for(const l of p.levels)if(!Number.isFinite(l.temperature_c)||!Array.isArray(l.labels)||!Array.isArray(l.lines)||l.lines.some(l=>!line(l.points)))throw Error("Invalid trial isotherm");
-      if(data.product==="AUPA20" && data.printed_only && (!p.levels.length || p.levels.some(l=>
+      if(["AUPA20","AUPA25","AUPN30"].includes(data.product) && data.printed_only && (!p.levels.length || p.levels.some(l=>
         l.lines.length || !l.label_strokes?.length || l.label_strokes.some(s=>
           !line(s.points) || !Number.isFinite(s.width_px) || s.width_px<=0
         ))))throw Error("Invalid printed temperature stamps");

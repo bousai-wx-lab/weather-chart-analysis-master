@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "tool_slug": "weather-chart-analysis-master",
-  "generated_at": "2026-12-25T09:15:41.939565+00:00",
+  "generated_at": "2026-12-25T09:28:05.111501+00:00",
   "files": [
     {
       "path": ".github/workflows/privacy-gate.yml",
@@ -2808,7 +2808,7 @@
     {
       "path": "index.html",
       "bytes": 37359,
-      "sha256": "e4befc90d3439ab493478198997fb1b72e7d332dc1eafed5749947dadc316232",
+      "sha256": "254145d88540bad968389aa849ff48677d0fa49abf188c5de719a1350a9130dc",
       "mime_type": "text/html"
     },
     {
@@ -2843,8 +2843,8 @@
     },
     {
       "path": "release-allowlist.json",
-      "bytes": 126087,
-      "sha256": "6d191c213b3c2b1f026d528cf351f195769c02fbb256094eadcd694b32a5a425",
+      "bytes": 126162,
+      "sha256": "5664e4b5326ef349c5a960b845a178f819cf8c25be2ea81cb3639f3a2e4c9683",
       "mime_type": "application/json"
     },
     {
@@ -2867,8 +2867,8 @@
     },
     {
       "path": "scripts/refresh/aupa25.py",
-      "bytes": 5400,
-      "sha256": "1f087861fed4449bab717594e30acc0bfd8ab03d1399c61712f9f0f4b21945ab",
+      "bytes": 6744,
+      "sha256": "9f40893dadf7864cc1545fa9d4a3e078ddb5f498e92dbe2c2df084e8e166ed9f",
       "mime_type": "text/x-python"
     },
     {
@@ -2933,8 +2933,8 @@
     },
     {
       "path": "scripts/refresh/printed_identity.py",
-      "bytes": 6019,
-      "sha256": "f592063e45b54aaa0eccc9cfc0ccae07f6ab339969e0171ba9150f2611ca2798",
+      "bytes": 7036,
+      "sha256": "4e508a77ea1461fa17648cceec3675457e6295fdc96a1034fd0c579618c44477",
       "mime_type": "text/x-python"
     },
     {
@@ -2945,14 +2945,14 @@
     },
     {
       "path": "scripts/refresh/test_refresh.py",
-      "bytes": 2620,
-      "sha256": "ac2fa26ee7f844c09b9b6de0b6bb079fd70bd09a0a0e50e7d3c91b25bd121040",
+      "bytes": 3045,
+      "sha256": "544ab17db242698a9e548115c61814171887ca1e45f748405e7b1cffeb3ab3a7",
       "mime_type": "text/x-python"
     },
     {
       "path": "scripts/refresh/update.py",
-      "bytes": 23189,
-      "sha256": "0f23f3c1503e05bb8b352ec951a12d33975c43b2edaa02f33dd9956c28726b6b",
+      "bytes": 23543,
+      "sha256": "65ad16d73d36413a0d9da701d2ac74cdbabf8e0f20f087f38b9903a1b0e917db",
       "mime_type": "text/x-python"
     },
     {
@@ -3053,8 +3053,8 @@
     },
     {
       "path": "snapshot-analysis.js",
-      "bytes": 33977,
-      "sha256": "d0671f02f68fefe1dad4a99e4b0597e4fb93eb9f4a09b68fd37a13060b870e2f",
+      "bytes": 34005,
+      "sha256": "91352f96d5945e94d95f909d3e3bf1baa065ec15493c4fbfe732b141ab55070d",
       "mime_type": "text/javascript"
     },
     {

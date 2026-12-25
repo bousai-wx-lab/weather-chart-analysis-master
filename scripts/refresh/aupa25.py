@@ -15,7 +15,7 @@ REPO = HERE.parents[1]
 import aupa20 as upper
 
 
-def decode(v,code='AUPA25',pressure=250,*,source=None,image=None,save_review=True):
+def decode(v,code='AUPA25',pressure=250,*,source=None,image=None,save_review=True,temperature_only=False):
     pg=v['pages'][0]
     assert code in ['AUPA25','AUPN30'] and v['id'].startswith(code.lower()+'-')
     src=source
@@ -33,6 +33,25 @@ def decode(v,code='AUPA25',pressure=250,*,source=None,image=None,save_review=Tru
     temps=[l for l in number(9.9,1.57)if -84<=l['value']<=-12 and l['value']%6==0 and max(l['paths'])<first_wind]
     legend_right_margin=70 if code=='AUPN30' else 52
     masks=[[b[0]-20,box[1] if b[1]<pg['height']/2 else b[1]-20,b[2]+legend_right_margin,b[3]+35 if b[1]<pg['height']/2 else box[3]]for b in legends]
+    if temperature_only:
+        if not temps:
+            raise ValueError("No printed temperature stamps before the wind field")
+        grouped = defaultdict(list)
+        for label in temps:
+            grouped[label["value"]].append(label)
+        levels = []
+        for value, labels in sorted(grouped.items()):
+            strokes = [{"points": a.rounded(ps[i]["points"]), "width_px": ps[i]["width_px"]}
+                       for label in labels for i in label["paths"]]
+            levels.append({"temperature_c": value, "labels": [label["bounds"] for label in labels],
+                           "lines": [], "label_strokes": strokes})
+        symbols, _ = upper.source_symbols(ps, [box])
+        symbols = [s for s in symbols if not any(a.inside(s["bounds"], b) for b in masks)]
+        return {"schema_version": 1, "status": "EXPERIMENTAL_UNVERIFIED", "operationally_approved": False,
+                "reference_axes_used": False, "printed_only": True, "product": code, "variant": v["id"],
+                "source_sha256": v["source_sha256"], "image_sha256": pg["image_sha256"], "width": pg["width"],
+                "height": pg["height"], "symbols": symbols, "panels": [{"pressure_hpa": pressure, "bounds": box,
+                    "levels": levels, "troughs": [], "ridges": [], "excluded_boxes": masks}]}
     wl,wd,wg=upper.contours(ps,box,winds,1.57,max(i for l in temps for i in l['paths'])+1,min(i for l in heights for i in l['paths'])-1,20,masks,label_offset_ratio=1.75 if code=='AUPN30' else 1.5,save_review=save_review)
     assert wd['order_fit_cost']<=2
     for level in wl:

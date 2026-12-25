@@ -21,11 +21,18 @@ class PrintedIdentityTests(unittest.TestCase):
     def test_forecast_panels_reject_swapped_hours_or_dates(self):
         product={"code":"FXFE502","id":"fxfe502"}
         title=["FXFE502 250000UTC DEC 2026"]
-        panel=["T=12 VALID 251200UTC","T=24 VALID 260000UTC"]*2
+        panel=["T=12 500hPa VALID 251200UTC","T = 24 500hPa VALID 260000UTC"]*2
         self.assertEqual(verify_printed(product,source("fxfe502_00.pdf"),(title,panel)).day,25)
         for invalid in [panel[1:]+panel[:1],panel[:-1],panel[:-1]+["T=24 VALID 270000UTC"]]:
             with self.assertRaises(ValueError):
                 verify_printed(product,source("fxfe502_00.pdf"),(title,invalid))
+
+    def test_printed_identity_can_be_read_from_separate_lines(self):
+        plate={"code":"AUPA25","id":"aupa25"}
+        self.assertEqual(verify_printed(plate,source("aupa25_00.pdf"),
+                                       (["AUPA25","250000Z DEC 2026"],[])).day,25)
+        with self.assertRaises(ValueError):
+            verify_printed(plate,source("aupa25_00.pdf"),(["AUPA25","240000Z","DEC 2026"],[]))
 
     def test_feas_printed_validity_and_monthly_sheet(self):
         product={"code":"FEAS02/FEAS502","id":"feas02-feas502"}

@@ -255,8 +255,11 @@ def forecast_data(source, image, variant, page, product):
         except (ValueError, AssertionError):
             return decode(variant, source=source, image=image, save_review=False, temperature_only=True)
     if name == "aupa25":
-        return decode(variant, product["code"], 300 if product["id"] == "aupn30" else 250,
-                      source=source, image=image, save_review=False)
+        args = (variant, product["code"], 300 if product["id"] == "aupn30" else 250)
+        try:
+            return decode(*args, source=source, image=image, save_review=False)
+        except (AssertionError, ValueError):
+            return decode(*args, source=source, image=image, save_review=False, temperature_only=True)
     if name == "fxfe_temperature":
         return decode(product, variant, source=source, image=image, allow_partial=True)
     if name == "fupa":
@@ -401,6 +404,8 @@ def package(repo, collected, products):
                                 print("Held layers", code, label, panel["pressure_hpa"], panel.get("forecast_hour"), "等温線", flush=True)
                         if code == "aupa20" and data.get("printed_only"):
                             print("Held layers", code, label, "圏界面・風速", flush=True)
+                        if code in ("aupa25", "aupn30") and data.get("printed_only"):
+                            print("Held layers", code, label, "等風速線・風速帯", flush=True)
                 except (AssertionError, ValueError, IndexError, subprocess.CalledProcessError) as error:
                     summary = str(error).splitlines()[:1]
                     print("Held", code, label, "解析層", type(error).__name__, " ".join(summary)[:180], flush=True)
