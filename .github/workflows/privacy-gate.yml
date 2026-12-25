@@ -149,6 +149,7 @@ jobs:
     permissions:
       contents: write
       actions: write
+      statuses: write
     env:
       PYTHONDONTWRITEBYTECODE: '1'
     steps:
@@ -165,13 +166,20 @@ jobs:
           test "$(git rev-parse HEAD^)" = "$BASE_SHA"
           test "$(git show -s --format='%an <%ae>%n%cn <%ce>' HEAD | sort -u)" = 'github-actions[bot] <41898282+github-actions[bot]@users.noreply.github.com>'
           python3 -B scripts/refresh/check_delta.py "$BASE_SHA" "$GITHUB_SHA"
-      - name: Fast-forward protected main and explicitly start Pages deployment
+      - name: Report the completed check and fast-forward protected main
         env:
           GH_TOKEN: ${{ github.token }}
           BASE_SHA: ${{ inputs.promote_base }}
         run: |
           test "$(gh api "repos/$GITHUB_REPOSITORY/branches/main" --jq '.commit.sha')" = "$BASE_SHA"
           test "$(gh api "repos/$GITHUB_REPOSITORY/branches/release%2Fanalysis-candidates" --jq '.commit.sha')" = "$GITHUB_SHA"
+          # The candidate is checked via workflow_dispatch, whose job check is
+          # not eligible for required checks. Report its real result on the
+          # same SHA as a commit status after both prerequisite jobs succeed.
+          gh api "repos/$GITHUB_REPOSITORY/statuses/$GITHUB_SHA" \
+            -f context=verify-public-surface -f state=success \
+            -f description='Privacy, chart data and Pages archive verified' \
+            -f target_url="$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID" --silent
           git -c credential.helper= -c 'credential.helper=!gh auth git-credential' push origin HEAD:refs/heads/main
           test "$(gh api "repos/$GITHUB_REPOSITORY/branches/main" --jq '.commit.sha')" = "$GITHUB_SHA"
           gh workflow run privacy-gate.yml --repo "$GITHUB_REPOSITORY" --ref main -f expected_commit="$GITHUB_SHA"

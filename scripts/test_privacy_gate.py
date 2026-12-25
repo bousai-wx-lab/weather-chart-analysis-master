@@ -72,6 +72,26 @@ class PrivacyTests(unittest.TestCase):
         for text in ["/U" + "sers/fixture/file", "gh" + "p_" + "x" * 30]:
             self.assertTrue(gate.scan_text("fixture", text, emails, set()))
 
+    def test_statuses_permission_is_not_an_action_reference(self):
+        workflow = self.root / "workflow.yml"
+        checkout = APPROVAL["required_checkout_sha"]
+        text = f"""permissions: {{}}
+jobs:
+  verify:
+    permissions:
+      statuses: write
+    steps:
+      - uses: actions/checkout@{checkout}
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+"""
+        workflow.write_text(text)
+        self.assertEqual(gate.validate_workflow_file(APPROVAL, workflow), [])
+        workflow.write_text(text + "      - uses: supplier/unpinned@main\n")
+        self.assertIn("workflow uses an unpinned or unapproved action",
+                      gate.validate_workflow_file(APPROVAL, workflow))
+
     def test_approved_image_and_metadata_rejection(self):
         record = APPROVAL["allowed_binary_assets"][0]
         data = (ROOT / record["path"]).read_bytes()

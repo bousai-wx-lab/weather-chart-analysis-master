@@ -388,7 +388,7 @@ def validate_workflow_file(allowlist: dict, workflow_path: Path) -> list[str]:
     if "permissions: {}" not in workflow:
         findings.append("workflow lacks default-deny permissions")
     if any(not re.fullmatch(r"actions/[a-z-]+@[a-f0-9]{40}", action)
-           for action in re.findall(r"uses:\s*([^\s]+)", workflow)):
+           for action in re.findall(r"(?<![\w-])uses[ \t]*:\s*(\S+)", workflow)):
         findings.append("workflow uses an unpinned or unapproved action")
     return findings
 
