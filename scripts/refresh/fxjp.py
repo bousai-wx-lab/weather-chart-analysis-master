@@ -8,6 +8,7 @@ import subprocess
 
 import numpy as np
 import native as a
+from native import contains as contour_contains
 
 HERE = Path(__file__).resolve().parent
 REPO = HERE.parents[1]
