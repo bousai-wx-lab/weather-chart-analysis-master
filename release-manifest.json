@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "tool_slug": "weather-chart-analysis-master",
-  "generated_at": "2026-12-25T09:29:50.056424+00:00",
+  "generated_at": "2026-12-25T09:33:36.026856+00:00",
   "files": [
     {
       "path": ".github/workflows/privacy-gate.yml",
@@ -17,8 +17,8 @@
     },
     {
       "path": ".gitignore",
-      "bytes": 21967,
-      "sha256": "43d8b9f7f8e2f82a8827eab6f8f03ea5d679bb550dd8132ef78bc7ef7bde483e",
+      "bytes": 22057,
+      "sha256": "478a09ed1d388057a584f90daead4723296dd0a51eb088f088d767dd816ea9d4",
       "mime_type": "application/octet-stream"
     },
     {
@@ -109,6 +109,12 @@
       "path": "assets/analysis/aupa20-12.json",
       "bytes": 754505,
       "sha256": "84c8fab5b943f1c88a558f7ee3ec771140184d14be596971f35429952b6a9219",
+      "mime_type": "application/json"
+    },
+    {
+      "path": "assets/analysis/aupa25-00-13aad7b1da27.json",
+      "bytes": 171678,
+      "sha256": "cc53f0379895fe529f86829c6c77a2feeafd370c4c334c54e1c7a1db3491098e",
       "mime_type": "application/json"
     },
     {
@@ -1135,6 +1141,12 @@
       "path": "assets/charts/aupa20-12-dde0e150e0eb-p1.png",
       "bytes": 1200068,
       "sha256": "b98908731be785cf9aa4487c44574ff813cc769fd89aae921c25a9029ef9302b",
+      "mime_type": "image/png"
+    },
+    {
+      "path": "assets/charts/aupa25-00-13aad7b1da27-p1.png",
+      "bytes": 1096790,
+      "sha256": "26c809e26ec1a52f3d880b21d245bc601eebc7472aa27ebd0c9a17793e28352c",
       "mime_type": "image/png"
     },
     {
@@ -2735,8 +2747,8 @@
     },
     {
       "path": "chart-catalog.json",
-      "bytes": 199471,
-      "sha256": "d7d4d1c16eb72454f3deb65d7be2063457102fd1cb8fc48ad9b484ac7176bb0d",
+      "bytes": 200363,
+      "sha256": "9443d7bf6e972b1246169a9ef47220d99e73ae100a3984730559d1e80fedda93",
       "mime_type": "application/json"
     },
     {
@@ -2795,8 +2807,8 @@
     },
     {
       "path": "geography-catalog.json",
-      "bytes": 374641,
-      "sha256": "a21b6b0909e1241e6c6e5b2aa9ed13686efb90d049f555a222947db88319f097",
+      "bytes": 374984,
+      "sha256": "4cf564e39d971506ab720224cd5c9f5c7e2243e5fe3542f19466ca0657ab4b8d",
       "mime_type": "application/json"
     },
     {
@@ -2843,8 +2855,8 @@
     },
     {
       "path": "release-allowlist.json",
-      "bytes": 126162,
-      "sha256": "5664e4b5326ef349c5a960b845a178f819cf8c25be2ea81cb3639f3a2e4c9683",
+      "bytes": 126624,
+      "sha256": "a5c980c38232d56832ca522384f210e615c9786e48b10b5cd1ba91fc99099295",
       "mime_type": "application/json"
     },
     {
