@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "tool_slug": "weather-chart-analysis-master",
-  "generated_at": "2026-12-25T09:28:05.111501+00:00",
+  "generated_at": "2026-12-25T09:29:50.056424+00:00",
   "files": [
     {
       "path": ".github/workflows/privacy-gate.yml",
@@ -2939,8 +2939,8 @@
     },
     {
       "path": "scripts/refresh/requirements.txt",
-      "bytes": 547,
-      "sha256": "55402ba90d3b929975e9ad9a6ba865862e01c24899a8a8ff57d39a4a86d08c6f",
+      "bytes": 468,
+      "sha256": "bb1109264c09b56e2318ad70a1699ce375e1a8b3ead4437b3d186d76b3cc6bd6",
       "mime_type": "text/plain"
     },
     {
