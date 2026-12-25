@@ -16898,6 +16898,817 @@
       "width": 2048,
       "height": 2803,
       "panels": []
+    },
+    {
+      "product": "aupa20",
+      "variant": "aupa20-00-839ef058b522",
+      "page": 1,
+      "source_sha256": "839ef058b5227e97082f557a480b5a3410b136af396a12926e70137ca2ef456d",
+      "image_sha256": "353e4b22397fa81236a3b3c36d0e76785a0682ea066ee26750a57d7974226777",
+      "width": 2048,
+      "height": 1760,
+      "panels": []
+    },
+    {
+      "product": "aupn30",
+      "variant": "aupn30-00-ba2b7be12f59",
+      "page": 1,
+      "source_sha256": "ba2b7be12f59dd5ee0878479972e4e866f068e9dd50f75b07a3f23c6f88c93b6",
+      "image_sha256": "350834eb81339ac68f6e2c5aa467c8e34960de5afa88d3dcbe67d43b071a1b92",
+      "width": 2048,
+      "height": 1760,
+      "panels": []
+    },
+    {
+      "product": "aupq35",
+      "variant": "aupq35-00-a4373fb3b0c0",
+      "page": 1,
+      "source_sha256": "a4373fb3b0c0614eff3eeec5251acebf097d15c16cf2debcbd000982c187e247",
+      "image_sha256": "01535f61257b46e6a37345749c4a93ea3a28f58e7636347246f87aa83960d62f",
+      "width": 2048,
+      "height": 2993,
+      "panels": [
+        {
+          "kind": "polar",
+          "bounds": [
+            55.0,
+            121.3,
+            1990.96,
+            1441.63
+          ],
+          "matrix": [
+            [
+              1.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0
+            ],
+            [
+              -0.0,
+              0.0
+            ]
+          ]
+        },
+        {
+          "kind": "polar",
+          "bounds": [
+            55.0,
+            1537.68,
+            1990.96,
+            2858.0
+          ],
+          "matrix": [
+            [
+              1.0,
+              -2.7e-06
+            ],
+            [
+              0.0,
+              1.0000049
+            ],
+            [
+              -0.0,
+              1416.3780525
+            ]
+          ]
+        }
+      ],
+      "mask": {
+        "path": "assets/geography/land-14bd1178267a.png",
+        "sha256": "6e2fffcfa6fdfee70bdb172a5ba329dce8632d163c66df293f042e4d5023cc8c",
+        "width": 2048,
+        "height": 2993
+      }
+    },
+    {
+      "product": "aupq78",
+      "variant": "aupq78-00-9ab4dcb99b47",
+      "page": 1,
+      "source_sha256": "9ab4dcb99b477da14911591cde47debc4658ee8db179eb3b6376c16f2eec67fe",
+      "image_sha256": "715be7754d5075a3bb8d4ba0049b02e64a652ee2e82e1c622e462304c5150254",
+      "width": 2048,
+      "height": 2993,
+      "panels": [
+        {
+          "kind": "polar",
+          "bounds": [
+            55.0,
+            121.3,
+            1990.96,
+            1441.63
+          ],
+          "matrix": [
+            [
+              1.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0
+            ],
+            [
+              -0.0,
+              0.0
+            ]
+          ]
+        },
+        {
+          "kind": "polar",
+          "bounds": [
+            55.0,
+            1537.68,
+            1990.96,
+            2858.0
+          ],
+          "matrix": [
+            [
+              1.0,
+              -2.7e-06
+            ],
+            [
+              0.0,
+              1.0000049
+            ],
+            [
+              -0.0,
+              1416.3780525
+            ]
+          ]
+        }
+      ],
+      "mask": {
+        "path": "assets/geography/land-14bd1178267a.png",
+        "sha256": "6e2fffcfa6fdfee70bdb172a5ba329dce8632d163c66df293f042e4d5023cc8c",
+        "width": 2048,
+        "height": 2993
+      }
+    },
+    {
+      "product": "axfe578",
+      "variant": "axfe578-00-d278780dc3c7",
+      "page": 1,
+      "source_sha256": "d278780dc3c70e8a50f3806db1ddefd13983f895f86df7e6742c54f42932205e",
+      "image_sha256": "1a38f2912a826b4d58fa169996e7dfb843012bffbc174154f04a6175289edd9d",
+      "width": 2048,
+      "height": 3101,
+      "panels": [
+        {
+          "kind": "polar",
+          "bounds": [
+            180.11,
+            37.97,
+            1984.63,
+            1430.88
+          ],
+          "matrix": [
+            [
+              1.415105,
+              4.7e-06
+            ],
+            [
+              -9.1e-06,
+              1.4148963
+            ],
+            [
+              -544.6875898,
+              -310.9152453
+            ]
+          ]
+        },
+        {
+          "kind": "polar",
+          "bounds": [
+            180.11,
+            1527.91,
+            1984.63,
+            2920.81
+          ],
+          "matrix": [
+            [
+              1.415105,
+              2.2e-06
+            ],
+            [
+              -9.1e-06,
+              1.4149041
+            ],
+            [
+              -544.6875898,
+              1179.0185619
+            ]
+          ]
+        }
+      ],
+      "mask": {
+        "path": "assets/geography/land-33988e223316.png",
+        "sha256": "951414d617656d22928dd694409a48d97d20effd5590d54d3289e4a723306434",
+        "width": 2048,
+        "height": 3101
+      }
+    },
+    {
+      "product": "fupa252",
+      "variant": "fupa252-00-ef0bc604e5d2",
+      "page": 1,
+      "source_sha256": "ef0bc604e5d27b8d5af48f215fb3e379e6dc6ee72e72072dd8151c3908564dd9",
+      "image_sha256": "025df7c171999d93e2f5258b66a28c9ef649839f4d17fa6082aeddca8439fb93",
+      "width": 2048,
+      "height": 1760,
+      "panels": []
+    },
+    {
+      "product": "fupa302",
+      "variant": "fupa302-00-e1c9b63c8e9d",
+      "page": 1,
+      "source_sha256": "e1c9b63c8e9d2f1ebbeb68662bd9e9fbd76a41ee2412d7f492d3783e6b78fdda",
+      "image_sha256": "f7b50331703c2c4c4286bca4ffb5db60758a35db1fb26cf8389db46877470b81",
+      "width": 2048,
+      "height": 1760,
+      "panels": []
+    },
+    {
+      "product": "fupa402",
+      "variant": "fupa402-00-d8d6f3f1fcf4",
+      "page": 1,
+      "source_sha256": "d8d6f3f1fcf46c7d0240ff318bad3dfd73b71ca1a3c70a635a9881b504cf8a49",
+      "image_sha256": "06264fc989ac403667f87d9d6d3c4e6e6c80531f4a894c28196f5a16c965c526",
+      "width": 2048,
+      "height": 1760,
+      "panels": []
+    },
+    {
+      "product": "fupa502",
+      "variant": "fupa502-00-abdc8b3080a0",
+      "page": 1,
+      "source_sha256": "abdc8b3080a0e9b3d0993f89a0a0f1c618eaeb4eca422834713ec0c7212d3c4c",
+      "image_sha256": "c37b5cd398ad42b0e3bc0bbfc49a90b7b877a9e64ae1036fb6b042ea2698f039",
+      "width": 2048,
+      "height": 1760,
+      "panels": []
+    },
+    {
+      "product": "fxfe5782",
+      "variant": "fxfe5782-00-1c347acfbb97",
+      "page": 1,
+      "source_sha256": "1c347acfbb978a7c68e21ae4ef9781f4b9d41384566f50f2805f3af7caf6e40b",
+      "image_sha256": "0f8ae97bb811abe04274acbe591ed1c25ad721a52e150226ffa07fbc4b7964c2",
+      "width": 2048,
+      "height": 1624,
+      "panels": [
+        {
+          "kind": "polar",
+          "bounds": [
+            94.29,
+            19.89,
+            1038.99,
+            749.35
+          ],
+          "matrix": [
+            [
+              0.7408377,
+              2.5e-06
+            ],
+            [
+              -4.7e-06,
+              0.7409841
+            ],
+            [
+              -285.155599,
+              -162.8269456
+            ]
+          ]
+        },
+        {
+          "kind": "polar",
+          "bounds": [
+            1070.78,
+            19.89,
+            2015.48,
+            749.35
+          ],
+          "matrix": [
+            [
+              0.740831,
+              2.5e-06
+            ],
+            [
+              -8.1e-06,
+              0.7409841
+            ],
+            [
+              691.345974,
+              -162.8269456
+            ]
+          ]
+        },
+        {
+          "kind": "polar",
+          "bounds": [
+            94.29,
+            800.17,
+            1038.99,
+            1529.64
+          ],
+          "matrix": [
+            [
+              0.7408377,
+              1.2e-06
+            ],
+            [
+              -4.7e-06,
+              0.7409882
+            ],
+            [
+              -285.155599,
+              617.4544162
+            ]
+          ]
+        },
+        {
+          "kind": "polar",
+          "bounds": [
+            1070.78,
+            800.17,
+            2015.48,
+            1529.64
+          ],
+          "matrix": [
+            [
+              0.740831,
+              1.2e-06
+            ],
+            [
+              -8.1e-06,
+              0.7409882
+            ],
+            [
+              691.345974,
+              617.4544162
+            ]
+          ]
+        }
+      ],
+      "mask": {
+        "path": "assets/geography/land-df3d315d830d.png",
+        "sha256": "dffe22d0612c6e02810dc795b530ee93c89340f4f7f72155ade8b8ee26ff578b",
+        "width": 2048,
+        "height": 1624
+      }
+    },
+    {
+      "product": "fxfe5784",
+      "variant": "fxfe5784-00-6bb8145efe2b",
+      "page": 1,
+      "source_sha256": "6bb8145efe2b570975c30ec6ea91b9b6c8a3afff3c5b4f78cebea73e79b8d51b",
+      "image_sha256": "c047df5da310d4911bec78d34e3f14265e7db44164ba5543e99ae3170a00c1e5",
+      "width": 2048,
+      "height": 1624,
+      "panels": [
+        {
+          "kind": "polar",
+          "bounds": [
+            94.29,
+            19.89,
+            1038.99,
+            749.35
+          ],
+          "matrix": [
+            [
+              0.7408377,
+              2.5e-06
+            ],
+            [
+              -4.7e-06,
+              0.7409841
+            ],
+            [
+              -285.155599,
+              -162.8269456
+            ]
+          ]
+        },
+        {
+          "kind": "polar",
+          "bounds": [
+            1070.78,
+            19.89,
+            2015.48,
+            749.35
+          ],
+          "matrix": [
+            [
+              0.740831,
+              2.5e-06
+            ],
+            [
+              -8.1e-06,
+              0.7409841
+            ],
+            [
+              691.345974,
+              -162.8269456
+            ]
+          ]
+        },
+        {
+          "kind": "polar",
+          "bounds": [
+            94.29,
+            800.17,
+            1038.99,
+            1529.64
+          ],
+          "matrix": [
+            [
+              0.7408377,
+              1.2e-06
+            ],
+            [
+              -4.7e-06,
+              0.7409882
+            ],
+            [
+              -285.155599,
+              617.4544162
+            ]
+          ]
+        },
+        {
+          "kind": "polar",
+          "bounds": [
+            1070.78,
+            800.17,
+            2015.48,
+            1529.64
+          ],
+          "matrix": [
+            [
+              0.740831,
+              1.2e-06
+            ],
+            [
+              -8.1e-06,
+              0.7409882
+            ],
+            [
+              691.345974,
+              617.4544162
+            ]
+          ]
+        }
+      ],
+      "mask": {
+        "path": "assets/geography/land-df3d315d830d.png",
+        "sha256": "dffe22d0612c6e02810dc795b530ee93c89340f4f7f72155ade8b8ee26ff578b",
+        "width": 2048,
+        "height": 1624
+      }
+    },
+    {
+      "product": "fxfe577",
+      "variant": "fxfe577-00-875a7e16b656",
+      "page": 1,
+      "source_sha256": "875a7e16b6562ff2332409d82845e5bf5c3b233f92c04a05d07a3b5551ac8e1f",
+      "image_sha256": "978602e353fed30d4ed857c7b8cd25d21376f561c763d3a5996c3e01656f7a07",
+      "width": 2048,
+      "height": 3101,
+      "panels": [
+        {
+          "kind": "polar",
+          "bounds": [
+            180.11,
+            37.97,
+            1984.63,
+            1430.88
+          ],
+          "matrix": [
+            [
+              1.415105,
+              4.7e-06
+            ],
+            [
+              -9.1e-06,
+              1.4148963
+            ],
+            [
+              -544.6875898,
+              -310.9152453
+            ]
+          ]
+        },
+        {
+          "kind": "polar",
+          "bounds": [
+            180.11,
+            1527.91,
+            1984.63,
+            2920.81
+          ],
+          "matrix": [
+            [
+              1.415105,
+              2.2e-06
+            ],
+            [
+              -9.1e-06,
+              1.4149041
+            ],
+            [
+              -544.6875898,
+              1179.0185619
+            ]
+          ]
+        }
+      ],
+      "mask": {
+        "path": "assets/geography/land-33988e223316.png",
+        "sha256": "951414d617656d22928dd694409a48d97d20effd5590d54d3289e4a723306434",
+        "width": 2048,
+        "height": 3101
+      }
+    },
+    {
+      "product": "fxfe502",
+      "variant": "fxfe502-00-69b12f1ff51d",
+      "page": 1,
+      "source_sha256": "69b12f1ff51d050127cdaff743b3b7f4a46326e22bc8ba4481524ec1aaeb1e58",
+      "image_sha256": "19ac21b3d90836ccc7baeebf5e58e85a86ee94c5b7ad9366bf04134428671a44",
+      "width": 2048,
+      "height": 1624,
+      "panels": [
+        {
+          "kind": "polar",
+          "bounds": [
+            94.29,
+            19.89,
+            1038.99,
+            749.35
+          ],
+          "matrix": [
+            [
+              0.7408377,
+              2.5e-06
+            ],
+            [
+              -4.7e-06,
+              0.7409841
+            ],
+            [
+              -285.155599,
+              -162.8269456
+            ]
+          ]
+        },
+        {
+          "kind": "polar",
+          "bounds": [
+            1070.78,
+            19.89,
+            2015.48,
+            749.35
+          ],
+          "matrix": [
+            [
+              0.740831,
+              2.5e-06
+            ],
+            [
+              -8.1e-06,
+              0.7409841
+            ],
+            [
+              691.345974,
+              -162.8269456
+            ]
+          ]
+        },
+        {
+          "kind": "polar",
+          "bounds": [
+            94.29,
+            800.17,
+            1038.99,
+            1529.64
+          ],
+          "matrix": [
+            [
+              0.7408377,
+              1.2e-06
+            ],
+            [
+              -4.7e-06,
+              0.7409882
+            ],
+            [
+              -285.155599,
+              617.4544162
+            ]
+          ]
+        },
+        {
+          "kind": "polar",
+          "bounds": [
+            1070.78,
+            800.17,
+            2015.48,
+            1529.64
+          ],
+          "matrix": [
+            [
+              0.740831,
+              1.2e-06
+            ],
+            [
+              -8.1e-06,
+              0.7409882
+            ],
+            [
+              691.345974,
+              617.4544162
+            ]
+          ]
+        }
+      ],
+      "mask": {
+        "path": "assets/geography/land-df3d315d830d.png",
+        "sha256": "dffe22d0612c6e02810dc795b530ee93c89340f4f7f72155ade8b8ee26ff578b",
+        "width": 2048,
+        "height": 1624
+      }
+    },
+    {
+      "product": "fxfe504",
+      "variant": "fxfe504-00-0786ecde3be9",
+      "page": 1,
+      "source_sha256": "0786ecde3be96108e0ce6635407dc3633455470714bf7cc0745733303aeb1bbf",
+      "image_sha256": "441422d079672eecea2d5d70930addd7c0af50550f882f3202e8d716a4e8efaa",
+      "width": 2048,
+      "height": 1624,
+      "panels": [
+        {
+          "kind": "polar",
+          "bounds": [
+            94.29,
+            19.89,
+            1038.99,
+            749.35
+          ],
+          "matrix": [
+            [
+              0.7408377,
+              2.5e-06
+            ],
+            [
+              -4.7e-06,
+              0.7409841
+            ],
+            [
+              -285.155599,
+              -162.8269456
+            ]
+          ]
+        },
+        {
+          "kind": "polar",
+          "bounds": [
+            1070.78,
+            19.89,
+            2015.48,
+            749.35
+          ],
+          "matrix": [
+            [
+              0.740831,
+              2.5e-06
+            ],
+            [
+              -8.1e-06,
+              0.7409841
+            ],
+            [
+              691.345974,
+              -162.8269456
+            ]
+          ]
+        },
+        {
+          "kind": "polar",
+          "bounds": [
+            94.29,
+            800.17,
+            1038.99,
+            1529.64
+          ],
+          "matrix": [
+            [
+              0.7408377,
+              1.2e-06
+            ],
+            [
+              -4.7e-06,
+              0.7409882
+            ],
+            [
+              -285.155599,
+              617.4544162
+            ]
+          ]
+        },
+        {
+          "kind": "polar",
+          "bounds": [
+            1070.78,
+            800.17,
+            2015.48,
+            1529.64
+          ],
+          "matrix": [
+            [
+              0.740831,
+              1.2e-06
+            ],
+            [
+              -8.1e-06,
+              0.7409882
+            ],
+            [
+              691.345974,
+              617.4544162
+            ]
+          ]
+        }
+      ],
+      "mask": {
+        "path": "assets/geography/land-df3d315d830d.png",
+        "sha256": "dffe22d0612c6e02810dc795b530ee93c89340f4f7f72155ade8b8ee26ff578b",
+        "width": 2048,
+        "height": 1624
+      }
+    },
+    {
+      "product": "fxfe507",
+      "variant": "fxfe507-00-fd24852018b4",
+      "page": 1,
+      "source_sha256": "fd24852018b4719da3b046d6c0cf2e0d1c8ef521fb05d792ac04dd11094a2f89",
+      "image_sha256": "abe85feff84169a5219fa6f80d630e89f5d784c51d89bb173a46c14e0d9fab84",
+      "width": 2048,
+      "height": 3101,
+      "panels": [
+        {
+          "kind": "polar",
+          "bounds": [
+            180.11,
+            37.97,
+            1984.63,
+            1430.88
+          ],
+          "matrix": [
+            [
+              1.415105,
+              4.7e-06
+            ],
+            [
+              -9.1e-06,
+              1.4148963
+            ],
+            [
+              -544.6875898,
+              -310.9152453
+            ]
+          ]
+        },
+        {
+          "kind": "polar",
+          "bounds": [
+            180.11,
+            1527.91,
+            1984.63,
+            2920.81
+          ],
+          "matrix": [
+            [
+              1.415105,
+              2.2e-06
+            ],
+            [
+              -9.1e-06,
+              1.4149041
+            ],
+            [
+              -544.6875898,
+              1179.0185619
+            ]
+          ]
+        }
+      ],
+      "mask": {
+        "path": "assets/geography/land-33988e223316.png",
+        "sha256": "951414d617656d22928dd694409a48d97d20effd5590d54d3289e4a723306434",
+        "width": 2048,
+        "height": 3101
+      }
     }
   ]
 }
