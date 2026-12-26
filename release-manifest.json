@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "tool_slug": "weather-chart-analysis-master",
-  "generated_at": "2026-12-25T09:45:27.651786+00:00",
+  "generated_at": "2026-12-26T03:18:05.626703+00:00",
   "files": [
     {
       "path": ".github/workflows/privacy-gate.yml",
@@ -17,8 +17,8 @@
     },
     {
       "path": ".gitignore",
-      "bytes": 22057,
-      "sha256": "478a09ed1d388057a584f90daead4723296dd0a51eb088f088d767dd816ea9d4",
+      "bytes": 22237,
+      "sha256": "59c7780f8dadba606e8c2c7a95b89cf1c463472e68474e64744cdfe78ce0f19b",
       "mime_type": "application/octet-stream"
     },
     {
@@ -100,6 +100,12 @@
       "mime_type": "application/json"
     },
     {
+      "path": "assets/analysis/aupa20-12-437d876cb1be.json",
+      "bytes": 156189,
+      "sha256": "3e3590809aafc13db58ede9546c10deed82e36a66411c7f78165a74f232c9153",
+      "mime_type": "application/json"
+    },
+    {
       "path": "assets/analysis/aupa20-12-dde0e150e0eb.json",
       "bytes": 760085,
       "sha256": "4fcc5dd1401befea5961b31925273fb35d7262905adf6bbed6420d71ce5d1bc7",
@@ -145,6 +151,12 @@
       "path": "assets/analysis/aupa25-12-8aaf9966d766.json",
       "bytes": 479774,
       "sha256": "37bcfdde8aea7e1bd084fbed606a1ca5639cc3e240015213b10839320e05fd0e",
+      "mime_type": "application/json"
+    },
+    {
+      "path": "assets/analysis/aupa25-12-9aa1045b1023.json",
+      "bytes": 468996,
+      "sha256": "185124557c561f80dc051f91260cb251408cbe74e4065c969cf59b1364f20190",
       "mime_type": "application/json"
     },
     {
@@ -1132,6 +1144,12 @@
       "mime_type": "image/png"
     },
     {
+      "path": "assets/charts/aupa20-12-437d876cb1be-p1.png",
+      "bytes": 1249028,
+      "sha256": "ecf7ce22187c5550179ab52c82686810d6b4a735f37ff19b83da89fb3ad898a7",
+      "mime_type": "image/png"
+    },
+    {
       "path": "assets/charts/aupa20-12-a4ffbcd2aca7-p1.png",
       "bytes": 610416,
       "sha256": "db4b04b4c501d7c262ebceb87e17f56c797a88882ea6d6daa7dd0b477db7af53",
@@ -1183,6 +1201,12 @@
       "path": "assets/charts/aupa25-12-8aaf9966d766-p1.png",
       "bytes": 1063514,
       "sha256": "2bb527450e293880f490b34d273100cf34c18b06e2b99d229568f3d578e1bbe5",
+      "mime_type": "image/png"
+    },
+    {
+      "path": "assets/charts/aupa25-12-9aa1045b1023-p1.png",
+      "bytes": 1087053,
+      "sha256": "d7d97b889625e78dd32a9e3c86a92e9937a8a398ab0537d98441775ee9d25f13",
       "mime_type": "image/png"
     },
     {
@@ -2747,8 +2771,8 @@
     },
     {
       "path": "chart-catalog.json",
-      "bytes": 200363,
-      "sha256": "9443d7bf6e972b1246169a9ef47220d99e73ae100a3984730559d1e80fedda93",
+      "bytes": 202147,
+      "sha256": "db92920f9406aae694ad58eab41a0564aba20afa26f7fedb204b7b631ea2864b",
       "mime_type": "application/json"
     },
     {
@@ -2807,8 +2831,8 @@
     },
     {
       "path": "geography-catalog.json",
-      "bytes": 374984,
-      "sha256": "4cf564e39d971506ab720224cd5c9f5c7e2243e5fe3542f19466ca0657ab4b8d",
+      "bytes": 375670,
+      "sha256": "d965389b4657f4588c68ba1ebd99dfe23498afc6158d935d89575646d08342ac",
       "mime_type": "application/json"
     },
     {
@@ -2855,8 +2879,8 @@
     },
     {
       "path": "release-allowlist.json",
-      "bytes": 126624,
-      "sha256": "a5c980c38232d56832ca522384f210e615c9786e48b10b5cd1ba91fc99099295",
+      "bytes": 127548,
+      "sha256": "c086b7be88dd322fedbb7e329e6af8f9c64aac875966b887de50426738a58efd",
       "mime_type": "application/json"
     },
     {

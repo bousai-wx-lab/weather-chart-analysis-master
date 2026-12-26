@@ -17719,6 +17719,26 @@
       "width": 2048,
       "height": 1760,
       "panels": []
+    },
+    {
+      "product": "aupa20",
+      "variant": "aupa20-12-437d876cb1be",
+      "page": 1,
+      "source_sha256": "437d876cb1beaf3053a33b6122f4537d70b3178c0fbc7b81a6bb56cbb4d96d5e",
+      "image_sha256": "ecf7ce22187c5550179ab52c82686810d6b4a735f37ff19b83da89fb3ad898a7",
+      "width": 2048,
+      "height": 1760,
+      "panels": []
+    },
+    {
+      "product": "aupa25",
+      "variant": "aupa25-12-9aa1045b1023",
+      "page": 1,
+      "source_sha256": "9aa1045b1023bf7a0c8ebed67bba2c20ba3aeca163e19ab208d50695f3890ece",
+      "image_sha256": "d7d97b889625e78dd32a9e3c86a92e9937a8a398ab0537d98441775ee9d25f13",
+      "width": 2048,
+      "height": 1760,
+      "panels": []
     }
   ]
 }

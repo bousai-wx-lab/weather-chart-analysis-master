@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "compiled_at": "2026-12-25T09:33:16.862800+00:00",
+  "compiled_at": "2026-12-26T03:17:12.758515+00:00",
   "refresh": "none",
   "catalog_urls": [
     "https://www.jma.go.jp/bosai/numericmap/#type=upper",
@@ -15,6 +15,25 @@
       "period": "",
       "interval": "12時間毎",
       "variants": [
+        {
+          "id": "aupa20-12-437d876cb1be",
+          "label": "2026-12-25 12:00 UTC",
+          "source_url": "https://www.jma.go.jp/bosai/numericmap/data/nwpmap/aupa20_12.pdf",
+          "source_sha256": "437d876cb1beaf3053a33b6122f4537d70b3178c0fbc7b81a6bb56cbb4d96d5e",
+          "retrieved_at": "2026-12-26T03:16:58.527997+00:00",
+          "features": "experimental-snapshot",
+          "pages": [
+            {
+              "number": 1,
+              "width": 2048,
+              "height": 1760,
+              "image_sha256": "ecf7ce22187c5550179ab52c82686810d6b4a735f37ff19b83da89fb3ad898a7",
+              "image_path": "assets/charts/aupa20-12-437d876cb1be-p1.png"
+            }
+          ],
+          "analysis_path": "assets/analysis/aupa20-12-437d876cb1be.json",
+          "analysis_sha256": "3e3590809aafc13db58ede9546c10deed82e36a66411c7f78165a74f232c9153"
+        },
         {
           "id": "aupa20-00-839ef058b522",
           "label": "2026-12-25 00:00 UTC",
@@ -179,6 +198,25 @@
       "period": "",
       "interval": "12時間毎",
       "variants": [
+        {
+          "id": "aupa25-12-9aa1045b1023",
+          "label": "2026-12-25 12:00 UTC",
+          "source_url": "https://www.jma.go.jp/bosai/numericmap/data/nwpmap/aupa25_12.pdf",
+          "source_sha256": "9aa1045b1023bf7a0c8ebed67bba2c20ba3aeca163e19ab208d50695f3890ece",
+          "retrieved_at": "2026-12-26T03:16:58.438980+00:00",
+          "features": "experimental-snapshot",
+          "pages": [
+            {
+              "number": 1,
+              "width": 2048,
+              "height": 1760,
+              "image_sha256": "d7d97b889625e78dd32a9e3c86a92e9937a8a398ab0537d98441775ee9d25f13",
+              "image_path": "assets/charts/aupa25-12-9aa1045b1023-p1.png"
+            }
+          ],
+          "analysis_path": "assets/analysis/aupa25-12-9aa1045b1023.json",
+          "analysis_sha256": "185124557c561f80dc051f91260cb251408cbe74e4065c969cf59b1364f20190"
+        },
         {
           "id": "aupa25-00-13aad7b1da27",
           "label": "2026-12-25 00:00 UTC",
