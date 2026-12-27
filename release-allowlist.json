@@ -24,6 +24,7 @@
     "assets/analysis/aupa25-00-12d232cccb0c.json",
     "assets/analysis/aupa25-00-13aad7b1da27.json",
     "assets/analysis/aupa25-00-20261005.json",
+    "assets/analysis/aupa25-00-f7000d51cbd0.json",
     "assets/analysis/aupa25-00-fedf65c40296.json",
     "assets/analysis/aupa25-00.json",
     "assets/analysis/aupa25-12-189afced7730.json",
@@ -208,6 +209,7 @@
     "assets/charts/aupa25-00-13aad7b1da27-p1.png",
     "assets/charts/aupa25-00-20261005-f1bda87497f9-p1.png",
     "assets/charts/aupa25-00-7ccde4acfede-p1.png",
+    "assets/charts/aupa25-00-f7000d51cbd0-p1.png",
     "assets/charts/aupa25-00-fedf65c40296-p1.png",
     "assets/charts/aupa25-12-0a3f3acb7fc9-p1.png",
     "assets/charts/aupa25-12-189afced7730-p1.png",
@@ -3394,6 +3396,16 @@
       "height": 1760,
       "bit_depth": 8,
       "color_type": 2
+    },
+    {
+      "path": "assets/charts/aupa25-00-f7000d51cbd0-p1.png",
+      "bytes": 1115167,
+      "sha256": "819ed73858fb2dddd98b320564e66ace77e43927fa9a5e37b919701641571a57",
+      "mime_type": "image/png",
+      "width": 2048,
+      "height": 1760,
+      "bit_depth": 8,
+      "color_type": 2
     }
   ],
   "allowed_historical_binary_assets": [
@@ -3684,7 +3696,7 @@
     "assets/analysis/axfe578-12-20261005.json": 262530,
     "assets/analysis/axfe578-00-20261005.json": 283057,
     "assets/analysis/feas50-12-20261005.json": 278261,
-    "geography-catalog.json": 378769,
+    "geography-catalog.json": 379112,
     "assets/analysis/fxfe5784-00-20261005-colors.json": 417610,
     "assets/analysis/fxfe577-00-colors.json": 208367,
     "assets/analysis/fxfe5784-12-20261005-colors.json": 444161,
@@ -3803,7 +3815,7 @@
     "assets/analysis/fupa302-12-5876894795fb.json": 195802,
     "assets/analysis/fupa402-00-d8ab5785a7be.json": 237914,
     "assets/analysis/fupa402-12-9e43c755b07b.json": 247093,
-    "chart-catalog.json": 210199,
+    "chart-catalog.json": 211091,
     "assets/analysis/aupa20-00-1a83b288a5fc.json": 140361,
     "assets/analysis/aupa20-12-1910c778b36b.json": 768824,
     "assets/analysis/aupa25-12-8aaf9966d766.json": 479774,
@@ -3859,6 +3871,7 @@
     "assets/analysis/aupn30-12-8396d100976a.json": 521007,
     "assets/analysis/fupa252-12-205a70533244.json": 199352,
     "assets/analysis/fupa302-12-a7be8c8f9a11.json": 189930,
-    "assets/analysis/fupa402-12-693761db25be.json": 218148
+    "assets/analysis/fupa402-12-693761db25be.json": 218148,
+    "assets/analysis/aupa25-00-f7000d51cbd0.json": 195442
   }
 }

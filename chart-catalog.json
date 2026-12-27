@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "compiled_at": "2026-12-27T02:45:38.121916+00:00",
+  "compiled_at": "2026-12-27T14:46:01.573144+00:00",
   "refresh": "none",
   "catalog_urls": [
     "https://www.jma.go.jp/bosai/numericmap/#type=upper",
@@ -198,6 +198,25 @@
       "period": "",
       "interval": "12時間毎",
       "variants": [
+        {
+          "id": "aupa25-00-f7000d51cbd0",
+          "label": "2026-12-27 00:00 UTC",
+          "source_url": "https://www.jma.go.jp/bosai/numericmap/data/nwpmap/aupa25_00.pdf",
+          "source_sha256": "f7000d51cbd04fb04ce562966075174022975c49a1331c555c581158df908bb6",
+          "retrieved_at": "2026-12-27T14:45:40.683068+00:00",
+          "features": "experimental-snapshot",
+          "pages": [
+            {
+              "number": 1,
+              "width": 2048,
+              "height": 1760,
+              "image_sha256": "819ed73858fb2dddd98b320564e66ace77e43927fa9a5e37b919701641571a57",
+              "image_path": "assets/charts/aupa25-00-f7000d51cbd0-p1.png"
+            }
+          ],
+          "analysis_path": "assets/analysis/aupa25-00-f7000d51cbd0.json",
+          "analysis_sha256": "9309b139cd4170ae21766a25fa8169acd694fb655074b1616fdb041c157b16c8"
+        },
         {
           "id": "aupa25-12-189afced7730",
           "label": "2026-12-26 12:00 UTC",
