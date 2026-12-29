@@ -17929,6 +17929,16 @@
       "width": 2048,
       "height": 1760,
       "panels": []
+    },
+    {
+      "product": "aupa25",
+      "variant": "aupa25-00-a0b8094ed6cb",
+      "page": 1,
+      "source_sha256": "a0b8094ed6cb696f87b2bad901b20e9d4f53286e337cbe9adb5d71ac2bf74054",
+      "image_sha256": "3ab4947e436f644a23d28ecc84bca7ef2854847699a748b405df18bd8124a5f6",
+      "width": 2048,
+      "height": 1760,
+      "panels": []
     }
   ]
 }
