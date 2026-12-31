@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "tool_slug": "weather-chart-analysis-master",
-  "generated_at": "2026-12-31T03:51:51.063363+00:00",
+  "generated_at": "2026-12-31T15:40:45.068938+00:00",
   "files": [
     {
       "path": ".github/workflows/privacy-gate.yml",
@@ -17,8 +17,8 @@
     },
     {
       "path": ".gitignore",
-      "bytes": 25245,
-      "sha256": "857ac4e1d385afe79b662ad0bfaec9345f67428f10d14572227cfb845ce4353b",
+      "bytes": 25515,
+      "sha256": "bddd178ec4e353e4ce9300e1bb6ffa68d340acde4763f78cf290c212751c2fca",
       "mime_type": "application/octet-stream"
     },
     {
@@ -202,6 +202,12 @@
       "mime_type": "application/json"
     },
     {
+      "path": "assets/analysis/aupa25-12-2cd14f1852ad.json",
+      "bytes": 168347,
+      "sha256": "47e0674de0167ab9f4aa0c8957ec64db81eed851bed531d14909e5569bac6096",
+      "mime_type": "application/json"
+    },
+    {
       "path": "assets/analysis/aupa25-12-822a8f0c731f.json",
       "bytes": 179085,
       "sha256": "796dd80bd59665fc85ce23c41398590b504bada102de1e9aea9d94adbdc0a510",
@@ -265,6 +271,12 @@
       "path": "assets/analysis/aupn30-12-20261005.json",
       "bytes": 494935,
       "sha256": "16459afa668b57a1f48e340246c14392e6c9b9ce57003ad0d791e438873f9bd7",
+      "mime_type": "application/json"
+    },
+    {
+      "path": "assets/analysis/aupn30-12-31e38173cacd.json",
+      "bytes": 506207,
+      "sha256": "e01e940036c2d11de5e9ed0900c5fefb754d54feff86fb86ccef82f17211d10c",
       "mime_type": "application/json"
     },
     {
@@ -355,6 +367,12 @@
       "path": "assets/analysis/aupq78-12-20261005.json",
       "bytes": 469369,
       "sha256": "8584eb28ae7a99c441260f020984850cbbb4f921b49440965e0ba3a11ab5c13c",
+      "mime_type": "application/json"
+    },
+    {
+      "path": "assets/analysis/aupq78-12-b8e4e792520d.json",
+      "bytes": 695867,
+      "sha256": "88643875f45c5d2dd9a9b79ff3a6dfd4bed9206e210e0944486c49e5d60f78be",
       "mime_type": "application/json"
     },
     {
@@ -1450,6 +1468,12 @@
       "mime_type": "image/png"
     },
     {
+      "path": "assets/charts/aupa25-12-2cd14f1852ad-p1.png",
+      "bytes": 1104423,
+      "sha256": "6320412b80029a3b4ee3f345f965a2cc8a0ce920694c69254ac4340b3718af12",
+      "mime_type": "image/png"
+    },
+    {
       "path": "assets/charts/aupa25-12-822a8f0c731f-p1.png",
       "bytes": 1119215,
       "sha256": "5e06637fcb2f3fd70cee3623acb3d558c222b433359a0615df2c3c6a9a4ba87b",
@@ -1507,6 +1531,12 @@
       "path": "assets/charts/aupn30-12-20261005-e223ec0ef1b3-p1.png",
       "bytes": 1063388,
       "sha256": "b00fffa158471904b0d080dbd0ee02723f25dfe48cef440ff13374272840dcc2",
+      "mime_type": "image/png"
+    },
+    {
+      "path": "assets/charts/aupn30-12-31e38173cacd-p1.png",
+      "bytes": 1112720,
+      "sha256": "05e24eb034463a446cc45e82b052afe495e28caed5af78f7bdf8e6e806c74408",
       "mime_type": "image/png"
     },
     {
@@ -1615,6 +1645,12 @@
       "path": "assets/charts/aupq78-12-62018337d663-p1.png",
       "bytes": 836974,
       "sha256": "3633fd0e6ef02e5030c20166edb04cd8e2bcbd9dfc777e7b8aff144d609dcbe3",
+      "mime_type": "image/png"
+    },
+    {
+      "path": "assets/charts/aupq78-12-b8e4e792520d-p1.png",
+      "bytes": 1849310,
+      "sha256": "c3b47f6671a3c685e75251ed1972205872cf23f88381901419ae2de9e0679aec",
       "mime_type": "image/png"
     },
     {
@@ -3167,8 +3203,8 @@
     },
     {
       "path": "chart-catalog.json",
-      "bytes": 231659,
-      "sha256": "9322456f0d418cac7cf5f378af467af96e8e5c2a0f9bd6d6f51815da028c5ce9",
+      "bytes": 234335,
+      "sha256": "924ae8ea2e410b2be77b7e014c97ac1dd65e2660c1ce872d4000470ed1ed6edb",
       "mime_type": "application/json"
     },
     {
@@ -3227,8 +3263,8 @@
     },
     {
       "path": "geography-catalog.json",
-      "bytes": 387027,
-      "sha256": "e2aad913ae9d2047fd670645b27e62ecb115e00f454a2114297190d93ead62f3",
+      "bytes": 388056,
+      "sha256": "354c2a0d8cba7f7daf81cdf0ae6530640acc76492ceb594b5fe1bc11ad646114",
       "mime_type": "application/json"
     },
     {
@@ -3275,8 +3311,8 @@
     },
     {
       "path": "release-allowlist.json",
-      "bytes": 142870,
-      "sha256": "ebdfa9deb08446b1ded6dcc8f8a8d365363f16ddd994ac719939f2c209843d8c",
+      "bytes": 144256,
+      "sha256": "5211509f76a5c8c1e174a0481444d42d3b7181286581c371242fda778eef0b2f",
       "mime_type": "application/json"
     },
     {
