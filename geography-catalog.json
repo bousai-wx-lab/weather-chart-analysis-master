@@ -18009,6 +18009,66 @@
       "width": 2048,
       "height": 1760,
       "panels": []
+    },
+    {
+      "product": "aupa25",
+      "variant": "aupa25-00-64852d9b248a",
+      "page": 1,
+      "source_sha256": "64852d9b248a9336450405150af403b021734b823c4e9d44e4915ed8ab671151",
+      "image_sha256": "14ea244e3d1dce8fe9e3b6266ec4cd25daa0ab32f2018641c01181e2b7514261",
+      "width": 2048,
+      "height": 1760,
+      "panels": []
+    },
+    {
+      "product": "aupa25",
+      "variant": "aupa25-12-1d8565aaea6f",
+      "page": 1,
+      "source_sha256": "1d8565aaea6f82d334c371e55ece9a892285c7f61dfdbc8d7906f9bcb72e34d7",
+      "image_sha256": "16dab805626178e570829b65d30be78826ff5173df6f464b9aa3cb3fdc30bc0d",
+      "width": 2048,
+      "height": 1760,
+      "panels": []
+    },
+    {
+      "product": "aupq78",
+      "variant": "aupq78-12-f71a7def2655",
+      "page": 1,
+      "source_sha256": "f71a7def2655afc801a5c62d5d1eff4b616a3d3d5e97446884e41cccc66682b1",
+      "image_sha256": "f67ad441e92e15a837ef2dfa76d55237934f44939b149fd8cc99fcd22f8efcc8",
+      "width": 2048,
+      "height": 2993,
+      "panels": []
+    },
+    {
+      "product": "fupa252",
+      "variant": "fupa252-00-4e4bd3eb18a0",
+      "page": 1,
+      "source_sha256": "4e4bd3eb18a0fdf0f8828e29b8dcc772e1f982ee551cf61248e2b5fc315bb055",
+      "image_sha256": "2b5e1d3008e41959f975ed82d6889ee61a54f2b180ac92a6304f9590ce1fce17",
+      "width": 2048,
+      "height": 1760,
+      "panels": []
+    },
+    {
+      "product": "fupa302",
+      "variant": "fupa302-00-e42cad211976",
+      "page": 1,
+      "source_sha256": "e42cad211976b181efd56bfe80cd958f0252d7cee30fa3790112a867d5433cf1",
+      "image_sha256": "1ca60adcbd622aea6b264697dfbe41fef2e5f7923653abfaf49f12614b7607dd",
+      "width": 2048,
+      "height": 1760,
+      "panels": []
+    },
+    {
+      "product": "fupa402",
+      "variant": "fupa402-00-c10a4bc8e2a6",
+      "page": 1,
+      "source_sha256": "c10a4bc8e2a6016bb28ee6dadb95530a6c2ce30c69f38a0e6e4cb52814f107ab",
+      "image_sha256": "727a1e6fe29c3fbcd98d3a864481e42def8009bca50404d2db7523481f551bca",
+      "width": 2048,
+      "height": 1760,
+      "panels": []
     }
   ]
 }
