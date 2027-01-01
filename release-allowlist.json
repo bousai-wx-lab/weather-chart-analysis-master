@@ -34,6 +34,7 @@
     "assets/analysis/aupa25-00-fedf65c40296.json",
     "assets/analysis/aupa25-00.json",
     "assets/analysis/aupa25-12-01163c793813.json",
+    "assets/analysis/aupa25-12-12dbdea40bed.json",
     "assets/analysis/aupa25-12-189afced7730.json",
     "assets/analysis/aupa25-12-1d8565aaea6f.json",
     "assets/analysis/aupa25-12-20261005.json",
@@ -136,6 +137,7 @@
     "assets/analysis/fupa252-12-56fcd4466cf4.json",
     "assets/analysis/fupa252-12-c7848effca62.json",
     "assets/analysis/fupa252-12-d3575f244859.json",
+    "assets/analysis/fupa252-12-e56ec12da0fa.json",
     "assets/analysis/fupa252-12.json",
     "assets/analysis/fupa302-00-1902cb544a38.json",
     "assets/analysis/fupa302-00-20261005.json",
@@ -151,6 +153,7 @@
     "assets/analysis/fupa302-12-a7be8c8f9a11.json",
     "assets/analysis/fupa302-12-cc7990d82885.json",
     "assets/analysis/fupa302-12-d35bf0cf7450.json",
+    "assets/analysis/fupa302-12-fb9137ab2afa.json",
     "assets/analysis/fupa302-12.json",
     "assets/analysis/fupa402-00-01e4b63f2025.json",
     "assets/analysis/fupa402-00-20261005.json",
@@ -250,6 +253,7 @@
     "assets/charts/aupa25-00-fedf65c40296-p1.png",
     "assets/charts/aupa25-12-01163c793813-p1.png",
     "assets/charts/aupa25-12-0a3f3acb7fc9-p1.png",
+    "assets/charts/aupa25-12-12dbdea40bed-p1.png",
     "assets/charts/aupa25-12-189afced7730-p1.png",
     "assets/charts/aupa25-12-1d8565aaea6f-p1.png",
     "assets/charts/aupa25-12-20261005-6f4dfa344008-p1.png",
@@ -390,6 +394,7 @@
     "assets/charts/fupa252-12-7cb341c0e376-p1.png",
     "assets/charts/fupa252-12-c7848effca62-p1.png",
     "assets/charts/fupa252-12-d3575f244859-p1.png",
+    "assets/charts/fupa252-12-e56ec12da0fa-p1.png",
     "assets/charts/fupa302-00-1902cb544a38-p1.png",
     "assets/charts/fupa302-00-20261005-afadb98b308e-p1.png",
     "assets/charts/fupa302-00-252aa8be4946-p1.png",
@@ -405,6 +410,7 @@
     "assets/charts/fupa302-12-c87a82bcffda-p1.png",
     "assets/charts/fupa302-12-cc7990d82885-p1.png",
     "assets/charts/fupa302-12-d35bf0cf7450-p1.png",
+    "assets/charts/fupa302-12-fb9137ab2afa-p1.png",
     "assets/charts/fupa402-00-01e4b63f2025-p1.png",
     "assets/charts/fupa402-00-20261005-9ea7705f64fa-p1.png",
     "assets/charts/fupa402-00-5dd1eb6c158b-p1.png",
@@ -3778,6 +3784,36 @@
       "height": 1760,
       "bit_depth": 8,
       "color_type": 2
+    },
+    {
+      "path": "assets/charts/aupa25-12-12dbdea40bed-p1.png",
+      "bytes": 1092545,
+      "sha256": "05fd56e3fee824b333c8538a79ad16871dee2378dd723a088f9bc71914b249a0",
+      "mime_type": "image/png",
+      "width": 2048,
+      "height": 1760,
+      "bit_depth": 8,
+      "color_type": 2
+    },
+    {
+      "path": "assets/charts/fupa252-12-e56ec12da0fa-p1.png",
+      "bytes": 1059035,
+      "sha256": "ab1dc680acab7c4cbfb10688384aca0453b97a3f809c8ef5e270e0a9fb1e6c84",
+      "mime_type": "image/png",
+      "width": 2048,
+      "height": 1760,
+      "bit_depth": 8,
+      "color_type": 2
+    },
+    {
+      "path": "assets/charts/fupa302-12-fb9137ab2afa-p1.png",
+      "bytes": 1060775,
+      "sha256": "c79dddb77ccb69d84e92cd0a7759d2c61a6a1caee4d06f5a5cdbfd2c87d14ff0",
+      "mime_type": "image/png",
+      "width": 2048,
+      "height": 1760,
+      "bit_depth": 8,
+      "color_type": 2
     }
   ],
   "allowed_historical_binary_assets": [
@@ -4068,7 +4104,7 @@
     "assets/analysis/axfe578-12-20261005.json": 262530,
     "assets/analysis/axfe578-00-20261005.json": 283057,
     "assets/analysis/feas50-12-20261005.json": 278261,
-    "geography-catalog.json": 389777,
+    "geography-catalog.json": 390810,
     "assets/analysis/fxfe5784-00-20261005-colors.json": 417610,
     "assets/analysis/fxfe577-00-colors.json": 208367,
     "assets/analysis/fxfe5784-12-20261005-colors.json": 444161,
@@ -4187,7 +4223,7 @@
     "assets/analysis/fupa302-12-5876894795fb.json": 195802,
     "assets/analysis/fupa402-00-d8ab5785a7be.json": 237914,
     "assets/analysis/fupa402-12-9e43c755b07b.json": 247093,
-    "chart-catalog.json": 238807,
+    "chart-catalog.json": 241491,
     "assets/analysis/aupa20-00-1a83b288a5fc.json": 140361,
     "assets/analysis/aupa20-12-1910c778b36b.json": 768824,
     "assets/analysis/aupa25-12-8aaf9966d766.json": 479774,
@@ -4275,6 +4311,9 @@
     "assets/analysis/aupa25-00-218ef4fe05b4.json": 160835,
     "assets/analysis/fupa252-00-791eb6a01b1e.json": 177075,
     "assets/analysis/fupa302-00-e6bdadb3cdec.json": 202910,
-    "assets/analysis/fupa402-00-01e4b63f2025.json": 211337
+    "assets/analysis/fupa402-00-01e4b63f2025.json": 211337,
+    "assets/analysis/aupa25-12-12dbdea40bed.json": 165213,
+    "assets/analysis/fupa252-12-e56ec12da0fa.json": 193988,
+    "assets/analysis/fupa302-12-fb9137ab2afa.json": 188880
   }
 }
