@@ -18099,6 +18099,56 @@
       "width": 2048,
       "height": 2993,
       "panels": []
+    },
+    {
+      "product": "aupa20",
+      "variant": "aupa20-00-0ff8f6759da4",
+      "page": 1,
+      "source_sha256": "0ff8f6759da434da10c91476321f0ac6474a02d74fd8d794583ff1f1fd5fb63d",
+      "image_sha256": "cf66c68e276697c1e3dd8f6abf3cf178a2d13bfa24d86eb47e91d88a059ec175",
+      "width": 2048,
+      "height": 1760,
+      "panels": []
+    },
+    {
+      "product": "aupa25",
+      "variant": "aupa25-00-218ef4fe05b4",
+      "page": 1,
+      "source_sha256": "218ef4fe05b4aa78937d11a2afa9a7c0075b2b2ccee71ceadafac146e01a3ec0",
+      "image_sha256": "f20cdc726e9fbe01ccd6ab9127c3354a7991f585338514b98265188bf16c1740",
+      "width": 2048,
+      "height": 1760,
+      "panels": []
+    },
+    {
+      "product": "fupa252",
+      "variant": "fupa252-00-791eb6a01b1e",
+      "page": 1,
+      "source_sha256": "791eb6a01b1e13db7f6348ff987523ceadcd186fc216c2e858bbd6f8845c5c28",
+      "image_sha256": "45dd3f390a41a00923dae3eb58b5992fea98da6446842e988f3dd341ecf1cc1d",
+      "width": 2048,
+      "height": 1760,
+      "panels": []
+    },
+    {
+      "product": "fupa302",
+      "variant": "fupa302-00-e6bdadb3cdec",
+      "page": 1,
+      "source_sha256": "e6bdadb3cdecac19e8fbe765dcc6445e10b9a6ab57541c50a6cfa9c5218ffd88",
+      "image_sha256": "b8ecf522c6d8a54d9af59d6e223549c9f3428363cf1259671513af2928d3f270",
+      "width": 2048,
+      "height": 1760,
+      "panels": []
+    },
+    {
+      "product": "fupa402",
+      "variant": "fupa402-00-01e4b63f2025",
+      "page": 1,
+      "source_sha256": "01e4b63f202546b8d45bff34c6120e8e6d82ccb227b726d7c552cb4a3a7e92ef",
+      "image_sha256": "92821320c09cca86fd2c26d98106ae4a0d1e5e7a8ebfa0235e43ce1f6e1e8d7f",
+      "width": 2048,
+      "height": 1760,
+      "panels": []
     }
   ]
 }
